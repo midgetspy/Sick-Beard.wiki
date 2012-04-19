@@ -29,10 +29,33 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 * Added logic to match year a show came out if its part of the name without the need for a scene exception
   * For example, the show `Lights Out` will match `Lights.Out.2011`
 * Fixed provider **BTN** so it is not always enabled
-* Added maxage argument to **NZBMatrix** searches (uses the SB config usenet retention value)
+* Added maxage argument to **NZBMatrix** backlog searches (uses the SB config usenet retention value)
 * Fixed unicode error when creating metadata
 * Changed the XML lib used from elementTree to minidom, in effort so solve namespace problems
 * Fixed minor spelling mistakes and added nowrap class to date related columns
+* Modified _init.ubuntu_ script
 * Minor code comments and cleanup
+
+***
+
+# Version 493 (2/25/2012)
+
+* Added the ability to use HTTP or HTTPS for SB
+  * Add error catching when moving from http to http**s** for SB
+* Add support for SD.x264 format
+* Added metadata provider **Synology**
+* Re-factored WDTV metadata provider, will now create `episode.metathumb` & `episode.xml`
+* Added search provider **BTN**
+* Modified the autocomplete javascript code to have a bit more intelligence
+  * Filter out search results that start with the searched term
+  * Highlight the matching term in the results
+  * Modified backend logic to ignore invalid paths
+  * Ran code through jslint and fixed numerous mistakes
+* Fixed XBMC notifier so that the Plex notifier is not called accidentally
+* Fixed **Newzbin** logic that caused `Error parsing date from Newzbin RSS feed`
+* Added maxage argument to **NZBMatrix** searches (uses the SB config usenet retention value)
+* Fixed intermittent Prowl SSL errors
+* Modified _init.ubuntu_ script
+* Fixed recent CSS change to h1/title #309
 
 ***

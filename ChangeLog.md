@@ -26,8 +26,8 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 
 * Modified _browser.js_ to use localStorage (html5) rather than cookies
   * This provides better security and saves a http request (no IE6/7 support as you need a html5 capable browser)
-  * This affected the manual post-process page only -- we populate/store the last successfully processed path
-  * The switch from using cookie reduces the need for: _jquery.cookie.js_, _jquery.cookiejar.js_, and _jquery.json-2.2.min.js_ on this page
+  * This affected the _manual post-process_ page only -- we populate/store the last successfully processed path
+  * The switch from using cookies reduces the need for: _jquery.cookie.js_, _jquery.cookiejar.js_, and _jquery.json-2.2.min.js_ on this page
 * Modified github api url to use http**s** to resolve intermittent issues
 * Added logic to match year a show came out if its part of the name without the need for a scene exception
   * For example, the show `Lights Out` will match `Lights.Out.2011`
@@ -52,18 +52,18 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 * Added notifier **pyTivo**\. Pull [#291](https://github.com/midgetspy/Sick-Beard/pull/291)
 * Added notifier Notify My Android (**NMA**)
 * Re-factored **WDTV** metadata provider, will now create `episode.metathumb` & `episode.xml`
-* Modified the autocomplete javascript code to have a bit more intelligence\. Pull [#308](https://github.com/midgetspy/Sick-Beard/pull/308)
+* Modified the _browser.js_ autocomplete code to have a bit more intelligence\. Pull [#308](https://github.com/midgetspy/Sick-Beard/pull/308)
   * Filter out search results that start with the searched term
   * Highlight the matching term in the results
   * Modified backend logic to ignore invalid paths
   * Ran code through jslint and fixed numerous mistakes
-* Fixed **XBMC** notifier so that the Plex notifier is not called accidentally
+* Fixed **XBMC** notifier so that the **Plex** notifier is not called accidentally
 * Fixed **Newzbin** logic that caused `Error parsing date from Newzbin RSS feed`\. Pull [#310](https://github.com/midgetspy/Sick-Beard/pull/310)
-* Added maxage argument to NZBMatrix searches (uses the SB config usenet retention value)
+* Added maxage argument to **NZBMatrix** searches (uses the SB config usenet retention value)
 * Fixed intermittent **Prowl** SSL errors\. Pull [#210](https://github.com/midgetspy/Sick-Beard/pull/210)
-* Fixed recent CSS changes to h1/title\. Pull [#309](https://github.com/midgetspy/Sick-Beard/pull/309)
-* Cleanup of config > notifications page due to recent modifications\. Pull [#305](https://github.com/midgetspy/Sick-Beard/pull/305)
-* Re-organized the config > notifications page to group similar notifiers
+* Fixed recent CSS changes to h1/title elements\. Pull [#309](https://github.com/midgetspy/Sick-Beard/pull/309)
+* Cleanup of _config > notifications_ page due to recent modifications\. Pull [#305](https://github.com/midgetspy/Sick-Beard/pull/305)
+* Re-organized the _config > notifications_ page to group similar notifiers
 * Fixed unicode errors in **Notifo** & **XBMC** notifiers
 * Modified _init.ubuntu_ script Pull [#292](https://github.com/midgetspy/Sick-Beard/pull/292)
 * Modified daemon mode to not launch browser even if checked in the config

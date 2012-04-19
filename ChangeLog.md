@@ -10,7 +10,10 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 * Added missing config logic for the synology metadata options
 * Upgraded _tablesorter-2.0.3.min.js_ to _tablesorter-2.1.5.min.js_
   * Switched tablesorter code to an actively maintained repo by [Mottie](https://github.com/Mottie/tablesorter/)
-  * Tweaked CSS and modified which widgets are used within tablesorter on various pages. ** may need to clear browser cache **
+  * Tweaked CSS and modified which widgets are used within tablesorter on various pages. 
+  
+  > may need to clear browser cache
+
   * Rewrote data extraction method to take advantage of several improvements in the new tablesorter
   * Use localStorage (html5) instead of cookies to store sorting preference on home page
   * Fix sorting of empty values (keep null values on the bottom) to make things more logical
@@ -40,22 +43,29 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 
 # Version 493 (2/25/2012)
 
-* Added the ability to use HTTP or HTTPS for SB
+* Added the ability to use http or http**s** for SB
   * Add error catching when moving from http to http**s** for SB
+  * Added `ssl` argument to _autoProcessTV.cfg_ to direct to 0=HTTP or 1=HTTPS
 * Add support for SD.x264 format
-* Added metadata provider **Synology**
-* Re-factored WDTV metadata provider, will now create `episode.metathumb` & `episode.xml`
+* Added metadata provider **Synology**\. Pull [#262](https://github.com/midgetspy/Sick-Beard/pull/262)
 * Added search provider **BTN**
-* Modified the autocomplete javascript code to have a bit more intelligence
+* Added notifier **pyTivo**\. Pull [#291](https://github.com/midgetspy/Sick-Beard/pull/291)
+* Added notifier Notify My Android (**NMA**)
+* Re-factored **WDTV** metadata provider, will now create `episode.metathumb` & `episode.xml`
+* Modified the autocomplete javascript code to have a bit more intelligence\. Pull [#308](https://github.com/midgetspy/Sick-Beard/pull/308)
   * Filter out search results that start with the searched term
   * Highlight the matching term in the results
   * Modified backend logic to ignore invalid paths
   * Ran code through jslint and fixed numerous mistakes
-* Fixed XBMC notifier so that the Plex notifier is not called accidentally
-* Fixed **Newzbin** logic that caused `Error parsing date from Newzbin RSS feed`
-* Added maxage argument to **NZBMatrix** searches (uses the SB config usenet retention value)
-* Fixed intermittent Prowl SSL errors
-* Modified _init.ubuntu_ script
-* Fixed recent CSS change to h1/title #309
+* Fixed **XBMC** notifier so that the Plex notifier is not called accidentally
+* Fixed **Newzbin** logic that caused `Error parsing date from Newzbin RSS feed`\. Pull [#310](https://github.com/midgetspy/Sick-Beard/pull/310)
+* Added maxage argument to NZBMatrix searches (uses the SB config usenet retention value)
+* Fixed intermittent **Prowl** SSL errors\. Pull [#210](https://github.com/midgetspy/Sick-Beard/pull/210)
+* Fixed recent CSS changes to h1/title\. Pull [#309](https://github.com/midgetspy/Sick-Beard/pull/309)
+* Cleanup of config > notifications page due to recent modifications\. Pull [#305](https://github.com/midgetspy/Sick-Beard/pull/305)
+* Re-organized the config > notifications page to group similar notifiers
+* Fixed unicode errors in **Notifo** & **XBMC** notifiers
+* Modified _init.ubuntu_ script Pull [#292](https://github.com/midgetspy/Sick-Beard/pull/292)
+* Modified daemon mode to not launch browser even if checked in the config
 
 ***

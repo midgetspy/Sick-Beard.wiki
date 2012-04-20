@@ -9,11 +9,11 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 * Modified _restart.js_ to support changing the protocol/ip/port for SB behind a reverse proxy\. Pull [#320](https://github.com/midgetspy/Sick-Beard/pull/320)
 * Added missing config logic for the synology metadata options\. Pull [#340](https://github.com/midgetspy/Sick-Beard/pull/340)
 * Upgraded _tablesorter-2.0.3.min.js_ to _tablesorter-2.1.5.min.js_
-  * Switched tablesorter code to an actively maintained repo by [Mottie](https://github.com/Mottie/tablesorter/)
-  * Tweaked CSS and modified which widgets are used within tablesorter on various pages
 
   > may need to clear browser cache
 
+  * Switched tablesorter code to an actively maintained repo by [Mottie](https://github.com/Mottie/tablesorter/)
+  * Tweaked CSS and modified which widgets are used within tablesorter on various pages
   * Rewrote data extraction method to take advantage of several improvements in the new tablesorter
   * Use localStorage (html5) instead of cookies to store sorting preference on home page
   * Fix sorting of empty values (keep null values on the bottom) to make things more logical
@@ -45,8 +45,8 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 
 * Added the ability to use http or http**s** for SB
   * Add error catching when moving from http to http**s** for SB
-  * Added `ssl` argument to _autoProcessTV.cfg_ to direct to 0=HTTP or 1=HTTPS
-* Add support for SD.x264 format
+  * Added `ssl` argument to _autoProcessTV.cfg_ to direct to **0** for HTTP / **1** for HTTPS
+* Add support for **SD.x264** format
 * Added metadata provider **Synology**\. Pull [#262](https://github.com/midgetspy/Sick-Beard/pull/262)
 * Added search provider **BTN**
 * Added notifier **pyTivo**\. Pull [#291](https://github.com/midgetspy/Sick-Beard/pull/291)
@@ -59,13 +59,13 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
   * Ran code through jslint and fixed numerous mistakes
 * Fixed **XBMC** notifier so that the **Plex** notifier is not called accidentally
 * Fixed **Newzbin** logic that caused `Error parsing date from Newzbin RSS feed`\. Pull [#310](https://github.com/midgetspy/Sick-Beard/pull/310)
-* Added maxage argument to **NZBMatrix** searches (uses the SB config usenet retention value)
+* Added `maxage` argument to **NZBMatrix** searches (uses the SB config usenet retention value)
 * Fixed intermittent **Prowl** SSL errors\. Pull [#210](https://github.com/midgetspy/Sick-Beard/pull/210)
 * Fixed recent CSS changes to h1/title elements\. Pull [#309](https://github.com/midgetspy/Sick-Beard/pull/309)
 * Cleanup of _config > notifications_ page due to recent modifications\. Pull [#305](https://github.com/midgetspy/Sick-Beard/pull/305)
 * Re-organized the _config > notifications_ page to group similar notifiers
 * Fixed unicode errors in **Notifo** & **XBMC** notifiers
 * Modified _init.ubuntu_ script Pull [#292](https://github.com/midgetspy/Sick-Beard/pull/292)
-* Modified daemon mode to not launch browser even if checked in the config
+* Modified SB's daemon mode to prohibit from launching homepage on startup
 
 ***

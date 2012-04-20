@@ -1,6 +1,22 @@
 Wiki: [[Home]] | [[ChangeLog]]
 
----
+***
+
+## build 495 (4/??/2012)
+
+* Upgraded github lib and switched to v3 API for version checking\.
+
+  > GitHub is retiring their previous api on May 1st 2012\.
+
+* Upgraded tablesorter to _tablesorter-2.1.10.min.js_ to fix bugs and widgets\. Pull [#351](https://github.com/midgetspy/Sick-Beard/pull/351)
+
+  > may need to clear browser cache
+
+  * Re-factored the loading/showNames parser, also fixed sorting for shows that are 'loading'\. Pull [#346](https://github.com/midgetspy/Sick-Beard/pull/346)
+* Added hack for boxset categories to **beta.nzbs.org** search string\.
+
+
+***
 
 ## build 494 (3/25/2012)
 
@@ -39,7 +55,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 * Modified _init.ubuntu_ script\.
 * Minor code comments and cleanup\.
 
----
+***
 
 ## build 493 (2/25/2012)
 
@@ -67,4 +83,4 @@ Wiki: [[Home]] | [[ChangeLog]]
 * Modified _init.ubuntu_ script\. Pull [#292](https://github.com/midgetspy/Sick-Beard/pull/292)
 * Modified SB's daemon mode to prohibit from launching homepage on startup\.
 
----
+***

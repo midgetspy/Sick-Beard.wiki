@@ -6,8 +6,8 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 
 * Migrate users from nzbs.org to **beta**.nzbs.org
 * Modified regex for the **SD.x264** format to include any separator instead of just \. in the filename
-* Modified _restart.js_ to support changing the protocol/ip/port for SB behind a reverse proxy
-* Added missing config logic for the synology metadata options
+* Modified _restart.js_ to support changing the protocol/ip/port for SB behind a reverse proxy\. Pull [#320](https://github.com/midgetspy/Sick-Beard/pull/320)
+* Added missing config logic for the synology metadata options\. Pull [#340](https://github.com/midgetspy/Sick-Beard/pull/340)
 * Upgraded _tablesorter-2.0.3.min.js_ to _tablesorter-2.1.5.min.js_
   * Switched tablesorter code to an actively maintained repo by [Mottie](https://github.com/Mottie/tablesorter/)
   * Tweaked CSS and modified which widgets are used within tablesorter on various pages. 
@@ -22,9 +22,10 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
   * Example: searching for `white collar` would return the results for `white collar` & `white` & `collar` -- excluding duplicates
 
   > This generally returns a wider chance of showing something relevant, with the most specific result at the top\.
+
   > The consequence of the split word search is that if any of the tvdb xml search results are malformed, it breaks the search\.
 
-* Modified _browser.js_ to use localStorage (html5) rather than cookies
+* Modified _browser.js_ to use localStorage (html5) rather than cookies\. Pull [#339](https://github.com/midgetspy/Sick-Beard/pull/339)
   * This provides better security and saves a http request (no IE6/7 support as you need a html5 capable browser)
   * This affected the _manual post-process_ page only -- we populate/store the last successfully processed path
   * The switch from using cookies reduces the need for: _jquery.cookie.js_, _jquery.cookiejar.js_, and _jquery.json-2.2.min.js_ on this page
@@ -35,7 +36,7 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 * Added maxage argument to **NZBMatrix** backlog searches (uses the SB config usenet retention value)
 * Fixed unicode error when creating metadata
 * Changed the XML lib used from elementTree to minidom, in effort so solve namespace problems
-* Fixed minor spelling mistakes and added nowrap class to date related columns
+* Fixed minor spelling mistakes and added nowrap class to date related columns\. Pull [#338](https://github.com/midgetspy/Sick-Beard/pull/338)
 * Modified _init.ubuntu_ script
 * Minor code comments and cleanup
 

@@ -2,8 +2,6 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 
 ***
 
-# Changelog
-
 ## build 494 (3/25/2012)
 
 * Migrate users from nzbs.org to **beta**.nzbs.org\.
@@ -41,7 +39,6 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 * Modified _init.ubuntu_ script\.
 * Minor code comments and cleanup\.
 
-***
 
 ## build 493 (2/25/2012)
 

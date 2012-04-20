@@ -10,8 +10,8 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 * Added missing config logic for the synology metadata options\. Pull [#340](https://github.com/midgetspy/Sick-Beard/pull/340)
 * Upgraded _tablesorter-2.0.3.min.js_ to _tablesorter-2.1.5.min.js_
   * Switched tablesorter code to an actively maintained repo by [Mottie](https://github.com/Mottie/tablesorter/)
-  * Tweaked CSS and modified which widgets are used within tablesorter on various pages. 
-  
+  * Tweaked CSS and modified which widgets are used within tablesorter on various pages
+
   > may need to clear browser cache
 
   * Rewrote data extraction method to take advantage of several improvements in the new tablesorter
@@ -22,7 +22,6 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
   * Example: searching for `white collar` would return the results for `white collar` & `white` & `collar` -- excluding duplicates
 
   > This generally returns a wider chance of showing something relevant, with the most specific result at the top\.
-
   > The consequence of the split word search is that if any of the tvdb xml search results are malformed, it breaks the search\.
 
 * Modified _browser.js_ to use localStorage (html5) rather than cookies\. Pull [#339](https://github.com/midgetspy/Sick-Beard/pull/339)

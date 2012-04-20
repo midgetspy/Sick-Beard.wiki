@@ -1,11 +1,11 @@
-Wiki: [[Home]] | [ChangeLog](https://github.com/Midgetspy/Sick-Beard/wiki/ChangeLog)
+Wiki: [[Home]] | [[ChangeLog]]
 
 ---
 
 ## build 494 (3/25/2012)
 
 * Migrate users from nzbs.org to **beta**.nzbs.org\.
-* Modified regex for the **SD.x264** format to include any separator instead of just \. in the filename\.
+* Modified regex for the **SD.x264** format to include any separator instead of just `.` in the filename\.
 * Modified _restart.js_ to support changing the protocol/ip/port for SB behind a reverse proxy\. Pull [#320](https://github.com/midgetspy/Sick-Beard/pull/320)
 * Added missing config logic for the **Synology** metadata options\. Pull [#340](https://github.com/midgetspy/Sick-Beard/pull/340)
 * Upgraded _tablesorter-2.0.3.min.js_ to _tablesorter-2.1.5.min.js_\.

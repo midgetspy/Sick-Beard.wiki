@@ -16,13 +16,18 @@ Wiki: [[Home]] | [[ChangeLog]]
 
   * Re-factored the loading/showNames parser, also fixed sorting for shows that are 'loading'\. Pull [#346](https://github.com/midgetspy/Sick-Beard/pull/346)
 * Added hack to include boxset categories when searching on **beta.nzbs.org**\.
-* Catch exceptions on malformed tvdb XML results on new keyword searches rather than hanging\. Pull [#352](https://github.com/midgetspy/Sick-Beard/pull/352)
+* Modified the _add show_ search page
+  * Catch exceptions on malformed tvdb XML results on new keyword searches rather than hanging\. Pull [#352]
+(https://github.com/midgetspy/Sick-Beard/pull/352)
+  * Modified the start date description on the list search results to reflect shows with a future start date\. Pull [#344](https://github.com/midgetspy/Sick-Beard/pull/344)
 * Fixed _api-buider_ from sending `&amp;` incorrectly\. Pull [#359](https://github.com/midgetspy/Sick-Beard/pull/359)
 * Updated _init.fedora_ for systemd support\. Pull [#362](https://github.com/midgetspy/Sick-Beard/pull/362)
 * Added check before attempting to change file permissions\. Pull [#347](https://github.com/midgetspy/Sick-Beard/pull/347)
 
   > On linux when SB is ran as a different user as the downloaded files (like Zebulon's packages for Synology NAS) moving files will result in download user still owning the files\.
   > Thus when SB tries to chmod permissions this results in an error, because only root or the owner can do this\.
+
+* Fix auto redirect for IPv6 when changing SB host\.
 
 ***
 

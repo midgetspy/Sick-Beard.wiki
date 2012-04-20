@@ -27,6 +27,7 @@ Wiki: [[Home]] | [[ChangeLog]]
   > On linux when SB is ran as a different user as the downloaded files (like Zebulon's packages for Synology NAS) moving files will result in download user still owning the files\.
   > Thus when SB tries to chmod permissions this results in an error, because only root or the owner can do this\.
 
+* Added more logic to attempt to catch and log exceptions on loading URLs from flaky servers (**NZBMatrix**)
 * Fix auto redirect for IPv6 when changing SB host\.
 
 ***

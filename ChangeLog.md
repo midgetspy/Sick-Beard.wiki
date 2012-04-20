@@ -34,9 +34,9 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 * Added logic to match the year a show came out if it is part of the name without the need for a scene exception\.
   * For example, the show `Lights Out` will match `Lights.Out.2011`\.
 * Fixed provider **BTN** so it is not always enabled\.
-* Added maxage argument to **NZBMatrix** backlog searches (uses the SB config usenet retention value)\.
+* Added `maxage` argument to **NZBMatrix** backlog searches (uses the SB config usenet retention value)\.
 * Fixed unicode error when creating metadata\.
-* Changed the XML lib used from elementTree to [minidom](http://docs.python.org/library/xml.dom.minidom.html), in effort so solve namespace problems\.
+* Changed the XML lib used from [elementTree](http://docs.python.org/library/xml.etree.elementtree.html) to [minidom](http://docs.python.org/library/xml.dom.minidom.html), in effort so solve namespace problems\.
 * Fixed minor spelling mistakes and added nowrap class to date related columns\. Pull [#338](https://github.com/midgetspy/Sick-Beard/pull/338)
 * Modified _init.ubuntu_ script\.
 * Minor code comments and cleanup\.

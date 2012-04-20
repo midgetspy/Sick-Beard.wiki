@@ -1,6 +1,6 @@
-Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/ChangeLog)
+Wiki: [[Home]] | [ChangeLog](https://github.com/Midgetspy/Sick-Beard/wiki/ChangeLog)
 
-***
+---
 
 ## build 494 (3/25/2012)
 
@@ -39,6 +39,7 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 * Modified _init.ubuntu_ script\.
 * Minor code comments and cleanup\.
 
+---
 
 ## build 493 (2/25/2012)
 
@@ -66,4 +67,4 @@ Wiki: [[Home]] | [Change Log](https://github.com/Midgetspy/Sick-Beard/wiki/Chang
 * Modified _init.ubuntu_ script\. Pull [#292](https://github.com/midgetspy/Sick-Beard/pull/292)
 * Modified SB's daemon mode to prohibit from launching homepage on startup\.
 
-***
+---

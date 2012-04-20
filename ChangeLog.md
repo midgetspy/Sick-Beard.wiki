@@ -4,17 +4,21 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ## build 495 (4/??/2012)
 
-* Upgraded github lib and switched to v3 API for version checking\.
+* Upgraded GitHub lib and switched to GH v3 API for version checking\.
 
   > GitHub is retiring their previous api on May 1st 2012\.
 
+  * Increased number of commit hash history from `35` to `100`\. Pull [#360](https://github.com/midgetspy/Sick-Beard/pull/360)
+
+* Added notifier **Pushover**\. Pull [#354](https://github.com/midgetspy/Sick-Beard/pull/354)
 * Upgraded tablesorter to _tablesorter-2.1.10.min.js_ to fix bugs and widgets\. Pull [#351](https://github.com/midgetspy/Sick-Beard/pull/351)
 
   > may need to clear browser cache
 
   * Re-factored the loading/showNames parser, also fixed sorting for shows that are 'loading'\. Pull [#346](https://github.com/midgetspy/Sick-Beard/pull/346)
-* Added hack for boxset categories to **beta.nzbs.org** search string\.
-
+* Added hack to include boxset categories when searching on **beta.nzbs.org**\.
+* Fixed _api-buider_ from sending `&amp;` incorrectly\. Pull [#359](https://github.com/midgetspy/Sick-Beard/pull/359)
+* Updated _init.fedora_ for systemd support\. Pull [#362](https://github.com/midgetspy/Sick-Beard/pull/362)
 
 ***
 

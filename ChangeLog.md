@@ -4,6 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ## build 495 (4/??/2012)
 
+* Added unittest, using travis-ci to run them against python 2.5, 2.6, 2.7 for quality testing\. Pull [#354](https://github.com/midgetspy/Sick-Beard/pull/376)
+* Ignore `.AppleDouble` and `.DS_Store` when post-processing\. Pull [#333](https://github.com/midgetspy/Sick-Beard/pull/333)
 * Added notifier **Pushover**\. Pull [#354](https://github.com/midgetspy/Sick-Beard/pull/354)
 * Upgraded GitHub lib and switched to GH v3 API for version checking\.
 
@@ -29,6 +31,8 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 * Added more logic to attempt to catch and log exceptions on loading URLs from flaky servers (**NZBMatrix**)
 * Fix auto redirect for IPv6 when changing SB host\.
+* Fix banner size to match CSS when using PIL\. Pull [#368](https://github.com/midgetspy/Sick-Beard/pull/368)
+* Fix Content-Type for default images being sent incorrectly (jpeg -> png)\. Pull [#368](https://github.com/midgetspy/Sick-Beard/pull/368)
 
 ***
 

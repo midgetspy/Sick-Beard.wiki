@@ -2,7 +2,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ***
 
-## build 495 (4/??/2012)
+## build 495 (4/29/2012)
 
 * Added unittest, using travis-ci to run them against python 2.5, 2.6, 2.7 for quality testing\. Pull [#354](https://github.com/midgetspy/Sick-Beard/pull/376)
 * Ignore `.AppleDouble` and `.DS_Store` when post-processing\. Pull [#333](https://github.com/midgetspy/Sick-Beard/pull/333)
@@ -10,6 +10,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 * Upgraded GitHub lib and switched to GH v3 API for version checking\.
 
   > GitHub is retiring their previous api on May 1st 2012\.
+  > Extended the upgrade checker to work for running from source on branches other than master\.
 
   * Increased number of commit hash history from `35` to `100`\. Pull [#360](https://github.com/midgetspy/Sick-Beard/pull/360)
 * Upgraded tablesorter to _tablesorter-2.1.10.min.js_ to fix bugs and widgets\. Pull [#351](https://github.com/midgetspy/Sick-Beard/pull/351)

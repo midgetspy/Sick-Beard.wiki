@@ -10,7 +10,6 @@ Wiki: [[Home]] | [[ChangeLog]]
 * Upgraded GitHub lib and switched to GH v3 API for version checking\.
 
   > GitHub is retiring their previous api on May 1st 2012\.
-  > Extended the upgrade checker to work for running from source on branches other than master\.
 
   * Increased number of commit hash history from `35` to `100`\. Pull [#360](https://github.com/midgetspy/Sick-Beard/pull/360)
 * Upgraded tablesorter to _tablesorter-2.1.10.min.js_ to fix bugs and widgets\. Pull [#351](https://github.com/midgetspy/Sick-Beard/pull/351)
@@ -34,6 +33,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 * Fix auto redirect for IPv6 when changing SB host\.
 * Fix banner size to match CSS when using PIL\. Pull [#368](https://github.com/midgetspy/Sick-Beard/pull/368)
 * Fix Content-Type for default images being sent incorrectly (jpeg -> png)\. Pull [#368](https://github.com/midgetspy/Sick-Beard/pull/368)
+* Extended the SB upgrade checker to work on branches (within *midgetspy*'s repo) other than master when running from source\.
 
 ***
 

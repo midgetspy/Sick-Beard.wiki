@@ -1,1 +1,0 @@
-For now everything except the source is hosted on "google code":http://code.google.com/p/sickbeard/

@@ -1,7 +1,7 @@
 Wiki: [[Home]] | [[ChangeLog]]
 
 ## Change Log
-The change log for the latest binary builds can be found @ [[ChangeLog]]\.
+The change log for the latest binary builds can be found at: [[ChangeLog]]\.
 
 ***
 

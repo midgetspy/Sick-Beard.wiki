@@ -2,9 +2,16 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ***
 
+## build 49? (5/??/2012)
+
+* Fix **Newzbin** provider for detecting SD content (merging `H.264` and `x264` attributes into a single `H.264/x264` attribute)\. Pull [#387](https://github.com/midgetspy/Sick-Beard/pull/387)
+* Resolved bug with SB-API `show.getposter` and `show.getbanner` remote calls where some images would not be returned due to exception (previous workaround was to append debug=1 to the request, this is no longer needed)\. Pull [#388](https://github.com/midgetspy/Sick-Beard/pull/388)
+
+***
+
 ## build 495 (4/29/2012)
 
-* Added unittest, using travis-ci to run them against python 2.5, 2.6, 2.7 for quality testing\. Pull [#354](https://github.com/midgetspy/Sick-Beard/pull/376)
+* Added unittest, using travis-ci to run them against python 2.5, 2.6, 2.7 for quality testing\. Pull [#376](https://github.com/midgetspy/Sick-Beard/pull/376)
 * Ignore `.AppleDouble` and `.DS_Store` when post-processing\. Pull [#333](https://github.com/midgetspy/Sick-Beard/pull/333)
 * Added notifier **Pushover**\. Pull [#354](https://github.com/midgetspy/Sick-Beard/pull/354)
 * Upgraded GitHub lib and switched to GH v3 API for version checking\.

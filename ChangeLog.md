@@ -2,10 +2,13 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ***
 
-## build 49? (6/??/2012)
+## *development*
 
 * Fix **Newzbin** provider for detecting SD content (merging `H.264` and `x264` attributes into a single `H.264/x264` attribute)\. Pull [#387](https://github.com/midgetspy/Sick-Beard/pull/387)
-* Resolved bug with SB-API `show.getposter` and `show.getbanner` remote calls where some images would not be returned due to exception (previous workaround was to append debug=1 to the request, this is no longer needed)\. Pull [#388](https://github.com/midgetspy/Sick-Beard/pull/388)
+* Resolved bug with SB-API `show.getposter` and `show.getbanner` remote calls where some images would not be returned due to exception\. Pull [#388](https://github.com/midgetspy/Sick-Beard/pull/388)
+
+  >  (previous workaround was to append debug=1 to the request, this is no longer needed)
+
 * Fix issue where sometimes multi-part episodes get named out of order\. Pull [#398](https://github.com/midgetspy/Sick-Beard/pull/398)
 * Improved error handling/reading of autoProcess.conf in AutoProcessTV script\. Pull [#399](https://github.com/midgetspy/Sick-Beard/pull/399)
 * Fixed season grouping for shows that have episode numbers that are greater than 1000\. Pull [#405](https://github.com/midgetspy/Sick-Beard/pull/405)

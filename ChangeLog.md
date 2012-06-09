@@ -5,13 +5,18 @@ Wiki: [[Home]] | [[ChangeLog]]
 ## *development*
 
 * Fix **Newzbin** provider for detecting SD content (merging `H.264` and `x264` attributes into a single `H.264/x264` attribute)\. Pull [#387](https://github.com/midgetspy/Sick-Beard/pull/387)
-* Resolved bug with SB-API `show.getposter` and `show.getbanner` remote calls where some images would not be returned due to exception\. Pull [#388](https://github.com/midgetspy/Sick-Beard/pull/388)
+* Modified **BTN** provider to use their API rather than RSS, this adds support for backlog searches\. Pull [#392](https://github.com/midgetspy/Sick-Beard/pull/392)
+
+  > This is the first torrent provider to do backlog searches in Sick-Beard. Be warned :)
+
+* Resolved bug with **SB-API** `show.getposter` and `show.getbanner` remote calls where some images would not be returned due to exception\. Pull [#388](https://github.com/midgetspy/Sick-Beard/pull/388)
 
   >  (previous workaround was to append debug=1 to the request, this is no longer needed)
 
+* **SB-API** - Added callback support for JSONP requests\. Pull [#406](https://github.com/midgetspy/Sick-Beard/pull/406)
+* Fixed season grouping on the _displayShow_ page where episode numbers are greater than 1000\. Pull [#405](https://github.com/midgetspy/Sick-Beard/pull/405)
 * Fix issue where sometimes multi-part episodes get named out of order\. Pull [#398](https://github.com/midgetspy/Sick-Beard/pull/398)
-* Improved error handling/reading of autoProcess.conf in AutoProcessTV script\. Pull [#399](https://github.com/midgetspy/Sick-Beard/pull/399)
-* Fixed season grouping for shows that have episode numbers that are greater than 1000\. Pull [#405](https://github.com/midgetspy/Sick-Beard/pull/405)
+* Improved error handling/reading of _autoProcess.conf_ in AutoProcessTV script\. Pull [#399](https://github.com/midgetspy/Sick-Beard/pull/399)
 
 ***
 
@@ -31,7 +36,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 
   * Re-factored the loading/showNames parser, also fixed sorting for shows that are 'loading'\. Pull [#346](https://github.com/midgetspy/Sick-Beard/pull/346)
 * Added hack to include boxset categories when searching on **beta.nzbs.org**\.
-* Modified the _add show_ search page
+* Modified the _add show_ search page:
   * Catch exceptions on malformed tvdb XML results on new keyword searches rather than hanging\. Pull [#352]
 (https://github.com/midgetspy/Sick-Beard/pull/352)
   * Modified the start date description on the list search results to reflect shows with a future start date\. Pull [#344](https://github.com/midgetspy/Sick-Beard/pull/344)

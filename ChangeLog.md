@@ -17,6 +17,10 @@ Wiki: [[Home]] | [[ChangeLog]]
 * Fixed season grouping on the _displayShow_ page where episode numbers are greater than 1000\. Pull [#405](https://github.com/midgetspy/Sick-Beard/pull/405)
 * Fix issue where sometimes multi-part episodes get named out of order\. Pull [#398](https://github.com/midgetspy/Sick-Beard/pull/398)
 * Improved error handling/reading of _autoProcess.conf_ in AutoProcessTV script\. Pull [#399](https://github.com/midgetspy/Sick-Beard/pull/399)
+* Redirect to the _add existing_ show page if trying to add a show using the _add new_ show page when the show directory already exists\. Pull [#411](https://github.com/midgetspy/Sick-Beard/pull/411)
+* Fix an issue where the backlog would not replace a snatched (proper) with a higher quality\. Pull [#412](https://github.com/midgetspy/Sick-Beard/pull/412)
+* Strip leading/trailing spaces when sanitizing file names\. Pull [#413](https://github.com/midgetspy/Sick-Beard/pull/413)
+* Segmented 3rd party JS (and css) into a _lib_ sub-folder to make things more manageable for SB specific javascript.
 
 ***
 

@@ -3,8 +3,6 @@ Wiki: [[Home]] | [[ChangeLog]]
 ## Change Log
 The change log for the latest binary builds can be found at: [[ChangeLog]]\.
 
-***
-
 ## Extra Scripts
 Extra scripts can be found at : [[Extra Scripts]]\.
 

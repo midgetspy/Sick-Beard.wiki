@@ -4,6 +4,10 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ## *development*
 
+* ...
+
+## build 496 (4/28/2012)
+
 * Fix **Newzbin** provider for detecting SD content (merging `H.264` and `x264` attributes into a single `H.264/x264` attribute)\. Pull [#387](https://github.com/midgetspy/Sick-Beard/pull/387)
 * Modified **BTN** provider to use their API rather than RSS, this adds support for backlog searches\. Pull [#392](https://github.com/midgetspy/Sick-Beard/pull/392)
 

@@ -4,8 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ## *development*
 
-* Custom Naming\. Pull [#425](https://github.com/midgetspy/Sick-Beard/pull/425)
-  > Rewrite of the renaming ability of sickbeard so that it is much more flexible\. Users now have much more control on how an episode can be renamed, how season folders work, and more\. Air-By-Date shows can have its own naming scheme as well\. Additionally a preview screen is added before the 'Rename Episodes' is used from the _displayShow_ page\.
+* Rewrite of the renaming ability of sickbeard so that it is much more flexible\. Pull [#425](https://github.com/midgetspy/Sick-Beard/pull/425)
+  > Users now have much more control on how an episode can be renamed, how season folders work, and more\. Air-By-Date shows can have its own naming scheme as well\. Additionally a preview screen is added before the 'Rename Episodes' is used from the _displayShow_ page\.
   > Some per-defined naming templates have been provided that should cover most user scenarios along with several multi-ep schemes\.
 
     > **Note:** If you want to do season folders you no longer check off an option do so in the show, but instead your naming scheme needs to have the variables\. If you want to use the original scene name and use season folders you need to setup your renaming pattern to use season folders and then the release name variable\.

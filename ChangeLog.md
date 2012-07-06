@@ -4,7 +4,16 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ## *development*
 
-* ...
+* Custom Naming\. Pull [#425](https://github.com/midgetspy/Sick-Beard/pull/425)
+  > Rewrite of the renaming ability of sickbeard so that it is much more flexible\. Users now have much more control on how an episode can be renamed, how season folders work, and more\. Air-By-Date shows can have its own naming scheme as well\. Additionally a preview screen is added before the 'Rename Episodes' is used from the _displayShow_ page\. 
+
+* **SB-API** bumped to v0.3\. Pull [#415](https://github.com/midgetspy/Sick-Beard/pull/415)
+
+  > Several commands updated to reflect custom_naming related changes\. Such as **season_folder** is now **flatten_folders** with the logic inverse\. Also some additional fields were added to the **episode** command. **episode.setstatus** was modified to allow requesting a whole season besides just an episode along with being able to replace or skip existing downloaded files.
+
+* Fix log message causing list index out of range for ABD failed searches\. Pull [#420](https://github.com/midgetspy/Sick-Beard/pull/420)
+* Change encoding for the **exceptions** from utf-8 textfile to unicode for database\. Pull [#422](https://github.com/midgetspy/Sick-Beard/pull/422)
+* Fix silly upstream error 'NoneType' object has no attribute 'makefile'\. Pull [#423](https://github.com/midgetspy/Sick-Beard/pull/423)
 
 ## build 496 (6/28/2012)
 

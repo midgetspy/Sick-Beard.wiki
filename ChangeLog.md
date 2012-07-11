@@ -18,6 +18,8 @@ Wiki: [[Home]] | [[ChangeLog]]
 
   > Several commands updated to reflect custom_naming related changes\. Such as **season_folder** is now **flatten_folders** with the logic inverse\. Also some additional fields were added to the **episode** command. **episode.setstatus** was modified to allow requesting a whole season besides just an episode along with being able to replace or skip existing downloaded files.
 
+* Fix TVDB geturl exception and added logging for searchTVDBForShowName\. Pull [#410](https://github.com/midgetspy/Sick-Beard/pull/410)
+  > When adding a new show and thetvbd.com times out or isn't available (firewall, bad network connection) the spinning wheel never stops. This because an exception occurs when trying to open the url and it fails internally. 
 * Fix log message causing list index out of range for ABD failed searches\. Pull [#420](https://github.com/midgetspy/Sick-Beard/pull/420)
 * Change encoding for the **exceptions** from utf-8 textfile to unicode for database\. Pull [#422](https://github.com/midgetspy/Sick-Beard/pull/422)
 * Fix silly upstream error 'NoneType' object has no attribute 'makefile'\. Pull [#423](https://github.com/midgetspy/Sick-Beard/pull/423)

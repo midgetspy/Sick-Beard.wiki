@@ -18,7 +18,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 
   > Several commands updated to reflect custom_naming related changes\. Such as **season_folder** is now **flatten_folders** with the logic inverse\. Also some additional fields were added to the **episode** command\. **episode.setstatus** was modified to allow requesting a whole season besides just an episode along with being able to replace or skip existing downloaded files\.
 
-* Summer cleaning of SB CSS/HTML/JS\. Pull [#431](https://github.com/midgetspy/Sick-Beard/pull/431)
+* Prune and cleanup of SickBeard's CSS/HTML/JS\. Pull [#431](https://github.com/midgetspy/Sick-Beard/pull/431)
   * Created new favicon and apple-touch-icon to cover iOS and Android devices (fallback)\.
   * Changed the notifier icons from 16x16 to ?x24 variants\. Created all notifier images from official logos or higher quality sources, trimmed extra whitespace and used png\.
   * Added bootstrap (from twitter) to the project and used their built in classes and helpers to streamline CSS\. Also redid the SB menu leveraging their navbar and dropdown components\.

@@ -14,8 +14,9 @@ Wiki: [[Home]] | [[ChangeLog]]
 
     > Note that the multi-ep scheme does not apply to **%RN**
 
-* **SB-API** bumped to v0.3\. Pull [#415](https://github.com/midgetspy/Sick-Beard/pull/415)
+* **SB-API** bumped to v3\. Pull [#415](https://github.com/midgetspy/Sick-Beard/pull/415)
 
+  > Changed the **SB-API** number scheme from a decimal to a whole number to eliminate the IEEE floating point issue that plagues python 2.5\. (0.2 -> 3)
   > Several commands updated to reflect custom_naming related changes\. Such as **season_folder** is now **flatten_folders** with the logic inverse\. Also some additional fields were added to the **episode** command\. **episode.setstatus** was modified to allow requesting a whole season besides just an episode along with being able to replace or skip existing downloaded files\.
 
 * Prune and cleanup of SickBeard's CSS/HTML/JS\. Pull [#431](https://github.com/midgetspy/Sick-Beard/pull/431)
@@ -34,6 +35,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 * Fix log message causing list index out of range for ABD failed searches\. Pull [#420](https://github.com/midgetspy/Sick-Beard/pull/420)
 * Change encoding for the **exceptions** from utf-8 textfile to unicode for database\. Pull [#422](https://github.com/midgetspy/Sick-Beard/pull/422)
 * Fix silly upstream error 'NoneType' object has no attribute 'makefile'\. Pull [#423](https://github.com/midgetspy/Sick-Beard/pull/423)
+* SB will prune out **'** (single quote) of a showname in efforts to reduce the need of having mis-matched show names when searching, now we will prune out unicode apostrophes **’** as well\.
 
 ## build 496 (6/28/2012)
 

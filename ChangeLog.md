@@ -36,6 +36,11 @@ Wiki: [[Home]] | [[ChangeLog]]
 * Change encoding for the **exceptions** from utf-8 textfile to unicode for database\. Pull [#422](https://github.com/midgetspy/Sick-Beard/pull/422)
 * Fix silly upstream error 'NoneType' object has no attribute 'makefile'\. Pull [#423](https://github.com/midgetspy/Sick-Beard/pull/423)
 * SB will prune out **'** (single quote) of a showname in efforts to reduce the need of having mis-matched show names when searching, now we will prune out unicode apostrophes **’** as well\.
+* Handle other TVDB exceptions like XML errors\. Pull [#421](https://github.com/midgetspy/Sick-Beard/pull/421)
+* Fix for moving associated files when renaming\. Pull [#434](https://github.com/midgetspy/Sick-Beard/pull/434)
+* Fix input for chmodASParent otherwise checks folder against itself\. Pull [#442](https://github.com/midgetspy/Sick-Beard/pull/442)
+* Fix specifyEpisode from opening a new instance to check TVDB\. Pull [#443](https://github.com/midgetspy/Sick-Beard/pull/443)
+* Fix loadEpisodesFromDir if no EP is found in the file\. Pull [#444](https://github.com/midgetspy/Sick-Beard/pull/444)
 
 ## build 496 (6/28/2012)
 

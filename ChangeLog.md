@@ -12,7 +12,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 
     > example: `Season %0S\%RN` This would result in `Season 02\Show.Name.S02E03.HD.TV-RLSGROUP.ext`
 
-    > Note that the multi-ep scheme does not apply to **%RN**
+    > **Note:** The multi-ep scheme does not apply when using **%RN**
 
 * **SB-API** bumped to v3\. Pull [#415](https://github.com/midgetspy/Sick-Beard/pull/415)
 
@@ -34,14 +34,17 @@ Wiki: [[Home]] | [[ChangeLog]]
 * Fix TVDB geturl exception and added logging for searchTVDBForShowName\. Pull [#410](https://github.com/midgetspy/Sick-Beard/pull/410)
   > When adding a new show and thetvbd.com times out or isn't available (firewall, bad network connection) the spinning wheel never stops\. This because an exception occurs when trying to open the url and it fails internally\. 
 * Fix log message causing list index out of range for ABD failed searches\. Pull [#420](https://github.com/midgetspy/Sick-Beard/pull/420)
+* Handle other TVDB exceptions like XML errors\. Pull [#421](https://github.com/midgetspy/Sick-Beard/pull/421)
 * Change encoding for the **exceptions** from utf-8 textfile to unicode for database\. Pull [#422](https://github.com/midgetspy/Sick-Beard/pull/422)
 * Fix silly upstream error 'NoneType' object has no attribute 'makefile'\. Pull [#423](https://github.com/midgetspy/Sick-Beard/pull/423)
 * SB will prune out **'** (single quote) of a showname in efforts to reduce the need of having mis-matched show names when searching, now we will prune out unicode apostrophes **’** as well\.
-* Handle other TVDB exceptions like XML errors\. Pull [#421](https://github.com/midgetspy/Sick-Beard/pull/421)
 * Fix for moving associated files when renaming\. Pull [#434](https://github.com/midgetspy/Sick-Beard/pull/434)
 * Fix input for chmodASParent otherwise checks folder against itself\. Pull [#442](https://github.com/midgetspy/Sick-Beard/pull/442)
-* Fix specifyEpisode from opening a new instance to check TVDB\. Pull [#443](https://github.com/midgetspy/Sick-Beard/pull/443)
-* Fix loadEpisodesFromDir if no EP is found in the file\. Pull [#444](https://github.com/midgetspy/Sick-Beard/pull/444)
+* Fix _specifyEpisode_ from opening a new instance to check TVDB\. Pull [#443](https://github.com/midgetspy/Sick-Beard/pull/443)
+* Fix _loadEpisodesFromDir_ if no EP is found in the file\. Pull [#444](https://github.com/midgetspy/Sick-Beard/pull/444)
+* Fix _delete_empty_folders_, as we need dirname not basename when iterating\. Pull [#448](https://github.com/midgetspy/Sick-Beard/pull/448)
+* Fix **newznab** providers to find proper/repacks\. Pull [#449](https://github.com/midgetspy/Sick-Beard/pull/449)
+* Do not log error on _update_library_ when _sickbeard.USE_XBMC_ is not set\. Pull [#450](https://github.com/midgetspy/Sick-Beard/pull/450)
 
 ## build 496 (6/28/2012)
 

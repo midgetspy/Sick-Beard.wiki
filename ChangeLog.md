@@ -21,25 +21,25 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 * Prune and cleanup of SickBeard's CSS/HTML/JS\. Pull [#431](https://github.com/midgetspy/Sick-Beard/pull/431)
   * Created new favicon and apple-touch-icon to cover iOS and Android devices (fallback)\.
-  * Changed the notifier icons from 16x16 to ?x24 variants\. Created all notifier images from official logos or higher quality sources, trimmed extra whitespace and used png\.
+  * Changed the notifier icons from 16x16 to **?x24** variants\. Created all notifier images from official logos or higher quality sources, trimmed extra whitespace and used png\.
   * Added bootstrap (from twitter) to the project and used their built in classes and helpers to streamline CSS\. Also redid the SB menu leveraging their navbar and dropdown components\.
   * Added CSS sprite (mimics the glyph icons used in the menu) for config root page\.
-  * Appending the sickbeard pid (sbPID) to the css and js filenames requests as a method of cache busting\.
-  * Optimized sickbeard logo as previously we used a larger image and scaled it down, now we use an exact image as well as have all our images ran through optipng to save some extra bytes\.
+  * Appending the sickbeard process id (**sbPID**) to the css and js filenames requests as a method of cache busting\.
+  * Optimized SB logo as previously we used a larger image and scaled it down, now we use an exact image as well as have all our images ran through optipng to save some extra bytes\.
   * Added **nzb.su** and **dognzb** images rather than just have sb use the default nn one\.
-  * Changed over the search provider images from .gif to .png, using official sources\.
+  * Changed over the search provider images from \.gif to **\.png**, used official sources\.
   * There are countless other changes made during the clean up process, clear browser cache if you notice anything odd\.
   * Changed the body background image\. Pull [#437](https://github.com/midgetspy/Sick-Beard/pull/437)
 
 * Fix TVDB geturl exception and added logging for searchTVDBForShowName\. Pull [#410](https://github.com/midgetspy/Sick-Beard/pull/410)
-  > When adding a new show and thetvbd.com times out or isn't available (firewall, bad network connection) the spinning wheel never stops\. This because an exception occurs when trying to open the url and it fails internally\. 
+  > When adding a new show and thetvbd\.com times out or isn't available (firewall, bad network connection) the spinning wheel never stops\. This because an exception occurs when trying to open the url and it fails internally\. 
 * Fix log message causing list index out of range for ABD failed searches\. Pull [#420](https://github.com/midgetspy/Sick-Beard/pull/420)
 * Handle other TVDB exceptions like XML errors\. Pull [#421](https://github.com/midgetspy/Sick-Beard/pull/421)
 * Change encoding for the **exceptions** from utf-8 textfile to unicode for database\. Pull [#422](https://github.com/midgetspy/Sick-Beard/pull/422)
 * Fix silly upstream error 'NoneType' object has no attribute 'makefile'\. Pull [#423](https://github.com/midgetspy/Sick-Beard/pull/423)
 * SB will prune out **'** (single quote) of a showname in efforts to reduce the need of having mis-matched show names when searching, now we will prune out unicode apostrophes **’** as well\.
 * Fix for moving associated files when renaming\. Pull [#434](https://github.com/midgetspy/Sick-Beard/pull/434)
-* Fix input for chmodASParent otherwise checks folder against itself\. Pull [#442](https://github.com/midgetspy/Sick-Beard/pull/442)
+* Fix input for _chmodASParent_ otherwise checks folder against itself\. Pull [#442](https://github.com/midgetspy/Sick-Beard/pull/442)
 * Fix _specifyEpisode_ from opening a new instance to check TVDB\. Pull [#443](https://github.com/midgetspy/Sick-Beard/pull/443)
 * Fix _loadEpisodesFromDir_ if no EP is found in the file\. Pull [#444](https://github.com/midgetspy/Sick-Beard/pull/444)
 * Fix _delete_empty_folders_, as we need dirname not basename when iterating\. Pull [#448](https://github.com/midgetspy/Sick-Beard/pull/448)

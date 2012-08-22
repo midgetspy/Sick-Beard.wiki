@@ -30,6 +30,7 @@ Wiki: [[Home]] | [[ChangeLog]]
   * Changed over the search provider images from \.gif to **\.png**, used official sources\.
   * There are countless other changes made during the clean up process, clear browser cache if you notice anything odd\.
   * Changed the body background image\. Pull [#437](https://github.com/midgetspy/Sick-Beard/pull/437)
+  * Widen content wrapper, move **Paused** column on the _Manage_ page\. Pull [#457](https://github.com/midgetspy/Sick-Beard/pull/457)
 
 * Fix TVDB geturl exception and added logging for searchTVDBForShowName\. Pull [#410](https://github.com/midgetspy/Sick-Beard/pull/410)
   > When adding a new show and thetvbd\.com times out or isn't available (firewall, bad network connection) the spinning wheel never stops\. This because an exception occurs when trying to open the url and it fails internally\. 

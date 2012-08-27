@@ -32,6 +32,9 @@ Wiki: [[Home]] | [[ChangeLog]]
   * Changed the body background image\. Pull [#437](https://github.com/midgetspy/Sick-Beard/pull/437)
   * Widen content wrapper, move **Paused** column on the _Manage_ page\. Pull [#457](https://github.com/midgetspy/Sick-Beard/pull/457)
 
+* Added **zip** support to the **tvdb_api**\. Pull [#439](https://github.com/midgetspy/Sick-Beard/pull/439)
+  > This was required to work around the malformed XML being returned from tvdb's website due to large files and timeouts (such as The Daily Show)\. Now, we grab the zip and pull the xml out of the file\.
+
 * Fix TVDB geturl exception and added logging for searchTVDBForShowName\. Pull [#410](https://github.com/midgetspy/Sick-Beard/pull/410)
   > When adding a new show and thetvbd\.com times out or isn't available (firewall, bad network connection) the spinning wheel never stops\. This because an exception occurs when trying to open the url and it fails internally\. 
 * Fix log message causing list index out of range for ABD failed searches\. Pull [#420](https://github.com/midgetspy/Sick-Beard/pull/420)
@@ -60,7 +63,7 @@ Wiki: [[Home]] | [[ChangeLog]]
   > Add configurable start-stop-daemon options **extra_ssd_ops**
 
   > Add /etc/default variables for easier copy/paste
-
+* Catch submission of manual post-processing with no directory set\. Pull [#408](https://github.com/midgetspy/Sick-Beard/pull/408)
 
 ## build 496 (6/28/2012)
 

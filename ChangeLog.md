@@ -2,7 +2,12 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ***
 
+
 ## *development*
+
+* xxx
+
+## build 497 (09/04/2012)
 
 * Rewrite of the renaming ability of sickbeard so that it is much more flexible\. Pull [#425](https://github.com/midgetspy/Sick-Beard/pull/425)
   > Users now have much more control on how an episode can be renamed, how season folders work, and more\. Air-By-Date shows can have its own naming scheme as well\. Additionally a preview screen is added before the 'Rename Episodes' is used from the _displayShow_ page\.
@@ -65,7 +70,7 @@ Wiki: [[Home]] | [[ChangeLog]]
   > Add /etc/default variables for easier copy/paste
 * Catch submission of manual post-processing with no directory set\. Pull [#408](https://github.com/midgetspy/Sick-Beard/pull/408)
 
-## build 496 (6/28/2012)
+## build 496 (06/28/2012)
 
 * Fix **Newzbin** provider for detecting SD content (merging `H.264` and `x264` attributes into a single `H.264/x264` attribute)\. Pull [#387](https://github.com/midgetspy/Sick-Beard/pull/387)
 * Modified **BTN** provider to use their API rather than RSS, this adds support for backlog searches\. Pull [#392](https://github.com/midgetspy/Sick-Beard/pull/392)
@@ -87,7 +92,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ***
 
-## build 495 (4/29/2012)
+## build 495 (04/29/2012)
 
 * Added unittest, using travis-ci to run them against python 2.5, 2.6, 2.7 for quality testing\. Pull [#376](https://github.com/midgetspy/Sick-Beard/pull/376)
 * Ignore `.AppleDouble` and `.DS_Store` when post-processing\. Pull [#333](https://github.com/midgetspy/Sick-Beard/pull/333)
@@ -122,7 +127,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ***
 
-## build 494 (3/25/2012)
+## build 494 (03/25/2012)
 
 * Migrate users from nzbs.org to **beta**.nzbs.org\.
 * Modified regex for the **SD.x264** format to include any separator instead of just `.` in the filename\.
@@ -161,7 +166,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 ***
 
-## build 493 (2/25/2012)
+## build 493 (02/25/2012)
 
 * Added the ability to use http or http**s** for SB\.
   * Added `ssl` argument to _autoProcessTV.cfg_ to direct to **0** for HTTP / **1** for HTTPS\.

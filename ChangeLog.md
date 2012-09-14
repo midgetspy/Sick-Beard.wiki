@@ -58,7 +58,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 * Fix helpers.make_dirs on creating **UNC** paths under windows\. Pull [#459](https://github.com/midgetspy/Sick-Beard/pull/459)
 * Change how _testRename_ handles files with invalid locations\. Pull [#460](https://github.com/midgetspy/Sick-Beard/pull/460)
   > prevents the exception: Cannot find 'location' while searching for 'location'
-* Change the _init\.ubuntu_ config part like _init\.fedora_\. Pull [#462](https://github.com/midgetspy/Sick-Beard/pull/462)
+* Change the _init\.ubuntu_ config part like _init\.fedora_\. Pull [#462](https://github.com/midgetspy/Sick-Beard/pull/462) & Pull [#472](https://github.com/midgetspy/Sick-Beard/pull/472)
   > Change default to **/opt/sickbeard** instead of ~/.sickbeard
 
   > No need to edit **init.ubuntu** anymore\.
@@ -69,6 +69,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 
   > Add /etc/default variables for easier copy/paste
 * Catch submission of manual post-processing with no directory set\. Pull [#408](https://github.com/midgetspy/Sick-Beard/pull/408)
+* Fix socket error exception in _retrieve_exceptions()_\. Pull [#474](https://github.com/midgetspy/Sick-Beard/pull/474)
 
 ## build 496 (06/28/2012)
 

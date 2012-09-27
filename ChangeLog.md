@@ -19,6 +19,8 @@ Wiki: [[Home]] | [[ChangeLog]]
 
     > **Note:** The multi-ep scheme does not apply when using **%RN**
 
+Please view the following page for further information about [Custom-Naming](https://github.com/midgetspy/Sick-Beard/wiki/Custom-Naming)!
+
 * **SB-API** bumped to v3\. Pull [#415](https://github.com/midgetspy/Sick-Beard/pull/415)
 
   > Changed the **SB-API** number scheme from a decimal to a whole number to eliminate the IEEE floating point issue that plagues python 2.5\. (0.2 -> 3)

@@ -19,7 +19,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 
     > **Note:** The multi-ep scheme does not apply when using **%RN**
 
-Please view the following page for further information about [Custom-Naming](https://github.com/midgetspy/Sick-Beard/wiki/Custom-Naming)!
+##### Please view the following page for further information about [Custom-Naming](https://github.com/midgetspy/Sick-Beard/wiki/Custom-Naming)!
 
 * **SB-API** bumped to v3\. Pull [#415](https://github.com/midgetspy/Sick-Beard/pull/415)
 

@@ -7,7 +7,7 @@ Wiki: [[Home]] | [[ChangeLog]]
 
 * xxx
 
-## master (09/05/2012) -- want further testing before new build
+## master (10/05/2012) -- want further testing before new build
 
 * Rewrite of the renaming ability of sickbeard so that it is much more flexible\. Pull [#425](https://github.com/midgetspy/Sick-Beard/pull/425)
   > Users now have much more control on how an episode can be renamed, how season folders work, and more\. Air-By-Date shows can have its own naming scheme as well\. Additionally a preview screen is added before the 'Rename Episodes' is used from the _displayShow_ page\.
@@ -72,6 +72,7 @@ Wiki: [[Home]] | [[ChangeLog]]
   > Add /etc/default variables for easier copy/paste
 * Catch submission of manual post-processing with no directory set\. Pull [#408](https://github.com/midgetspy/Sick-Beard/pull/408)
 * Fix socket error exception in _retrieve_exceptions()_\. Pull [#474](https://github.com/midgetspy/Sick-Beard/pull/474)
+* Tons of other minor changes\. Pull [#481](https://github.com/midgetspy/Sick-Beard/pull/481) [#489](https://github.com/midgetspy/Sick-Beard/pull/489)
 
 ## build 496 (06/28/2012)
 

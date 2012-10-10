@@ -1,4 +1,7 @@
-Wiki: [[Home]] | [[ChangeLog]]
+Wiki: [[Home]] | [[ChangeLog]] [[Custom-Naming]]
+
+## Custom Naming
+Some additional information about the recent variable replacement naming system\.
 
 ## Change Log
 The change log for the latest binary builds can be found at: [[ChangeLog]]\.

@@ -1,3 +1,5 @@
+Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
+
 # Naming
 
 We have finally provided the user much greater control over renaming in SickBeard, starting with build **497**.

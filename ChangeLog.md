@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[ChangeLog]]
+Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 

@@ -7,7 +7,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * xxx
 
-## master (10/05/2012) -- want further testing before new build
+## build 497 (04/29/2012)
 
 * Rewrite of the renaming ability of sickbeard so that it is much more flexible\. Pull [#425](https://github.com/midgetspy/Sick-Beard/pull/425)
   > Users now have much more control on how an episode can be renamed, how season folders work, and more\. Air-By-Date shows can have its own naming scheme as well\. Additionally a preview screen is added before the 'Rename Episodes' is used from the _displayShow_ page\.

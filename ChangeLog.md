@@ -5,7 +5,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* xxx
+* Minor bug fixes
+  *  Ignore invalid air-by-date configs if custom abd is disabled
+  *  Fix crash in proper/repack thread, 'NoneType' object has no attribute 'replace'
 
 ## build 497 (10/16/2012)
 

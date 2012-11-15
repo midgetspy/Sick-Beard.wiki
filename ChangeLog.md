@@ -9,6 +9,25 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   *  Ignore invalid air-by-date configs if custom abd is disabled
   *  Fix crash in proper/repack thread, 'NoneType' object has no attribute 'replace'
 
+* XBMC notifier rewrite to support Frodo (xbmc12)\. Pull [#524](https://github.com/midgetspy/Sick-Beard/pull/524)
+  >  Notifier will query xbmc host to see if it should use the legacy (http-api) or the newer (json-rpc) methods\.
+  >  Now we only send the library update commands to the FIRST host in the list if there are multiple ones defined (fix for those that have a multi xbmc setup with sql backend)\.
+
+* Fix Newzbab providers (nzb.su) that use sphinx, as when SB searches for shows without a tvrage id we were searching with an invalid delimiter\. Pull [#525](https://github.com/midgetspy/Sick-Beard/pull/525)
+
+* Fix _Backlog Overview_ from having funky sorting issues with high season/episode numbering\. Pull [#516](https://github.com/midgetspy/Sick-Beard/pull/516)
+
+* Make the arrows on the _displayShow_ page act like a circular linked list\. Pull [#515](https://github.com/midgetspy/Sick-Beard/pull/515)
+
+* Cleanup _newShow_ / _quality chooser_ to re-size the page height when switching from/to the 'Custom' quality dropdown\. Pull [#513](https://github.com/midgetspy/Sick-Beard/pull/513)
+
+* Update the git related pull_regex in _versionChecker_ so it works for non-english users\. Pull [#511](https://github.com/midgetspy/Sick-Beard/pull/511)
+
+* Rewrite of _saveSearch()_\. Pull [#509](https://github.com/midgetspy/Sick-Beard/pull/509)
+
+* Cleanup the initialization / writing of sickbeard's config.ini, also write config with UTF-8 encoding to prevent malformed when attempting to save the config with a unicode value\. Pull [#503](https://github.com/midgetspy/Sick-Beard/pull/503)
+
+
 ## build 497 (10/16/2012)
 
 * Rewrite of the renaming ability of sickbeard so that it is much more flexible\. Pull [#425](https://github.com/midgetspy/Sick-Beard/pull/425)

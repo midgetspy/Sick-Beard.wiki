@@ -23,7 +23,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Update the git related pull_regex in _versionChecker_ so it works for non-english users\. Pull [#511](https://github.com/midgetspy/Sick-Beard/pull/511)
 
-* Rewrite of _saveSearch()_\. Pull [#509](https://github.com/midgetspy/Sick-Beard/pull/509)
+* Rewrite of the `Config > Search` saving routine _saveSearch()_\. Pull [#509](https://github.com/midgetspy/Sick-Beard/pull/509)
 
 * Cleanup the initialization / writing of sickbeard's config.ini, also write config with UTF-8 encoding to prevent malformed when attempting to save the config with a unicode value\. Pull [#503](https://github.com/midgetspy/Sick-Beard/pull/503)
 

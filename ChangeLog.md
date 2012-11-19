@@ -25,7 +25,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Rewrite of the `Config > Search` saving routine _saveSearch()_\. Pull [#509](https://github.com/midgetspy/Sick-Beard/pull/509)
 
-* Cleanup the initialization / writing of sickbeard's config.ini, also write config with UTF-8 encoding to prevent malformed when attempting to save the config with a unicode value\. Pull [#503](https://github.com/midgetspy/Sick-Beard/pull/503)
+* Cleanup the initialization / writing of sickbeard's config.ini\. Pull [#503](https://github.com/midgetspy/Sick-Beard/pull/503)
+
+* Fix page bg image on scrolling, add `.mp4` files with unknown quality to the SD assumed quality, sort the splitQuality output so it reflects the internal values correctly (lowest to best)\. Pull [#529](https://github.com/midgetspy/Sick-Beard/pull/529)
 
 * Minor bug fixes
   *  Ignore invalid air-by-date configs if custom abd is disabled

@@ -9,7 +9,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Treat episodes on TVDB with the airdate of `0000-00-00` the same as if it was not set to anything.  
 
-      >  This resolves tv.py throwing: `Malformed air date retrieved from TVDB`
+      >  This resolves tv.py throwing: `Malformed air date retrieved from TVDB`  
       >  This resolves tvrage.py throwing: `Error encountered while checking TVRage<->TVDB sync: year is out of range`
 
   * Upgrade _tvdb_api_ from 1.7.2 -> 1.8.2

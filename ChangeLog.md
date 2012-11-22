@@ -13,15 +13,15 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
       >  This resolves tvrage.py throwing: `Error encountered while checking TVRage<->TVDB sync: year is out of range`
 
   * Upgrade _tvdb_api_ from 1.7.2 -> 1.8.2
-      >  Should resolve cache issues with regards to users that are unable to write to the cache, depending on how the 'tmp' permissions are set up.
+      >  Should resolve cache issues with regards to users that are unable to write to the cache, depending on how the 'tmp' permissions are set up\.
 
   * Correctly sort shows on homepage that have 0 ep downloaded. (0/# sorts lower than 1/#)
 
-  *  Fix **SB-API** `show.addnew` and `show.addexisting` when adding a show from tvdbid that contain no name.  
-      >  As this resulted in the show creation folder called `None`.
+  *  Fix **SB-API** `show.addnew` and `show.addexisting` when adding a show from tvdbid that contain no name\.  
+      >  As this resulted in the show creation folder called `None`\.
 
-  * Fix **SB-API** `sb.searchTVDB` call on returning incorrect data for a tvdbid that contains no name.
-      >  Report the failure to add a show to sb because it has no episode/season data rather than saying it has no name and to delete the .nfo file.
+  * Fix **SB-API** `sb.searchTVDB` call on returning incorrect data for a tvdbid that contains no name\.
+      >  Report the failure to add a show to sb because it has no episode/season data rather than saying it has no name and to delete the \.nfo file\.
 
 * XBMC notifier rewrite to support XBMC v12 (frodo)\. Pull [#524](https://github.com/midgetspy/Sick-Beard/pull/524)
   >  Notifier will query xbmc host to see if it should use the legacy (http-api) or the newer (json-rpc) methods\.
@@ -41,9 +41,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Update the git related pull_regex in _versionChecker_ so it works for non-english users\. Pull [#511](https://github.com/midgetspy/Sick-Beard/pull/511)
 
-* Rewrite of the `Config > Search` saving routine _saveSearch()_\. Pull [#509](https://github.com/midgetspy/Sick-Beard/pull/509)
-
-* Cleanup the initialization / writing of sickbeard's config.ini\. Pull [#503](https://github.com/midgetspy/Sick-Beard/pull/503)
+* Cleanup the initialization / writing of sickbeard's _config\.ini_\. Pull [#503](https://github.com/midgetspy/Sick-Beard/pull/503)
 
 * Fix page bg image on scrolling, add `.mp4` files with unknown quality to the SD assumed quality, sort the splitQuality output so it reflects the internal values correctly (lowest to best)\. Pull [#529](https://github.com/midgetspy/Sick-Beard/pull/529)
 

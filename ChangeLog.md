@@ -5,7 +5,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Misc **TVDB** related fixes\. Pull [#527](https://github.com/midgetspy/Sick-Beard/pull/527)
+* Misc **TVDB** related fixes\. Pull [#527](https://github.com/midgetspy/Sick-Beard/pull/527) [#538](https://github.com/midgetspy/Sick-Beard/pull/538)
 
   * Treat episodes on TVDB with the airdate of `0000-00-00` the same as if it was not set to anything.  
 
@@ -37,7 +37,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Make the arrows on the _displayShow_ page act like a circular linked list\. Pull [#515](https://github.com/midgetspy/Sick-Beard/pull/515)
 
-* Cleanup _newShow_ / _quality chooser_ to re-size the page height when switching from/to the 'Custom' quality dropdown\. Pull [#513](https://github.com/midgetspy/Sick-Beard/pull/513)
+* Cleanup _newShow_ / _quality chooser_ to re-size the page height when switching from/to the 'Custom' quality dropdown\. Pull [#513](https://github.com/midgetspy/Sick-Beard/pull/513) [#540](https://github.com/midgetspy/Sick-Beard/pull/540)
 
 * Update the git related pull_regex in _versionChecker_ so it works for non-english users\. Pull [#511](https://github.com/midgetspy/Sick-Beard/pull/511)
 

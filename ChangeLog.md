@@ -31,6 +31,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   >  Also changed, we send the library update commands only to the FIRST host in the list if there are multiple ones defined (fix for those that have a multi xbmc setup with sql backend)\.
 
+* Added "Extend (Limited, E-prefixed)" multi-ep naming scheme of E##-E##\. Pull [#510](https://github.com/midgetspy/Sick-Beard/pull/510)
+  >  This was added since our current Limited format (E##-##) is not Plex friendly
+
 * Fix Newzbab providers (nzb.su) that use sphinx, as when SB searches for shows without a tvrage id we were searching with an invalid delimiter\. Pull [#525](https://github.com/midgetspy/Sick-Beard/pull/525)
 
 * Fix _Backlog Overview_ from having funky sorting issues with high season/episode numbering\. Pull [#516](https://github.com/midgetspy/Sick-Beard/pull/516)

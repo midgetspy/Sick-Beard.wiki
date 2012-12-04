@@ -35,6 +35,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fix _Backlog Overview_ from having funky sorting issues with high season/episode numbering\. Pull [#516](https://github.com/midgetspy/Sick-Beard/pull/516)
 
+* Fix global backlog date from being reset when the limited backlog (startup) ran\. Pull [#535](https://github.com/midgetspy/Sick-Beard/pull/535)
+
 * Make the arrows on the _displayShow_ page act like a circular linked list\. Pull [#515](https://github.com/midgetspy/Sick-Beard/pull/515)
 
 * Cleanup _newShow_ / _quality chooser_ to re-size the page height when switching from/to the 'Custom' quality dropdown\. Pull [#513](https://github.com/midgetspy/Sick-Beard/pull/513) [#540](https://github.com/midgetspy/Sick-Beard/pull/540) [#544](https://github.com/midgetspy/Sick-Beard/pull/544)

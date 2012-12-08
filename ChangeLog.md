@@ -42,16 +42,18 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Make the arrows on the _displayShow_ page act like a circular linked list\. Pull [#515](https://github.com/midgetspy/Sick-Beard/pull/515)
 
-* Cleanup _newShow_ / _quality chooser_ to re-size the page height when switching from/to the 'Custom' quality dropdown\. Pull [#513](https://github.com/midgetspy/Sick-Beard/pull/513) [#540](https://github.com/midgetspy/Sick-Beard/pull/540) [#544](https://github.com/midgetspy/Sick-Beard/pull/544)
+* Cleanup _newShow_ / _quality chooser_ to re-size the page height when switching from/to the 'Custom' quality dropdown\. Pull [#513](https://github.com/midgetspy/Sick-Beard/pull/513) [#540](https://github.com/midgetspy/Sick-Beard/pull/540) [#544](https://github.com/midgetspy/Sick-Beard/pull/544) [#546](https://github.com/midgetspy/Sick-Beard/pull/546)
 
 * Update the git related pull_regex in _versionChecker_ so it works for non-english users\. Pull [#511](https://github.com/midgetspy/Sick-Beard/pull/511)
 
 * Cleanup the initialization / writing of sickbeard's _config\.ini_\. Pull [#503](https://github.com/midgetspy/Sick-Beard/pull/503)
 
+* Tweaked the browser/autocomplete routine so known junk folders are not to be displayed\. Pull [#545](https://github.com/midgetspy/Sick-Beard/pull/545)
+
 * Fix background image for very long webpages, add `.mp4` files with unknown quality to the SD assumed quality, sort the splitQuality output so it reflects the internal values correctly (lowest to best)\. Pull [#529](https://github.com/midgetspy/Sick-Beard/pull/529)
 
 * Minor bug fixes
-  *  Ignore invalid air-by-date configs if custom abd is disabled
+  *  Ignore invalid air-by-date configs if custom air-by-date is disabled
   *  Fix crash in proper/repack thread, 'NoneType' object has no attribute 'replace'
 
 

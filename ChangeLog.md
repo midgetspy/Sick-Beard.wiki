@@ -5,6 +5,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Remove providers that no longer exist; **NZBMatrix**, **Newzbin**
+
 * Misc **TVDB** related fixes\. Pull [#527](https://github.com/midgetspy/Sick-Beard/pull/527) [#538](https://github.com/midgetspy/Sick-Beard/pull/538)
 
   * Treat episodes on TVDB with the airdate of `0000-00-00` the same as if it was not set to anything.  

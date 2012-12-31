@@ -7,7 +7,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Further cleanup of invalid providers...
 
-## build 498 (12/31/2012)
+## build 499 (12/31/2012)
 
 * Remove providers that no longer exist; **NZBMatrix**, **Newzbin**
 

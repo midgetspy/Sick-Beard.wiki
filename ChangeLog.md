@@ -5,6 +5,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Further cleanup of invalid providers...
+
+## build 498 (12/31/2012)
+
 * Remove providers that no longer exist; **NZBMatrix**, **Newzbin**
 
 * Misc **TVDB** related fixes\. Pull [#527](https://github.com/midgetspy/Sick-Beard/pull/527) [#538](https://github.com/midgetspy/Sick-Beard/pull/538)

@@ -5,6 +5,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Update **Womble** provider RSS section from `TV` to `TV-x264`\. Since the `TV` section has not had any new content since Nov of 2011\. Pull [#559](https://github.com/midgetspy/Sick-Beard/pull/559)
+
 * Further cleanup of invalid providers...
 
 ## build 499 (12/31/2012)
@@ -62,6 +64,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   *  Ignore invalid air-by-date configs if custom air-by-date is disabled
   *  Fix crash in proper/repack thread, 'NoneType' object has no attribute 'replace'
 
+
+## build 498 (12/31/2012)
+
+* Was removed due to it missing the inclusion of openSSL.. was the first build off a fresh os reinstall and it was missed. So we fixed and bumped to a new version. Sorry about that!
 
 ## build 497 (10/16/2012)
 

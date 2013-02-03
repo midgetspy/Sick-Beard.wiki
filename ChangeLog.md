@@ -2,7 +2,6 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 
-
 ## *development*
 
 * Update **Womble** provider RSS section from `TV` to `TV-x264`\. The `TV` section had not had any new content in it for over a year now\. Pull [#559](https://github.com/midgetspy/Sick-Beard/pull/559)
@@ -11,6 +10,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Updated **TVDB** URL for the getseries request to use the fully qualified domain name (www was missing)\. Pull [#560](https://github.com/midgetspy/Sick-Beard/pull/560)
   >  In response to: http://www.sickbeard.com/forums/viewtopic.php?f=3&t=6055&p=28691
+
+* Fixed some bugs with episodes ending up in an unknown state causing errors
+
+***
 
 ## build 499 (12/31/2012)
 
@@ -67,10 +70,13 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   *  Ignore invalid air-by-date configs if custom air-by-date is disabled
   *  Fix crash in proper/repack thread, 'NoneType' object has no attribute 'replace'
 
+***
 
 ## build 498 (12/31/2012)
 
 * Was removed due to it missing the inclusion of openSSL.. was the first build off a fresh os reinstall and it was missed. So we fixed and bumped to a new version. Sorry about that!
+
+***
 
 ## build 497 (10/16/2012)
 
@@ -138,6 +144,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Catch submission of manual post-processing with no directory set\. Pull [#408](https://github.com/midgetspy/Sick-Beard/pull/408)
 * Fix socket error exception in _retrieve_exceptions()_\. Pull [#474](https://github.com/midgetspy/Sick-Beard/pull/474)
 * Tons of other minor changes\. Pull [#481](https://github.com/midgetspy/Sick-Beard/pull/481) [#489](https://github.com/midgetspy/Sick-Beard/pull/489)
+
+***
 
 ## build 496 (06/28/2012)
 

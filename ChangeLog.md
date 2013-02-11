@@ -6,6 +6,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Added three additional newznab providers to SB by default; Usenet-Crawler, NZBFinder, and NZBGeek\.
 
+* Updated **NZBs'R'US** to support backlog searching and which categories to search within\. Pull [#566](https://github.com/midgetspy/Sick-Beard/pull/566)
+
 * Update **Womble** provider RSS section from `TV` to `TV-x264`\. The `TV` section had not had any new content in it for over a year now\. Pull [#559](https://github.com/midgetspy/Sick-Beard/pull/559)
 
 * Added command line param `--noresize` to override resizing the images served up from the cache even if PIL is installed\. Pull [#539](https://github.com/midgetspy/Sick-Beard/pull/539)

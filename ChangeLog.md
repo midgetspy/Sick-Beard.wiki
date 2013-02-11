@@ -4,7 +4,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Added three additional newznab providers to SB by default; Usenet-Crawler, NZBFinder, and NZBGeek\.
+* Added three additional newznab providers to SB by default; **Usenet-Crawler**, **NZBFinder**, and **NZBGeek**\.
 
 * Updated **NZBs'R'US** to support backlog searching and which categories to search within\. Pull [#566](https://github.com/midgetspy/Sick-Beard/pull/566)
 

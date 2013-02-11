@@ -8,9 +8,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Updated **NZBs'R'US** to support backlog searching and which categories to search within\. Pull [#566](https://github.com/midgetspy/Sick-Beard/pull/566)
 
+* Added provider **TorrentLeech**\. Pull [#565](https://github.com/midgetspy/Sick-Beard/pull/565)
+
 * Update **Womble** provider RSS section from `TV` to `TV-x264`\. The `TV` section had not had any new content in it for over a year now\. Pull [#559](https://github.com/midgetspy/Sick-Beard/pull/559)
 
-* Added command line param `--noresize` to override resizing the images served up from the cache even if PIL is installed\. Pull [#539](https://github.com/midgetspy/Sick-Beard/pull/539)
+* Added start up argument `--noresize` to override resizing the images served up from the cache even if PIL is installed\. Pull [#539](https://github.com/midgetspy/Sick-Beard/pull/539)
 
 * Updated **TVDB** URL for the getseries request to use the fully qualified domain name (www was missing)\. Pull [#560](https://github.com/midgetspy/Sick-Beard/pull/560)
   >  In response to: http://www.sickbeard.com/forums/viewtopic.php?f=3&t=6055&p=28691

@@ -17,6 +17,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Updated **TVDB** URL for the getseries request to use the fully qualified domain name (www was missing)\. Pull [#560](https://github.com/midgetspy/Sick-Beard/pull/560)
   >  In response to: http://www.sickbeard.com/forums/viewtopic.php?f=3&t=6055&p=28691
 
+* Bugfix: When post-processing a release that contains multiple videos, ignore using the same nzbname for all files\. Pull [#588](https://github.com/midgetspy/Sick-Beard/pull/588)
 * Fixed some bugs with episodes ending up in an unknown state causing errors
 * Misc fixes with roman numeral conversion / logging returned data
 

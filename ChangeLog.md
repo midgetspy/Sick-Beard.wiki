@@ -20,7 +20,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Added **NMJv2** notifier for the Networked Media Jukebox 300 and 400 series\. Pull [#593](https://github.com/midgetspy/Sick-Beard/pull/593)
 
-* Fix broken Synology index command set when adding new show/updating\. Pull [#591](https://github.com/midgetspy/Sick-Beard/pull/591)
+* Fix broken **Synology index** command set when adding new show/updating\. Pull [#591](https://github.com/midgetspy/Sick-Beard/pull/591)
 
 * Added start up argument `--noresize` to override resizing the images served up from the cache even if PIL is installed\. Pull [#539](https://github.com/midgetspy/Sick-Beard/pull/539)
 

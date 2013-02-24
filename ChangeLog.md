@@ -8,9 +8,19 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Updated **NZBs'R'US** to support backlog searching and which categories to search within\. Pull [#566](https://github.com/midgetspy/Sick-Beard/pull/566)
 
+* Added provider **OMGwtfNZBS**\. Pull [#595](https://github.com/midgetspy/Sick-Beard/pull/595)
+
+* Added provider **NZBx.co**\. Pull [#567](https://github.com/midgetspy/Sick-Beard/pull/567)
+
 * Added provider **TorrentLeech**\. Pull [#565](https://github.com/midgetspy/Sick-Beard/pull/565)
 
 * Update **Womble** provider RSS section from `TV` to `TV-x264`\. The `TV` section had not had any new content in it for over a year now\. Pull [#559](https://github.com/midgetspy/Sick-Beard/pull/559)
+
+* Remove `beta` from **NZBs.org**\. Pull [#549](https://github.com/midgetspy/Sick-Beard/pull/549)
+
+* Added **NMJv2** notifier for the Networked Media Jukebox 300 and 400 series\. Pull [#593](https://github.com/midgetspy/Sick-Beard/pull/593)
+
+* Fix broken Synology index command set when adding new show/updating\. Pull [#591](https://github.com/midgetspy/Sick-Beard/pull/591)
 
 * Added start up argument `--noresize` to override resizing the images served up from the cache even if PIL is installed\. Pull [#539](https://github.com/midgetspy/Sick-Beard/pull/539)
 
@@ -18,7 +28,13 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   >  In response to: http://www.sickbeard.com/forums/viewtopic.php?f=3&t=6055&p=28691
 
 * Bugfix: When post-processing a release that contains multiple videos, ignore using the same nzbname for all files\. Pull [#588](https://github.com/midgetspy/Sick-Beard/pull/588)
+
+* Differentiate snatched and downloaded on the _displayShow_\. Pull [#350](https://github.com/midgetspy/Sick-Beard/pull/350)
+
+* Tweak the _rootDirs.js_ to aid in solving some bugs\. Pull [#553](https://github.com/midgetspy/Sick-Beard/pull/553)
+
 * Fixed some bugs with episodes ending up in an unknown state causing errors
+
 * Misc fixes with roman numeral conversion / logging returned data
 
 ***

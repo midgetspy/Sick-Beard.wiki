@@ -20,7 +20,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Added **NMJv2** notifier for the Networked Media Jukebox 300 and 400 series\. Pull [#593](https://github.com/midgetspy/Sick-Beard/pull/593)
 
-* Fix broken **Synology index** command set when adding new show/updating\. Pull [#591](https://github.com/midgetspy/Sick-Beard/pull/591)
+* Fix broken **Synology Index** command set when adding new show/updating\. Pull [#591](https://github.com/midgetspy/Sick-Beard/pull/591)
 
 * Added start up argument `--noresize` to override resizing the images served up from the cache even if PIL is installed\. Pull [#539](https://github.com/midgetspy/Sick-Beard/pull/539)
 
@@ -35,7 +35,21 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fixed some bugs with episodes ending up in an unknown state causing errors
 
-* Misc fixes with roman numeral conversion / logging returned data
+* Fixes with episode numbers that are roman numeral conversion (lazy method)
+
+* **XBMC** provider update to fix bugs, add features and restore default behavior\. Pull [#600](https://github.com/midgetspy/Sick-Beard/pull/600)
+
+  * Added GUI/Config option to update only the **first** host in xbmc host list\. 
+
+  * Restored the default behavior of sending updates to **ALL** hosts\.
+
+  * Added SB logo when sending notifications via the JSON-RPC (xbmc12)
+
+  * Fallback to testing the legacy http-api before just giving up on the host:ip -- should fix those running xbmc on xbox/non offical builds
+
+  * Fix the json update_library routine on updating shows with `,` in the path
+
+  * Cleaned up _configNotifications.js_ to make jsLint/Hint happy as well as update code for jquery 1\.9x as `.complete` is depreciated in favor of `.done` for the `$.get` calls.
 
 ***
 

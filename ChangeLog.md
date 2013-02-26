@@ -37,6 +37,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fixes with episode numbers that are roman numeral conversion (lazy method)
 
+* Fix a few bugs on the configProvider page when both the use nzb and use torrent options is disabled\. Also fixed handling when changing the url of an existing custom newznab provider
+
 * **XBMC** provider update to fix bugs, add features and restore default behavior\. Pull [#600](https://github.com/midgetspy/Sick-Beard/pull/600)
 
   * Added GUI/Config option to update only the **first** host in xbmc host list\. 

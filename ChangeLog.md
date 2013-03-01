@@ -4,6 +4,21 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+
+* Added 1080p aired, 1080p web-dl, 1080i/720p mpeg2 (Raw) qualities
+
+  * Adjust CSS/sorting routines to reflect changes, updated quality tags.
+  * Added `.ts` to be assumed RawHD quality
+  * Removed 'unknown' as a possible archive quality from the qualityChosser/sb-api/apibuilder
+
+      >  As this creates an bad scenario where an 1080p bluray appear as 'low quality' or even worse could get replaced by some crap mobile friendly release because of 'unkown' having a higher internal value\.  
+
+  * SB searches by just the show name if the show has only one season which makes sense until the results contain more than the rss feed limit\.
+
+      >  If a show (ex: 'Terra Nova') has 10+ episodes.. so if each ep really came out in the 9 possible qualities (then there is also proper/repacks).. you can easily get over 50 results searching for the show name.. so I added a hack that restores using the S##E## if the show is only one season and has less than 11 episodes total\.  
+
+  * Show `missing.png` on the history page if the provider that was previously used and is no longer in SB/config (deleted/legacy).
+
 * Added three additional newznab providers to SB by default; **Usenet-Crawler**, **NZBFinder**, and **NZBGeek**\.
 
 * Updated **NZBs'R'US** to support backlog searching and which categories to search within\. Pull [#566](https://github.com/midgetspy/Sick-Beard/pull/566)
@@ -14,7 +29,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Added provider **TorrentLeech**\. Pull [#565](https://github.com/midgetspy/Sick-Beard/pull/565)
 
-* Update **Womble** provider RSS section from `TV` to `TV-x264`\. The `TV` section had not had any new content in it for over a year now\. Pull [#559](https://github.com/midgetspy/Sick-Beard/pull/559)
+* Update **Womble** provider RSS section from `TV` to `TV-x264`\. Pull [#559](https://github.com/midgetspy/Sick-Beard/pull/559)
+  > The `TV` section had not had any new content in it for over a year now\.
 
 * Remove `beta` from **NZBs.org**\. Pull [#549](https://github.com/midgetspy/Sick-Beard/pull/549)
 
@@ -24,7 +40,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Added start up argument `--noresize` to override resizing the images served up from the cache even if PIL is installed\. Pull [#539](https://github.com/midgetspy/Sick-Beard/pull/539)
 
-* Updated **TVDB** URL for the getseries request to use the fully qualified domain name (www was missing)\. Pull [#560](https://github.com/midgetspy/Sick-Beard/pull/560)
+* Updated **TVDB** URL for the getseries request to use the fully qualified domain name (**www** was missing)\. Pull [#560](https://github.com/midgetspy/Sick-Beard/pull/560)
   >  In response to: http://www.sickbeard.com/forums/viewtopic.php?f=3&t=6055&p=28691
 
 * Bugfix: When post-processing a release that contains multiple videos, ignore using the same nzbname for all files\. Pull [#588](https://github.com/midgetspy/Sick-Beard/pull/588)

@@ -5,11 +5,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 ## *development*
 
 
-* Added 1080p aired, 1080p web-dl, 1080i/720p mpeg2 (Raw) qualities
+* Added ***1080p aired***, ***1080p web-dl***, ***1080i/720p mpeg2*** (RawHD) qualities
 
-  * Adjust CSS/sorting routines to reflect changes, updated quality tags.
-  * Added `.ts` to be assumed RawHD quality
-  * Removed 'unknown' as a possible archive quality from the qualityChosser/sb-api/apibuilder
+  * Adjust CSS/sorting routines to reflect changes, updated quality tags\. What people previously had as `HD` is now called `HD720p` while the new `HD` template contains HD720p+HD1080p
+  * Added `.ts` to be assumed ***RawHD*** quality
+  * Removed ***UNKNOWN*** as a possible _archive_ quality from the qualityChosser/sb-api/apibuilder
 
       >  As this creates an bad scenario where an 1080p bluray appear as 'low quality' or even worse could get replaced by some crap mobile friendly release because of 'unkown' having a higher internal value\.  
 

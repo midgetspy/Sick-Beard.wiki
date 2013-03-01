@@ -40,7 +40,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Added start up argument `--noresize` to override resizing the images served up from the cache even if PIL is installed\. Pull [#539](https://github.com/midgetspy/Sick-Beard/pull/539)
 
-* Updated **TVDB** URL for the getseries request to use the fully qualified domain name (**www** was missing)\. Pull [#560](https://github.com/midgetspy/Sick-Beard/pull/560)
+* Updated **TVDB** URL for the getseries request to use the fully qualified domain name (***www*** was missing)\. Pull [#560](https://github.com/midgetspy/Sick-Beard/pull/560)
   >  In response to: http://www.sickbeard.com/forums/viewtopic.php?f=3&t=6055&p=28691
 
 * Bugfix: When post-processing a release that contains multiple videos, ignore using the same nzbname for all files\. Pull [#588](https://github.com/midgetspy/Sick-Beard/pull/588)

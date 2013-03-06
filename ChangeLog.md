@@ -5,7 +5,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 ## *development*
 
 
-* Added ***1080p aired***, ***1080p web-dl***, ***1080i/720p mpeg2*** (RawHD) qualities
+* Added ***1080p aired***, ***1080p web-dl***, ***1080i/720p mpeg2*** (RawHD) qualities\. Pull [#564](https://github.com/midgetspy/Sick-Beard/pull/564) [#586](https://github.com/midgetspy/Sick-Beard/pull/586)
 
   * Adjust CSS/sorting routines to reflect changes, updated quality tags\. What people previously had as `HD` is now called `HD720p` while the new `HD` template contains HD720p+HD1080p
   * Added `.ts` to be assumed ***RawHD*** quality

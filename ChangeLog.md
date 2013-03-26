@@ -13,13 +13,13 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
       >  As this creates an bad scenario where an 1080p bluray appear as 'low quality' or even worse could get replaced by some crap mobile friendly release because of 'unkown' having a higher internal value\.  
 
-  * SB searches by just the show name if the show has only one season which makes sense until the results contain more than the rss feed limit\.
+  * SB searches by just the show name if the show has only one season which makes sense until the results contain more than the RSS feed item limit\.
 
-      >  If a show (ex: 'Terra Nova') has 10+ episodes.. so if each ep really came out in the 9 possible qualities (then there is also proper/repacks).. you can easily get over 50 results searching for the show name.. so I added a hack that restores using the S##E## if the show is only one season and has less than 11 episodes total\.  
+      >  If a show (ex: 'Terra Nova') has 10+ episodes.. so if each EP really came out in the 9 possible qualities (then there is also proper/repacks).. you can easily get over 50 results searching for the show name.. so I added a hack that restores using the S##E## if the show is only one season and has less than 11 episodes total\.  
 
   * Show `missing.png` on the history page if the provider that was previously used and is no longer in SB/config (deleted/legacy).
 
-* Added three additional newznab providers to SB by default; **Usenet-Crawler**, **NZBFinder**, and **NZBGeek**\.
+* Added additional newznab provider to SB by default; **Usenet-Crawler**\. ~~, **NZBFinder**, and **NZBGeek**~~
 
 * Updated **NZBs'R'US** to support backlog searching and which categories to search within\. Pull [#566](https://github.com/midgetspy/Sick-Beard/pull/566)
 
@@ -65,7 +65,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Fallback to testing the legacy http-api before just giving up on the host:ip -- should fix those running xbmc on xbox/non offical builds
 
-  * Fix the json update_library routine on updating shows with `,` in the path
+  * ~~ Fix the json update_library routine on updating shows with `,` in the path ~~ Bug fixed in 12\.**1**
 
   * Cleaned up _configNotifications.js_ to make jsLint/Hint happy as well as update code for jquery 1\.9x as `.complete` is depreciated in favor of `.done` for the `$.get` calls.
 

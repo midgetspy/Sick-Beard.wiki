@@ -158,7 +158,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   * Changed the notifier icons from 16x16 to **?x24** variants\. Created all notifier images from official logos or higher quality sources, trimmed extra whitespace and used png\.
   * Added bootstrap (from twitter) to the project and used their built in classes and helpers to streamline CSS\. Also redid the SB menu leveraging their navbar and dropdown components\.
   * Added CSS sprite (mimics the glyph icons used in the menu) for config root page\.
-  * Appending the sickbeard process id (**sbPID**) to the css and js filenames requests as a method of cache busting\.
+  * Appending the sickbeard process id \(**sbPID**\) to the css and js filenames requests as a method of cache busting\.
   * Optimized SB logo as previously we used a larger image and scaled it down, now we use an exact image as well as have all our images ran through optipng to save some extra bytes\.
   * Added **nzb.su** and **dognzb** images rather than just have sb use the default nn one\.
   * Changed over the search provider images from \.gif to **\.png**, used official sources\.

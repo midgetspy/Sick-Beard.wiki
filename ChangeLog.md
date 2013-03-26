@@ -65,7 +65,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Fallback to testing the legacy http-api before just giving up on the host:ip -- should fix those running xbmc on xbox/non offical builds
 
-  * ~~Fix the json update_library routine on updating shows with `,` in the path~~ Bug was fixed in 12\.**1** update\. [#637](https://github.com/midgetspy/Sick-Beard/pull/564) [#586](https://github.com/midgetspy/Sick-Beard/pull/637)
+  * ~~Fix the json update_library routine on updating shows with `,` in the path~~ Bug was fixed in 12\.<b>1</b> update\. [#637](https://github.com/midgetspy/Sick-Beard/pull/564) [#586](https://github.com/midgetspy/Sick-Beard/pull/637)
 
   * Cleaned up _configNotifications.js_ to make jsLint/Hint happy as well as update code for jquery 1\.9x as `.complete` is depreciated in favor of `.done` for the `$.get` calls.
 
@@ -286,7 +286,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   * This provides better security and saves a http request (no IE6/7 support as you need a html5 capable browser)\.
   * This affected the _manual post-process_ page only -- we populate/store the last successfully processed path\.
   * The switch from using cookies reduces the need for: _jquery.cookie.js_, _jquery.cookiejar.js_, and _jquery.json-2.2.min.js_ on this page\.
-* Modified github api url to use http**s** to resolve intermittent issues\.
+* Modified github api url to use http<b>s</b> to resolve intermittent issues\.
 * Added logic to match the year a show came out if it is part of the name without the need for a scene exception\.
   * For example, the show `Lights Out` will match `Lights.Out.2011`\.
 * Fixed provider **BTN** so it is not always enabled\.

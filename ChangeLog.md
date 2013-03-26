@@ -4,6 +4,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+[ ] wip
+
+***
+
+## build 500 (03/35/2013)
 
 * Added ***1080p aired***, ***1080p web-dl***, ***1080i/720p mpeg2*** (RawHD) qualities\. Pull [#564](https://github.com/midgetspy/Sick-Beard/pull/564) [#586](https://github.com/midgetspy/Sick-Beard/pull/586)
 

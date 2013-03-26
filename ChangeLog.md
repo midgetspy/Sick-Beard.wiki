@@ -252,7 +252,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   > On linux when SB is ran as a different user as the downloaded files (like Zebulon's packages for Synology NAS) moving files will result in download user still owning the files\.
   > Thus when SB tries to chmod permissions this results in an error, because only root or the owner can do this\.
 
-* Added more logic to attempt to catch and log exceptions on loading URLs from flaky servers (**NZBMatrix**)
+* Added more logic to attempt to catch and log exceptions on loading URLs from flaky servers ( **NZBMatrix** )
 * Fix auto redirect for IPv6 when changing SB host\.
 * Fix banner size to match CSS when using PIL\. Pull [#368](https://github.com/midgetspy/Sick-Beard/pull/368)
 * Fix Content-Type for default images being sent incorrectly (jpeg -> png)\. Pull [#368](https://github.com/midgetspy/Sick-Beard/pull/368)
@@ -307,7 +307,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Added metadata provider **Synology**\. Pull [#262](https://github.com/midgetspy/Sick-Beard/pull/262)
 * Added search provider **BTN**\.
 * Added notifier **pyTivo**\. Pull [#291](https://github.com/midgetspy/Sick-Beard/pull/291)
-* Added notifier Notify My Android (**NMA**)\.
+* Added notifier Notify My Android ( **NMA** )\.
 * Re-factored **WDTV** metadata provider, will now create `episode.metathumb` & `episode.xml`\.
 * Modified the _browser.js_ autocomplete code to have a bit more intelligence\. Pull [#308](https://github.com/midgetspy/Sick-Beard/pull/308)
   * Filter out search results that start with the searched term\.

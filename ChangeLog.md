@@ -301,7 +301,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## build 493 (02/25/2012)
 
-* Added the ability to use http or http**s** for SB\.
+* Added the ability to use http or http<b>s</b> for SB\.
   * Added `ssl` argument to _autoProcessTV.cfg_ to direct to **0** for HTTP / **1** for HTTPS\.
 * Add support for the new scene **SD.x264** format\.
 * Added metadata provider **Synology**\. Pull [#262](https://github.com/midgetspy/Sick-Beard/pull/262)

@@ -4,7 +4,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-- wip
+* Tweaked RawHD to support mpeg-2 and mpeg2 in the filename\. Minor fix for processing unicode folders during PP\. Added _robots.txt_ to prevent web crawlers form indexing opened SB installs\. Pull [#657](https://github.com/midgetspy/Sick-Beard/pull/657)
 
 ***
 

@@ -17,6 +17,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Adjust CSS/sorting routines to reflect changes, updated quality tags\. What people previously had as `HD` is now called `HD720p` while the new `HD` template contains HD720p+HD1080p
   * Added `.ts` to be assumed ***RawHD*** quality
+  * Added ***webrip*** to the web-dl templates, if you do not want these add _webrip_ to your ignore_words
   * Removed ***UNKNOWN*** as a possible _archive_ quality from the qualityChosser/sb-api/apibuilder
 
       >  As this creates an bad scenario where an 1080p bluray appear as 'low quality' or even worse could get replaced by some crap mobile friendly release because of 'unkown' having a higher internal value\.  

@@ -4,10 +4,16 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Handle "No Show Found" on TVRage\. Pull [#682](https://github.com/midgetspy/Sick-Beard/pull/682)
+
+* Handle corrupt/missing seriesname from TVDB\. Pull [#681](https://github.com/midgetspy/Sick-Beard/pull/681)
+
 * Minor fixes and tweaks\. Pull [#657](https://github.com/midgetspy/Sick-Beard/pull/657)
   * Tweaked RawHD to support mpeg-2 and mpeg2 in the filename\. 
-  * Fix for processing unicode folders during PP\.
+  * Fix for post-processing folders that contain unicode characters\.
   * Added _robots.txt_ to prevent web crawlers form indexing opened SB installs
+
+* Use OSError instead of WindowsError, fix for non-win users\. Pull [#654](https://github.com/midgetspy/Sick-Beard/pull/654)
 
 ***
 

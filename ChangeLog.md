@@ -4,6 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Fixes bug that attempted retrieval of non-existent season 0 (Special) and skipped last season when a show lacks a season 0\. Pull [#409](https://github.com/midgetspy/Sick-Beard/pull/409)
+
 * Handle "No Show Found" on TVRage\. Pull [#682](https://github.com/midgetspy/Sick-Beard/pull/682)
 
 * Handle corrupt/missing seriesname from TVDB\. Pull [#681](https://github.com/midgetspy/Sick-Beard/pull/681)

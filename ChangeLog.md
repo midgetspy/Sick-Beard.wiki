@@ -15,7 +15,13 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   * Fix for post-processing folders that contain unicode characters\.
   * Added _robots.txt_ to prevent web crawlers form indexing opened SB installs
 
-* Use OSError instead of WindowsError, fix for non-win users\. Pull [#654](https://github.com/midgetspy/Sick-Beard/pull/654)
+* Fixed **TypeError** when failed (error) provider search returns empty JSON data\. Pull [#659](https://github.com/midgetspy/Sick-Beard/pull/659)
+
+* Use **OSError** instead of **WindowsError**, fix for non-win users\. Pull [#654](https://github.com/midgetspy/Sick-Beard/pull/654)
+
+* Added _systemd_ service script\. Pull [#633](https://github.com/midgetspy/Sick-Beard/pull/633)
+
+* Optimize the default SickBeard banner and poster images to reduce file size\. Pull [#640](https://github.com/midgetspy/Sick-Beard/pull/640)
 
 ***
 

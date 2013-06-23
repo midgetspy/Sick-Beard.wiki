@@ -16,6 +16,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Handle corrupt/missing seriesname from TVDB\. Pull [#681](https://github.com/midgetspy/Sick-Beard/pull/681)
 
+* More minor fixes and tweaks\. Pull [#684](https://github.com/midgetspy/Sick-Beard/pull/684)
+  * Minor JS lib updates (no apparent changes, just future proof code) / remove unused JS libs
+  * Add `CONTRIBUTING.md` to provide a guide for others.
+  * Corrected wrong config.ini, `NMJ_DBLOC` should be `NMJv2_DBLOC`. 
+  * Corrected `usenet_retention` default on the config save routine to match the init default (200 -> 500 days)\.
+
 * Minor fixes and tweaks\. Pull [#657](https://github.com/midgetspy/Sick-Beard/pull/657)
   * Tweaked RawHD to support mpeg-2 and mpeg2 in the filename\. 
   * Fix for post-processing folders that contain unicode characters\.

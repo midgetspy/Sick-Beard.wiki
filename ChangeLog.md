@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Update provider **Womble** URL to reflect its location\. Pull [#687](https://github.com/midgetspy/Sick-Beard/pull/687)
+
+* Fixes Twitter to use API 1.1, since API 1.0 is no longer supported\. Pull [#694](https://github.com/midgetspy/Sick-Beard/pull/694)
+
+* Restructured **Episode Status Management** layout to decrease chance of an accidental status change\. Pull [#617](https://github.com/midgetspy/Sick-Beard/pull/617)
+
 * Fixes bug that attempted retrieval of non-existent season 0 (Special) and skipped last season when a show lacks a season 0\. Pull [#409](https://github.com/midgetspy/Sick-Beard/pull/409)
 
 * Handle "No Show Found" on TVRage\. Pull [#682](https://github.com/midgetspy/Sick-Beard/pull/682)

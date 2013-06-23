@@ -4,9 +4,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Update provider **Womble** URL to reflect its location\. Pull [#687](https://github.com/midgetspy/Sick-Beard/pull/687)
+* Update **Womble** provider URL to reflect its new location\. Pull [#687](https://github.com/midgetspy/Sick-Beard/pull/687)
 
-* Fixes Twitter to use API 1.1, since API 1.0 is no longer supported\. Pull [#694](https://github.com/midgetspy/Sick-Beard/pull/694)
+* Fixes **Twitter** notifier to use API 1.1, since API 1.0 is no longer supported\. Pull [#694](https://github.com/midgetspy/Sick-Beard/pull/694)
 
 * Restructured **Episode Status Management** layout to decrease chance of an accidental status change\. Pull [#617](https://github.com/midgetspy/Sick-Beard/pull/617)
 
@@ -27,7 +27,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   * Fix for post-processing folders that contain unicode characters\.
   * Added _robots.txt_ to prevent web crawlers form indexing opened SB installs
 
-* Fixed **TypeError** when failed (error) provider search returns empty JSON data\. Pull [#659](https://github.com/midgetspy/Sick-Beard/pull/659)
+* Fixed **TypeError** when search provider returns empty JSON data\. Pull [#659](https://github.com/midgetspy/Sick-Beard/pull/659)
 
 * Use **OSError** instead of **WindowsError**, fix for non-win users\. Pull [#654](https://github.com/midgetspy/Sick-Beard/pull/654)
 

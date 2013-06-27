@@ -31,7 +31,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Use **OSError** instead of **WindowsError**, fix for non-win users\. Pull [#654](https://github.com/midgetspy/Sick-Beard/pull/654)
 
-* Added _systemd_ service script\. Pull [#633](https://github.com/midgetspy/Sick-Beard/pull/633)
+* Added _systemd_ service script\. Pull [#633](https://github.com/midgetspy/Sick-Beard/pull/633) [#699](https://github.com/midgetspy/Sick-Beard/pull/699)
 
 * Optimize the default SickBeard banner and poster images to reduce file size\. Pull [#640](https://github.com/midgetspy/Sick-Beard/pull/640)
 

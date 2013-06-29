@@ -6,6 +6,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Update **Womble** provider URL to reflect its new location\. Pull [#687](https://github.com/midgetspy/Sick-Beard/pull/687)
 
+* Fixes **XBMC** notifier to not crash when there is an empty library/no tvshow result\. Pull [#695](https://github.com/midgetspy/Sick-Beard/pull/695)
+
 * Fixes **Twitter** notifier to use API 1.1, since API 1.0 is no longer supported\. Pull [#694](https://github.com/midgetspy/Sick-Beard/pull/694)
 
 * Restructured **Episode Status Management** layout to decrease chance of an accidental status change\. Pull [#617](https://github.com/midgetspy/Sick-Beard/pull/617)

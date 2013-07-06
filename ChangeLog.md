@@ -4,6 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Added status command to _ubuntu.init_ file\. Pull [#703](https://github.com/midgetspy/Sick-Beard/pull/703)
+
 * Update **Womble** provider URL to reflect its new location\. Pull [#687](https://github.com/midgetspy/Sick-Beard/pull/687)
 
 * Fixes **XBMC** notifier to not crash when there is an empty library/no tvshow result\. Pull [#695](https://github.com/midgetspy/Sick-Beard/pull/695)

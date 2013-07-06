@@ -4,8 +4,6 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Added status command to _ubuntu.init_ file\. Pull [#703](https://github.com/midgetspy/Sick-Beard/pull/703)
-
 * Update **Womble** provider URL to reflect its new location\. Pull [#687](https://github.com/midgetspy/Sick-Beard/pull/687)
 
 * Fixes **XBMC** notifier to not crash when there is an empty library/no tvshow result\. Pull [#695](https://github.com/midgetspy/Sick-Beard/pull/695)
@@ -36,6 +34,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Use **OSError** instead of **WindowsError**, fix for non-win users\. Pull [#654](https://github.com/midgetspy/Sick-Beard/pull/654)
 
 * Added _systemd_ service script\. Pull [#633](https://github.com/midgetspy/Sick-Beard/pull/633) [#699](https://github.com/midgetspy/Sick-Beard/pull/699)
+
+* Added status command to _ubuntu.init_ file\. Pull [#703](https://github.com/midgetspy/Sick-Beard/pull/703)
 
 * Fix **SB-API** `show.stats` to exclude season 0 from its data\. Pull [#697](https://github.com/midgetspy/Sick-Beard/pull/697)
 

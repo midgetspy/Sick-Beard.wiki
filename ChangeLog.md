@@ -28,7 +28,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * More minor fixes and tweaks\. Pull [#684](https://github.com/midgetspy/Sick-Beard/pull/684)
   * Minor JS lib updates (no apparent changes, just future proof code) / remove unused JS libs
-  * Add _CONTRIBUTING.md_ to provide a guide for others.
+  * Add _CONTRIBUTING.md_ to provide a guide for others on contributing to SickBeard.
   * Corrected wrong _config.ini_, `NMJ_DBLOC` should be `NMJv2_DBLOC`. 
   * Corrected `usenet_retention` default on the config save routine to match the init default (200 -> 500 days)\.
 

@@ -47,7 +47,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fix **SB-API** `show.stats` to exclude season 0 from its data\. Pull [#697](https://github.com/midgetspy/Sick-Beard/pull/697)
 
-* Suppress the "Starting new thread: " log notices for options (DOWNLOAD_PROPERS or PROCESS_AUTOMATICALLY) that are not enabled\. Pull [#690](https://github.com/midgetspy/Sick-Beard/pull/690)
+* Suppress the "Starting new thread: " log notices for options ("Download Propers" or "Scan and Process") that are not enabled\. Pull [#690](https://github.com/midgetspy/Sick-Beard/pull/690)
 
 * Optimize the default SickBeard banner and poster images to reduce file size\. Pull [#640](https://github.com/midgetspy/Sick-Beard/pull/640)
 

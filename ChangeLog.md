@@ -22,19 +22,19 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fixes exception when searching for needed episodes and all the qualities returned were rejected\. Pull [#642](https://github.com/midgetspy/Sick-Beard/pull/642)
 
-* Handle "No Show Found" on TVRage\. Pull [#682](https://github.com/midgetspy/Sick-Beard/pull/682)
+* Handle "No Show Found" when looking up show on TVRage\. Pull [#682](https://github.com/midgetspy/Sick-Beard/pull/682)
 
-* Handle corrupt/missing seriesname from TVDB\. Pull [#681](https://github.com/midgetspy/Sick-Beard/pull/681)
+* Handle corrupt/missing seriesname from TVDB data\. Pull [#681](https://github.com/midgetspy/Sick-Beard/pull/681)
 
 * More minor fixes and tweaks\. Pull [#684](https://github.com/midgetspy/Sick-Beard/pull/684)
   * Minor JS lib updates (no apparent changes, just future proof code) / remove unused JS libs
-  * Add `CONTRIBUTING.md` to provide a guide for others.
-  * Corrected wrong config.ini, `NMJ_DBLOC` should be `NMJv2_DBLOC`. 
+  * Add _CONTRIBUTING.md_ to provide a guide for others.
+  * Corrected wrong _config.ini_, `NMJ_DBLOC` should be `NMJv2_DBLOC`. 
   * Corrected `usenet_retention` default on the config save routine to match the init default (200 -> 500 days)\.
 
 * Minor fixes and tweaks\. Pull [#657](https://github.com/midgetspy/Sick-Beard/pull/657)
-  * Tweaked RawHD to support mpeg-2 and mpeg2 in the filename\. 
-  * Fix for post-processing folders that contain unicode characters\.
+  * Tweaked **RawHD** to support mpeg-2 or mpeg2 in the filename\. 
+  * Fix for post-processing folders that contains unicode characters\.
   * Added _robots.txt_ to prevent web crawlers form indexing opened SB installs
 
 * Fixed **TypeError** when search provider returns empty JSON data\. Pull [#659](https://github.com/midgetspy/Sick-Beard/pull/659)
@@ -46,6 +46,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Added status command to _ubuntu.init_ file\. Pull [#703](https://github.com/midgetspy/Sick-Beard/pull/703)
 
 * Fix **SB-API** `show.stats` to exclude season 0 from its data\. Pull [#697](https://github.com/midgetspy/Sick-Beard/pull/697)
+
+* Suppress the "Starting new thread: " log notices for options (DOWNLOAD_PROPERS or PROCESS_AUTOMATICALLY) that are not enabled\. Pull [#690](https://github.com/midgetspy/Sick-Beard/pull/690)
 
 * Optimize the default SickBeard banner and poster images to reduce file size\. Pull [#640](https://github.com/midgetspy/Sick-Beard/pull/640)
 

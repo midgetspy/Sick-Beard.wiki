@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Added _config.ini_ only variable **anon_redirect** with the default set to `http://derefer.me/?`\. Pull [#705](https://github.com/midgetspy/Sick-Beard/pull/705)
+  > What this does is prevents your local SB install from appearing in the backlink statistics of another web-page.
+  > There are a whole bunch of link protection / anonymizers out there, just make sure you use the proper URL (ends with **?**) if you change the default.
+
+  * If users want to disable this they can go set the value to "" (note that SB needs to be shutdown to make changes to the config).
+
 * Update **Womble** provider URL to reflect its new location\. Pull [#687](https://github.com/midgetspy/Sick-Beard/pull/687)
 
 * Fixes **XBMC** notifier to not crash when there is an empty library/no tvshow result\. Pull [#695](https://github.com/midgetspy/Sick-Beard/pull/695)
@@ -13,6 +19,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Restructured **Episode Status Management** layout to decrease chance of an accidental status change\. Pull [#617](https://github.com/midgetspy/Sick-Beard/pull/617)
 
 * Fixes bug that attempted retrieval of non-existent season 0 (Special) and skipped last season when a show lacks a season 0\. Pull [#409](https://github.com/midgetspy/Sick-Beard/pull/409)
+
+* Fixes exception when searching for needed episodes and all the qualities returned were rejected\. Pull [#642](https://github.com/midgetspy/Sick-Beard/pull/642)
 
 * Handle "No Show Found" on TVRage\. Pull [#682](https://github.com/midgetspy/Sick-Beard/pull/682)
 

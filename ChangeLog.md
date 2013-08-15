@@ -4,6 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Ignore **subfix** releases, example: ```Boardwalk.Empire.S03E01.SUBFIX.720p.BluRay.x264-DEMAND``` or ```True Blood S03 SUBFIX 720p BluRay X264-REWARD```\. Pull [#716](https://github.com/midgetspy/Sick-Beard/pull/716)
+
 * Added _config.ini_ only variable **anon_redirect** with the default set to `http://derefer.me/?`\. Pull [#705](https://github.com/midgetspy/Sick-Beard/pull/705)
   > What this does is prevents your local SB install from appearing in the backlink statistics of another web-page.
   > There are a whole bunch of link protection / anonymizers out there, just make sure you use the proper URL (ends with **?**) if you change the default.
@@ -22,9 +24,13 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fixes exception when searching for needed episodes and all the qualities returned were rejected\. Pull [#642](https://github.com/midgetspy/Sick-Beard/pull/642)
 
+* Fixes a bug by resetting **relatedEps** before renaming\. Pull [#696](https://github.com/midgetspy/Sick-Beard/pull/696)
+
 * Handle "No Show Found" when looking up show on TVRage\. Pull [#682](https://github.com/midgetspy/Sick-Beard/pull/682)
 
 * Handle corrupt/missing seriesname from TVDB data\. Pull [#681](https://github.com/midgetspy/Sick-Beard/pull/681)
+
+* Have the **SB-API** command `shows` output show both the tvdbid and show_name regardless of the sort preference\. Pull [#712](https://github.com/midgetspy/Sick-Beard/pull/712)
 
 * More minor fixes and tweaks\. Pull [#684](https://github.com/midgetspy/Sick-Beard/pull/684)
   * Minor JS lib updates (no apparent changes, just future proof code) / remove unused JS libs

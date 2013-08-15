@@ -4,6 +4,16 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Rewrite of all the providers with various fixes/updates/changes\. Pull [#713](https://github.com/midgetspy/Sick-Beard/pull/713)
+
+  * Catch for empty username/apikey locally rather than rely on provider to respond back with an error\.
+
+  * Convert XML parsing logic from minidom to elementtree\.
+
+  * Added proper/repack support (started by @genial123) to **BTN** along with other tweaks\.
+
+  * Convert **omgwtfnzb** config variables to new name (save config after migrate + sync backup number with config version)\.
+
 * Ignore **subfix** releases, example: ```Boardwalk.Empire.S03E01.SUBFIX.720p.BluRay.x264-DEMAND``` or ```True Blood S03 SUBFIX 720p BluRay X264-REWARD```\. Pull [#716](https://github.com/midgetspy/Sick-Beard/pull/716)
 
 * Added _config.ini_ only variable **anon_redirect** with the default set to `http://derefer.me/?`\. Pull [#705](https://github.com/midgetspy/Sick-Beard/pull/705)

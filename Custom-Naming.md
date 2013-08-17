@@ -11,9 +11,13 @@ The naming scheme previously used **should** migrate over without any problems o
 
 With _Air-By-Date_ and _S##E##_ shows having the ability to have their own customize pattern, this required us to rethink how 'season folders' are used. The concept of `season folders` has been reversed, and is now called `flatten folders`. Now if you want to use season folders (or any sub folders for that matter) you need to put the associated text and variables into your naming pattern. Then if you have a show where you do not want to use the sub folder and just use the root show folder you would enable the 'flatten folders' option for that specific show. This allows greater control for those that have been asking to do some funky folder structure for awhile. (ex: storing your ABD shows in a `Show Name/YYYY/files` structure)
 
+If you want to use the original scene name and use season folders you need to setup your renaming pattern to use season folders and then the release name variable.
+example: ```Season %0S\%RN``` This would result in ```Season 02\Show.Name.S02E03.HD.TV-RLSGROUP.ext```
+
 We also took the time to provide greater control over the multi-ep schemes including ones that really just make sense when the episode span count is greater than 3.
 
 Additionally, we also added a **preview** of renaming files before committing the changes (when used via the show page). The _Mass Update_ page will still rename on demand without user interaction. So please test the rename out first via one show before going crazy :)
+
 
 ### Footnotes
 

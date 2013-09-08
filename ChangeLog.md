@@ -14,6 +14,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Convert **omgwtfnzb** config variables to new name (save config after migrate + sync backup number with config version)\.
 
+* Added torrent provider **HDbits**\. Pull [#686](https://github.com/midgetspy/Sick-Beard/pull/686)
+
 * Ignore **subfix** releases, example: ```Boardwalk.Empire.S03E01.SUBFIX.720p.BluRay.x264-DEMAND``` or ```True Blood S03 SUBFIX 720p BluRay X264-REWARD```\. Pull [#716](https://github.com/midgetspy/Sick-Beard/pull/716)
 
 * Rewrite the SB update process with various fixes/updates/changes\. Pull [#714](https://github.com/midgetspy/Sick-Beard/pull/714)

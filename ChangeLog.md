@@ -18,6 +18,16 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Ignore **subfix** releases, example: ```Boardwalk.Empire.S03E01.SUBFIX.720p.BluRay.x264-DEMAND``` or ```True Blood S03 SUBFIX 720p BluRay X264-REWARD```\. Pull [#716](https://github.com/midgetspy/Sick-Beard/pull/716)
 
+* Fixes/Changes to the **logviewer** and **logdir** within SB\. Pull [#691](https://github.com/midgetspy/Sick-Beard/pull/691)
+
+  * Gracefully handle changing the log directory within SB
+
+  * Change logdate to numbers `%Y-%m-%d` to avoid foreign month abbreviations
+
+    > You may want to clear out your log since old log entries may look funny when viewing in the UI.
+
+  * Reverse the order for the *View Log (Errors)* page (newest up top)
+
 * Rewrite the SB update process with various fixes/updates/changes\. Pull [#714](https://github.com/midgetspy/Sick-Beard/pull/714)
   > Should work better for non-English locales and properly set the user branch so it's reflected in the UI. 
 

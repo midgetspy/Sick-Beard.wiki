@@ -18,6 +18,15 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Ignore **subfix** releases, example: ```Boardwalk.Empire.S03E01.SUBFIX.720p.BluRay.x264-DEMAND``` or ```True Blood S03 SUBFIX 720p BluRay X264-REWARD```\. Pull [#716](https://github.com/midgetspy/Sick-Beard/pull/716)
 
+* Change how SB determines the extension of associated files\. Pull [#693](https://github.com/midgetspy/Sick-Beard/pull/693)
+
+  > Normally determine extension by finding first \. approaching from right (same as before)\.  
+  > For associated files use length of the media file basename to determine the extension (approach from left)\.
+
+    * Enables renaming of built-in Sony PS3 Metadata: `filename.ext.cover.jpg`
+
+    * Also useful for multi-language subtitles: `filename.en.srt`, `filename.nl.srt`
+
 * Fixes/Changes to the **logviewer** and **logdir** within SB\. Pull [#691](https://github.com/midgetspy/Sick-Beard/pull/691)
 
   * Gracefully handle changing the log directory within SB UI, also encode in utf-8\.

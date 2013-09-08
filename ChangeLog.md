@@ -40,7 +40,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Handle corrupt/missing seriesname from TVDB data\. Pull [#681](https://github.com/midgetspy/Sick-Beard/pull/681)
 
-* Add **SB-API** command ```sb.analyzename``` to run logic on filename and return the _tvdbid_, _season_, _episodes_ determined\. Pull [#715](https://github.com/midgetspy/Sick-Beard/pull/715)
+* Add **SB-API** command `sb.analyzename` to run logic on filename and return the _tvdbid_, _season_, _episodes_ determined\. Pull [#715](https://github.com/midgetspy/Sick-Beard/pull/715)
 
 * Have the **SB-API** command `shows` output show both the tvdbid and show_name regardless of the sort preference\. Pull [#712](https://github.com/midgetspy/Sick-Beard/pull/712)
 

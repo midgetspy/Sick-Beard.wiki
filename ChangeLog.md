@@ -74,10 +74,6 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Handle corrupt/missing seriesname from TVDB data\. Pull [#681](https://github.com/midgetspy/Sick-Beard/pull/681)
 
-* Add JSONP callback to the **SB-API** api-builder\. Pull [#728](https://github.com/midgetspy/Sick-Beard/pull/728)
-
-* Have the **SB-API** command `shows` output show both the tvdbid and show_name regardless of the sort preference\. Pull [#712](https://github.com/midgetspy/Sick-Beard/pull/712)
-
 * More minor fixes and tweaks\. Pull [#684](https://github.com/midgetspy/Sick-Beard/pull/684)
   * Minor JS lib updates (no apparent changes, just future proof code) / remove unused JS libs
   * Add _CONTRIBUTING.md_ to provide a guide for others on contributing to SickBeard.
@@ -98,6 +94,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Added status command to _ubuntu.init_ file\. Pull [#703](https://github.com/midgetspy/Sick-Beard/pull/703)
 
 * Fix **SB-API** `show.stats` to exclude season 0 from its data\. Pull [#697](https://github.com/midgetspy/Sick-Beard/pull/697)
+
+* Add JSONP callback to the **SB-API** api-builder\. Pull [#728](https://github.com/midgetspy/Sick-Beard/pull/728)
+
+* Have the **SB-API** command `shows` output show both the tvdbid and show_name regardless of the sort preference\. Pull [#712](https://github.com/midgetspy/Sick-Beard/pull/712)
 
 * Suppress the "Starting new thread: " log notices for options ("Download Propers" or "Scan and Process") that are not enabled\. Pull [#690](https://github.com/midgetspy/Sick-Beard/pull/690)
 

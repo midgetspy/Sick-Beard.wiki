@@ -53,6 +53,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fixes **XBMC** notifier to not crash when there is an empty library/no tvshow result\. Pull [#695](https://github.com/midgetspy/Sick-Beard/pull/695)
 
+* Upgrade Jquery UI from 1.8.24 to 1.10.3\. Pull [#729](https://github.com/midgetspy/Sick-Beard/pull/729)
+  > JUI 1.10.x removed **IE6** legacy support (bgiframe/css hacks/etc)
+
 * Fixes **Twitter** notifier to use API 1.1, since API 1.0 is no longer supported\. Pull [#694](https://github.com/midgetspy/Sick-Beard/pull/694)
 
 * Restructured **Episode Status Management** layout to decrease chance of an accidental status change\. Pull [#617](https://github.com/midgetspy/Sick-Beard/pull/617)

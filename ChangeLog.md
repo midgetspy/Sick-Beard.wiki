@@ -58,6 +58,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fixes **Twitter** notifier to use API 1.1, since API 1.0 is no longer supported\. Pull [#694](https://github.com/midgetspy/Sick-Beard/pull/694)
 
+* Bug fixes for _rootDirs.js_ when New/Edit functions are used\. Pull [#730](https://github.com/midgetspy/Sick-Beard/pull/730)
+
 * Restructured **Episode Status Management** layout to decrease chance of an accidental status change\. Pull [#617](https://github.com/midgetspy/Sick-Beard/pull/617)
 
 * Fixes bug that attempted retrieval of non-existent season 0 (Special) and skipped last season when a show lacks a season 0\. Pull [#409](https://github.com/midgetspy/Sick-Beard/pull/409)

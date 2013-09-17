@@ -60,6 +60,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Bug fixes for _rootDirs.js_ when New/Edit functions are used\. Pull [#730](https://github.com/midgetspy/Sick-Beard/pull/730)
 
+* Bug fixes for _configProviders.js_ when adding a new newznab provider\. Pull [#731](https://github.com/midgetspy/Sick-Beard/pull/731)
+
+ > Catch for empty url, check if provider url starts with http|https - if not add http.
+
 * Restructured **Episode Status Management** layout to decrease chance of an accidental status change\. Pull [#617](https://github.com/midgetspy/Sick-Beard/pull/617)
 
 * Fixes bug that attempted retrieval of non-existent season 0 (Special) and skipped last season when a show lacks a season 0\. Pull [#409](https://github.com/midgetspy/Sick-Beard/pull/409)

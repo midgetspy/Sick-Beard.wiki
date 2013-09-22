@@ -41,6 +41,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Rewrite the SB update process with various fixes/updates/changes\. Pull [#714](https://github.com/midgetspy/Sick-Beard/pull/714)
   > Should work better for non-English locales and properly set the user branch so it's reflected in the UI. 
 
+* Enable gzip compression for text/javascript/css being served up\. Pull [#733](https://github.com/midgetspy/Sick-Beard/pull/733)
+  > Should speed up things a bit for mobile users - less data to transfer. 
+
 * Added _config.ini_ only variable **anon_redirect** with the default set to `http://derefer.me/?`\. Pull [#705](https://github.com/midgetspy/Sick-Beard/pull/705)
   > What this does is prevents your local SB install from appearing in the backlink statistics of another web-page.
   > There are a whole bunch of link protection / anonymizers out there, just make sure you use the proper URL (ends with **?**) if you change the default.

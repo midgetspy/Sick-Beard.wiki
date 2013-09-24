@@ -71,6 +71,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fixes bug that attempted retrieval of non-existent season 0 (Special) and skipped last season when a show lacks a season 0\. Pull [#409](https://github.com/midgetspy/Sick-Beard/pull/409)
 
+* Exclude season 0 from coming episodes logic (ui and api) on determining the next ep\. Pull [#734](https://github.com/midgetspy/Sick-Beard/pull/734)
+
 * Fixes bug during the \.nfo creation where we were not using the newest info obtained\. Pull [#692](https://github.com/midgetspy/Sick-Beard/pull/692)
 
 * Fixes exception when searching for needed episodes and all the qualities returned were rejected\. Pull [#642](https://github.com/midgetspy/Sick-Beard/pull/642)

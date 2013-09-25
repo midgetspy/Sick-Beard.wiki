@@ -14,7 +14,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Convert **omgwtfnzb** config variables to new name (save config after migrate + sync backup number with config version)\.
 
-* Added torrent provider **HDbits**\. Pull [#686](https://github.com/midgetspy/Sick-Beard/pull/686)
+* Added torrent provider **HDbits**\. Pull [#686](https://github.com/midgetspy/Sick-Beard/pull/686) [#737](https://github.com/midgetspy/Sick-Beard/pull/737)
 
 * Ignore **subfix** releases, example: ```Boardwalk.Empire.S03E01.SUBFIX.720p.BluRay.x264-DEMAND``` or ```True Blood S03 SUBFIX 720p BluRay X264-REWARD```\. Pull [#716](https://github.com/midgetspy/Sick-Beard/pull/716)
 
@@ -74,6 +74,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Exclude season 0 from coming episodes logic (ui and api) on determining the next ep\. Pull [#734](https://github.com/midgetspy/Sick-Beard/pull/734)
 
 * Fixes bug during the \.nfo creation where we were not using the newest info obtained\. Pull [#692](https://github.com/midgetspy/Sick-Beard/pull/692)
+
+* Fixes the SB 404 handler for **web_root** users\. Pull [#738](https://github.com/midgetspy/Sick-Beard/pull/738)
 
 * Fixes exception when searching for needed episodes and all the qualities returned were rejected\. Pull [#642](https://github.com/midgetspy/Sick-Beard/pull/642)
 

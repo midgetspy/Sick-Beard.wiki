@@ -4,6 +4,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+
+***
+
+## build 501 (10/06/2013)
+
 * Rewrite of all the providers with various fixes/updates/changes\. Pull [#713](https://github.com/midgetspy/Sick-Beard/pull/713)
 
   * Catch for empty username/apikey locally rather than rely on provider to respond back with an error\.

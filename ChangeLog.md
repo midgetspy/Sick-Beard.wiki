@@ -7,7 +7,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 
-## build 501 (10/06/2013)
+## build 501 (2013-10-06)
 
 * Rewrite of all the providers with various fixes/updates/changes\. Pull [#713](https://github.com/midgetspy/Sick-Beard/pull/713)
 
@@ -123,7 +123,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 
-## build 500 (05/11/2013)
+## build 500 (2013-05-11)
 
 * Added ***1080p aired***, ***1080p web-dl***, ***1080i/720p mpeg2*** (RawHD) qualities\. Pull [#564](https://github.com/midgetspy/Sick-Beard/pull/564) [#586](https://github.com/midgetspy/Sick-Beard/pull/586)
 
@@ -192,7 +192,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 
-## build 499 (12/31/2012)
+## build 499 (2012-12-31)
 
 * Remove providers that no longer exist; **NZBMatrix**, **Newzbin**
 
@@ -249,13 +249,13 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 
-## build 498 (12/31/2012)
+## build 498 (2012-12-31)
 
 * Was removed due to it missing the inclusion of openSSL.. was the first build off a fresh os reinstall and it was missed. So we fixed and bumped to a new version. Sorry about that!
 
 ***
 
-## build 497 (10/16/2012)
+## build 497 (2012-10-16)
 
 * Rewrite of the renaming ability of sickbeard so that it is much more flexible\. Pull [#425](https://github.com/midgetspy/Sick-Beard/pull/425)
   > Users now have much more control on how an episode can be renamed, how season folders work, and more\. Air-By-Date shows can have its own naming scheme as well\. Additionally a preview screen is added before the 'Rename Episodes' is used from the _displayShow_ page\.
@@ -324,7 +324,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 
-## build 496 (06/28/2012)
+## build 496 (2012-06-28)
 
 * Fix **Newzbin** provider for detecting SD content (merging `H.264` and `x264` attributes into a single `H.264/x264` attribute)\. Pull [#387](https://github.com/midgetspy/Sick-Beard/pull/387)
 * Modified **BTN** provider to use their API rather than RSS, this adds support for backlog searches\. Pull [#392](https://github.com/midgetspy/Sick-Beard/pull/392)
@@ -346,7 +346,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 
-## build 495 (04/29/2012)
+## build 495 (2012-04-29)
 
 * Added unittest, using travis-ci to run them against python 2.5, 2.6, 2.7 for quality testing\. Pull [#376](https://github.com/midgetspy/Sick-Beard/pull/376)
 * Ignore `.AppleDouble` and `.DS_Store` when post-processing\. Pull [#333](https://github.com/midgetspy/Sick-Beard/pull/333)
@@ -381,7 +381,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 
-## build 494 (03/25/2012)
+## build 494 (2012-03-25)
 
 * Migrate users from nzbs.org to **beta**.nzbs.org\.
 * Modified regex for the **SD.x264** format to include any separator instead of just `.` in the filename\.
@@ -420,7 +420,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 
-## build 493 (02/25/2012)
+## build 493 (2012-02-25)
 
 * Added the ability to use http or http<b>s</b> for SB\.
   * Added `ssl` argument to _autoProcessTV.cfg_ to direct to **0** for HTTP / **1** for HTTPS\.

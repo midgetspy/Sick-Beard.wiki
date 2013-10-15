@@ -4,6 +4,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Cleanup of old defunct providers and notifiers\. Pull [#751](https://github.com/midgetspy/Sick-Beard/pull/751)
+
+  * Remove **nzbx**, **nzbs 'r us**, **newzbin**, **nzbs_org_old**, **nzbmatrix**, **bin_req** providers
+
+  * Remove **notifo** notifier Pull [#709](https://github.com/midgetspy/Sick-Beard/pull/709)
 
 ***
 

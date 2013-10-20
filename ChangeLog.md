@@ -10,6 +10,14 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Remove **notifo** notifier Pull [#709](https://github.com/midgetspy/Sick-Beard/pull/709)
 
+* Cleanup SB db migration (only support build 496+) and initial schema (based of build 501)\. Pull [#753](https://github.com/midgetspy/Sick-Beard/pull/753)
+
+ > This allowed us to clean out a lot of legacy crude and streamline some things in our DB
+
+* Use CSS to increase the target of the link in a table field instead of _tableClick.js_ (resolves browser/os issues)\. Pull [#761](https://github.com/midgetspy/Sick-Beard/pull/761)
+
+* Fix Chrome redraw issues due to the background image being fixed\. Pull [#757](https://github.com/midgetspy/Sick-Beard/pull/757)
+
 ***
 
 ## build 501 (2013-10-06)

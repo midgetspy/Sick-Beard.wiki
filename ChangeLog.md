@@ -16,7 +16,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Use CSS to increase the target of the link in a table field instead of _tableClick.js_ (resolves browser/os issues)\. Pull [#761](https://github.com/midgetspy/Sick-Beard/pull/761)
 
-* Fix the ``404 redirect handler`` for when no `web_root` is set (was causing loop)\. Pull [#762](https://github.com/midgetspy/Sick-Beard/pull/762)
+* Fix the **404 redirect handler** for when no `web_root` is set (was causing loop)\. Pull [#762](https://github.com/midgetspy/Sick-Beard/pull/762)
 
 * Fix Chrome redraw issues due to the background image being fixed\. Pull [#757](https://github.com/midgetspy/Sick-Beard/pull/757)
 

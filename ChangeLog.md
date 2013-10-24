@@ -10,6 +10,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Remove **notifo** notifier Pull [#709](https://github.com/midgetspy/Sick-Beard/pull/709)
 
+* **OMGwtfNZBs** now only supports HTTP**S**, switched our URLs to accommodate.
+
 * Cleanup SB db migration (only support build 496+) and initial schema (based of build 501)\. Pull [#753](https://github.com/midgetspy/Sick-Beard/pull/753)
 
  > This allowed us to clean out a lot of legacy crude and streamline some things in our DB
@@ -19,6 +21,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Fix the **404 redirect handler** for when no `web_root` is set (was causing loop)\. Pull [#762](https://github.com/midgetspy/Sick-Beard/pull/762)
 
 * Fix Chrome redraw issues due to the background image being fixed\. Pull [#757](https://github.com/midgetspy/Sick-Beard/pull/757)
+
+* Added _config/hidden_ which lists the ini only options w/SBEnded script\. Pull [#764](https://github.com/midgetspy/Sick-Beard/pull/764)
 
 ***
 

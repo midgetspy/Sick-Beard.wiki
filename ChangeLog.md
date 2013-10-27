@@ -4,6 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Modified DB schema to use an index on tvdb_id (tv_shows) and showid (tv_episodes) to speed up queries\.
+ 
 * Cleanup of old defunct providers and notifiers\. Pull [#751](https://github.com/midgetspy/Sick-Beard/pull/751)
 
   * Remove **nzbx**, **nzbs 'r us**, **newzbin**, **nzbs_org_old**, **nzbmatrix**, **bin_req** providers
@@ -22,7 +24,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fix Chrome redraw issues due to the background image being fixed\. Pull [#757](https://github.com/midgetspy/Sick-Beard/pull/757)
 
-* Added _config/hidden_ which lists the ini only options w/SBEnded script\. Pull [#764](https://github.com/midgetspy/Sick-Beard/pull/764)
+* Added _config/hidden_ which lists the ini only options w/SBEnded script\. Pull [#764](https://github.com/midgetspy/Sick-Beard/pull/764) [#766](https://github.com/midgetspy/Sick-Beard/pull/766)
+
+* Fix for log file handle remaining open on restarts\. Pull [#765](https://github.com/midgetspy/Sick-Beard/pull/765)
 
 ***
 

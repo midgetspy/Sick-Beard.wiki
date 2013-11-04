@@ -20,7 +20,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Remove **notifo** notifier Pull [#709](https://github.com/midgetspy/Sick-Beard/pull/709)
 
-* **OMGwtfNZBs** now only supports HTTP**S**, switched our URLs to accommodate.
+* **OMGwtfNZBs** now only supports **HTTPS**, switched our URLs to accommodate.
 
 * Cleanup SB db migration (only support build 496+) and initial schema (based of build 501)\. Pull [#753](https://github.com/midgetspy/Sick-Beard/pull/753)
 

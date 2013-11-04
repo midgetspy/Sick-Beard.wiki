@@ -9,7 +9,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Add support for **SD** web-dl\. Pull [#768](https://github.com/midgetspy/Sick-Beard/pull/768)
 
-  > Fixes detection of things like `Project.Runway.All.Stars.S03E02.Bitten.By.The.Fashion.Bug.WEB-DL.x264-RKSTR` and `Cutthroat.Kitchen.S01E03.Tac-o.the.Town.WEB-DL.x264-JIVE` **Note** this means now SB will pick up those `mSD` 480p re-encodes.. add `480p` to ignore_words to stop those (already done for new users).
+  > Fixes detection of things like `Project.Runway.All.Stars.S03E02.Bitten.By.The.Fashion.Bug.WEB-DL.x264-RKSTR` and `Cutthroat.Kitchen.S01E03.Tac-o.the.Town.WEB-DL.x264-JIVE`
+
+  > **Note:** this means now SB will pick up those `mSD` 480p re-encodes.. add `480p` to ignore_words to stop those (already done for new users).
 
 * Cleanup of old defunct providers and notifiers\. Pull [#751](https://github.com/midgetspy/Sick-Beard/pull/751)
 

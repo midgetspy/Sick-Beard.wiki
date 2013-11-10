@@ -36,6 +36,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fix for log file handle remaining open on restarts\. Pull [#765](https://github.com/midgetspy/Sick-Beard/pull/765)
 
+* Upgrade tablesorter js from 2.1.19 to 2.13.3\. Pull [#769](https://github.com/midgetspy/Sick-Beard/pull/769)
+
 ***
 
 ## build 501 (2013-10-06)

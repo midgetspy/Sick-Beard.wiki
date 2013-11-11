@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Add grace-period to bypass 'ended' show status checks\. Also we store the last date SB updated it's data from tvdb (so we can key off some of our logic checks)\.
+
+  > The bypass introduces a sliding window of +/- 30 days from the latest aired episode airdate and -30 days before next unaired episode airdate where we will just get the latest data from TVDB during our nightly update\. Additionally we will update every 90 days as well (this is reduced to 30 days for the first year a shows ended)\. 
+
+  > This should prevent the need to do 'force full update' to fix shows that get their status changed incorrectly while still reducing the hits to TVDB for shows that are in-fact ended.
+
 * Modified DB schema to use an index on tvdb_id (tv_shows) and showid (tv_episodes) to speed up queries\.
 
 * Add support for **SD** web-dl\. Pull [#768](https://github.com/midgetspy/Sick-Beard/pull/768)
@@ -35,6 +41,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Added _config/hidden_ which lists the ini only options w/SBEnded script\. Pull [#764](https://github.com/midgetspy/Sick-Beard/pull/764) [#766](https://github.com/midgetspy/Sick-Beard/pull/766)
 
 * Fix for log file handle remaining open on restarts\. Pull [#765](https://github.com/midgetspy/Sick-Beard/pull/765)
+
+* Cleaned up the start options logic (should help with pidfile creation) and added help text\.
 
 * Upgrade tablesorter js from 2.1.19 to 2.13.3\. Pull [#769](https://github.com/midgetspy/Sick-Beard/pull/769)
 

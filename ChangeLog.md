@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* ...
+
+***
+
+## build 502 (2013-11-24)
+
 * Add grace-period to bypass 'ended' show status checks\. Also we store the last date SB updated it's data from tvdb (so we can key off some of our logic checks)\.
 
   > The bypass introduces a sliding window of +/- 30 days from the latest aired episode airdate and -30 days before next unaired episode airdate where we will just get the latest data from TVDB during our nightly update\. Additionally we will update every 90 days as well (this is reduced to 30 days for the first year a shows ended)\. 

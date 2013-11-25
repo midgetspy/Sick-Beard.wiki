@@ -50,7 +50,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Cleaned up the start options logic (should help with pidfile creation) and added help text\.
 
-* Upgrade tablesorter js from 2.1.19 to 2.13.3\. Pull [#769](https://github.com/midgetspy/Sick-Beard/pull/769)
+* Upgrade tablesorter js from 2.1.19 to 2.13.3 to 2.14.0\. Pull [#769](https://github.com/midgetspy/Sick-Beard/pull/769) [#774](https://github.com/midgetspy/Sick-Beard/pull/774)
 
 ***
 

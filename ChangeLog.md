@@ -4,9 +4,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Add setting catIDs to newznab providers (ini only)\. Pull [#771](https://github.com/midgetspy/Sick-Beard/pull/771)
+* Add setting `catIDs` to NewzNab providers (ini only)\. Pull [#771](https://github.com/midgetspy/Sick-Beard/pull/771)
 
-* Fix ui setting for newznab sites that really do **not** require authentication (use 0 as apikey)\.
+* Fix ui setting for NewzNab sites that really do **not** require authentication (use 0 as apikey)\.
 
 ***
 

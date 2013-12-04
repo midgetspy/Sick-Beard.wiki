@@ -4,6 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Update **tvdb_api** lib to 1\.9 (for future support of dvd ordering)\. Pull [#743](https://github.com/midgetspy/Sick-Beard/pull/743)
+
 * Add setting `catIDs` to NewzNab providers (ini only)\. Pull [#771](https://github.com/midgetspy/Sick-Beard/pull/771)
 
 * Fix ui setting for NewzNab sites that really do **not** require authentication (use 0 as apikey)\.

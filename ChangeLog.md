@@ -8,6 +8,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Add setting `catIDs` to NewzNab providers (ini only)\. Pull [#771](https://github.com/midgetspy/Sick-Beard/pull/771)
 
+* Update **pnotify** js, limit to a max of **5** onscreen notifications at a time\. Pull [#776](https://github.com/midgetspy/Sick-Beard/pull/776)
+
 * Fix ui setting for NewzNab sites that really do **not** require authentication (use 0 as apikey)\.
 
 ***

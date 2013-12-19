@@ -16,7 +16,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Update **pnotify** js, limit to a max of **5** onscreen notifications at a time\. Pull [#776](https://github.com/midgetspy/Sick-Beard/pull/776)
 
-* Fix ui setting for NewzNab sites that really do **not** require authentication (use 0 as apikey)\.
+* Fix UI setting of NewzNab sites that really do **NOT** require authentication (use 0 as apikey)\.
 
 * Tweak the **Error Log Viewer** page to show the 500 (instead of 30) most recent errors\.
 
@@ -24,7 +24,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Quote search provider names to resolve issues if the name started with a number causing error **unrecognized token**\.
 
-* Fix double encode UnicodeDecodeError on the logger\.
+* Fix double encode **UnicodeDecodeError** errors when writing to the logger\.
 
 * Trim trailing spaces when comparing `ignore_words` to resolve badly entered config.ini modifications\.
 

@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* XBMC12+ Metadata support (initial support)
+
+  > Note that with the current settings you generate banner OR poster, not both at this time\.
+
+  > Plans to support `season##-banner.jpg` / `season-all-poster.jpg` and having both `banner+poster.jpg` will happen in a future update\.
+
 * Update **tvdb_api** lib to 1\.9 (for future support of dvd ordering)\. Pull [#743](https://github.com/midgetspy/Sick-Beard/pull/743)
 
 * Add setting `catIDs` to NewzNab providers (ini only)\. Pull [#771](https://github.com/midgetspy/Sick-Beard/pull/771)
@@ -11,6 +17,16 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Update **pnotify** js, limit to a max of **5** onscreen notifications at a time\. Pull [#776](https://github.com/midgetspy/Sick-Beard/pull/776)
 
 * Fix ui setting for NewzNab sites that really do **not** require authentication (use 0 as apikey)\.
+
+* Tweak the **Error Log Viewer** page to show the 500 (instead of 30) most recent errors\.
+
+* Tweak the `extra_scripts` execution to support unicode and fix the **handle is invalid** error\.
+
+* Quote search provider names to resolve issues if the name started with a number causing error **unrecognized token**\.
+
+* Fix double encode UnicodeDecodeError on the logger\.
+
+* Trim trailing spaces when comparing `ignore_words` to resolve badly entered config.ini modifications\.
 
 ***
 

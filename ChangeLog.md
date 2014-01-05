@@ -42,6 +42,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * TVRage related fixes that deal with converting airdate to use locale abbrevations to resolve the error **Unable to figure out the time from the TVRage data**
 
+* Fix **DeprecationWarning: BaseException.message** on related database error messages\.
+
 ***
 
 ## build 502 (2013-11-24)

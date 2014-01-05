@@ -38,6 +38,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Trim trailing spaces when comparing `ignore_words` to resolve badly entered config.ini modifications\.
 
+* Added version checking to the config migrator, follows how we handle our database checking to protect from trying to process ini that has been modified by forks/branches\.
+
+* TVRage related fixes that deal with converting airdate to use locale abbrevations to resolve the error **Unable to figure out the time from the TVRage data**
+
 ***
 
 ## build 502 (2013-11-24)

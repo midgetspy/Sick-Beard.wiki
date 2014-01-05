@@ -4,6 +4,16 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Tweak RawHD/SDTV (webdl/webrip) and change defer site\. Pull [#782](https://github.com/midgetspy/Sick-Beard/pull/782)
+
+  * Add additional **RawHD** format support that would allow (very specifically) for: `Sherlock.S03E01.1080i.HDTV.H.264.DD2.0-CtrlHD`
+
+  * Split `webdl/webrip` from the normal **SDTV** regex test, to allow more flexibility since it usually contains audio related tags/h264 (ex: `Chosen.S02E01.WEB-DL.AAC2.0.H.264-2T`)\.
+
+  * Fix `HR.WS.PDTV.x264` from getting wrongly detected as **SDTV**.
+
+  * Due to **derefer.me** request, switched new installs to another defer site, **dereferer.org**\.
+
 * XBMC12+ Metadata support (initial support)
 
   > Note that with the current settings you generate banner OR poster, not both at this time\.

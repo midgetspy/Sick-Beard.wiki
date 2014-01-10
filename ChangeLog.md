@@ -4,6 +4,16 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Metadata: ALL -- Minor cleanup, standardizations, remove unused variables. Removed namespace (was incorrect anyways)\. Pull [#786](https://github.com/midgetspy/Sick-Beard/pull/786)
+
+  * Metadata: **XBMC** -- Strip leading/trailing spaces off Actor's names\.
+
+  * Metadata: **TIVO** -- Override 'non supported' functions to prevent erroneous metadata from being created\.
+
+  * Metadata: **TIVO** -- Generate rating off the episode not show data, convert 10 star rating to 4 star (ensure we end up with whole or half integers only)\.
+
+  * Metadata: **MediaBrowser** -- Re-order and cleaned up the .xml generation to match what **MB3** itself produces\.
+
 * Tweak RawHD/SDTV (webdl/webrip) and change defer site\. Pull [#782](https://github.com/midgetspy/Sick-Beard/pull/782)
 
   * Add additional **RawHD** format support that would allow (very specifically) for: `Sherlock.S03E01.1080i.HDTV.H.264.DD2.0-CtrlHD`

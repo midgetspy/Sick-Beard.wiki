@@ -36,6 +36,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Add setting `catIDs` to NewzNab providers (ini only)\. Pull [#771](https://github.com/midgetspy/Sick-Beard/pull/771)
 
+* Update **FreeBSD init** script\. Pull [#772](https://github.com/midgetspy/Sick-Beard/pull/772)
+
 * Update **pnotify** js, limit to a max of **5** onscreen notifications at a time\. Pull [#776](https://github.com/midgetspy/Sick-Beard/pull/776)
 
 * Fix UI setting of custom NewzNab sites that really do **NOT** require authentication (use 0 as apikey)\.

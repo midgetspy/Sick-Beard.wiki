@@ -4,15 +4,25 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Metadata: ALL -- Minor cleanup, standardizations, remove unused variables. Removed namespace (was incorrect anyways)\. Pull [#786](https://github.com/midgetspy/Sick-Beard/pull/786)
+* Metadata: ALL -- Cleanup and standardize providers\. Pull [#786](https://github.com/midgetspy/Sick-Beard/pull/786) [#789](https://github.com/midgetspy/Sick-Beard/pull/789)
+
+  * Add `banner`, `season banner` `season all poster` and `season all banner` options\.
+
+  * Remove `use_banner` poster override since now we have a `banner` option\.
+
+  > This now means users can have **both** a poster and banner instead of one or the other (**XBMC12+**).
+
+  * Migrate legacy **XBMC** `poster` + `use_banner` setup to just `banner` option (keeps old functionality)\.
+
+  > Notice that on **XBMC** the banner and poster result in the same name, if you have both checked off it will just create _folder.jpg_ with a poster since we don't overwrite existing metadata\.
 
   * Metadata: **XBMC** -- Strip leading/trailing spaces off Actor's names\.
 
-  * Metadata: **TIVO** -- Override 'non supported' functions to prevent erroneous metadata from being created\.
-
   * Metadata: **TIVO** -- Generate rating off the episode not show data, convert 10 star rating to 4 star (ensure we end up with whole or half integers only)\.
 
-  * Metadata: **MediaBrowser** -- Re-order and cleaned up the .xml generation to match what **MB3** itself produces\.
+  * Metadata: **MediaBrowser** -- Re-order and cleaned up the _.xml_ generation to match what **MB3** itself produces\.
+
+  * Removed **Synology** metadata since it does not appear to be actually used by Synology units\.
 
 * Tweak RawHD/SDTV (webdl/webrip) and change defer site\. Pull [#782](https://github.com/midgetspy/Sick-Beard/pull/782)
 

@@ -24,7 +24,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Removed **Synology** metadata since it does not appear to be actually used by Synology units\.
 
-* Tweak RawHD/SDTV (webdl/webrip) and change defer site\. Pull [#782](https://github.com/midgetspy/Sick-Beard/pull/782)
+* Tweak RawHD/SDTV (webdl/webrip) and change default defer site\. Pull [#782](https://github.com/midgetspy/Sick-Beard/pull/782)
 
   * Add additional **RawHD** format support that would allow (very specifically) for: `Sherlock.S03E01.1080i.HDTV.H.264.DD2.0-CtrlHD`
 

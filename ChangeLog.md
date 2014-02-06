@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Upgrade Jquery UI from 1.10.3 to 1.10.4\. Pull [#793](https://github.com/midgetspy/Sick-Beard/pull/793)
+
+***
+
+## build 503 (2014-02-??)
+
 * Metadata: ALL -- Cleanup and standardize providers\. Pull [#786](https://github.com/midgetspy/Sick-Beard/pull/786) [#789](https://github.com/midgetspy/Sick-Beard/pull/789)
 
   * Add `banner`, `season banner` `season all poster` and `season all banner` options\.

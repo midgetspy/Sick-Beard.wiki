@@ -5,6 +5,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 ## *development*
 
 * Upgrade Jquery UI from 1.10.3 to 1.10.4\. Pull [#793](https://github.com/midgetspy/Sick-Beard/pull/793)
+* Quick pass over our `.js` to cleanup whitespace, add missing semicolons, url redirect fixes\. Pull [#795](https://github.com/midgetspy/Sick-Beard/pull/795)
 
 ***
 

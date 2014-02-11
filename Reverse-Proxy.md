@@ -36,9 +36,7 @@ web_root = /sickbeard
 If you use the sabToSickBeard script, you will need to set the `web_root` variable here as well.
 
 **autoProcessTV\autoProcessTV.cfg**
-```
-web_root = /sickbeard
-```
+```web_root = /sickbeard```
 
 ### Apache setup
 

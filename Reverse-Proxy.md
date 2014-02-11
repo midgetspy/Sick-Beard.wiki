@@ -26,7 +26,7 @@ After:
 ### SickBeard setup
 
 You need to define what the reverse proxy entry point is, and make sure it matches when specified.
-So in our example above, we are using `/sickbeard`. So with SickBeard shutdown, modify config.ini. Now when starting up SickBeard you will notice that if you try to access your old SB ip:port it is just a blank page but SB is running fine in the background. This is because SB is expecting you to go to ip:port/sickbeard/ as you defined a web root.
+So in our example above, we are using `/sickbeard`. So with SickBeard shutdown, modify config.ini as noted below.
 
 **config.ini**
 ```
@@ -39,6 +39,8 @@ If you use the sabToSickBeard script, you will need to set the `web_root` variab
 ```
 web_root = /sickbeard
 ```
+
+Now when starting up SickBeard you will notice that if you try to access your old SB ip:port it is just a blank page but SB is running fine in the background. This is because now any page you go to in SB it is expecting the `/sickbeard` before it. So `http://localhost:8081/history/` would now be reached at `http://localhost:8081/sickbeard/history/` if you need to access it directly. The reason we give the unique entry point is so that incoming traffic is matched off the `/sickbeard` instead of the external port (since all the apps are sharing the same external port, as the internal port is not exposed anymore).
 
 ### Apache setup
 

@@ -9,7 +9,7 @@ http://mikehadlow.blogspot.com/2013/05/the-benefits-of-reverse-proxy.html
 ## Why use a Reverse Proxy?
 Lets say you have SickBeard, SABnzbd, Headphones, and Couchpotato installed and working locally. To get to each of these you would navigate to their web server's ip:port. Depending on how you setup the apps (binding an IP to your network adapter) you may not be able to get to the sites outside your network. You can use your cellphone with WiFi turned off if you want an easy way to test access outside your network. Most likely they are all running on the same machine/within the same network. So each ip would be the same but the port would just be different, remembering which port belongs to which application is not very user friendly. Also what if an app uses HTTP while another is using HTTPS? what if one app has authentication enabled but another doesn't? Well using a reverse proxy can make all this a lot more manageable.
 
-Using a reverse proxy you could just go to an IP (or hostname if you use dyndns or something similar) but use `/sickbeard`, `/sabnzbd`, `/couchpotato`, `/whatever` instead of a different port. Not only does this make accessing your multiple apps more user friendly, it allows flexibility of being a gatekeeper to all the sites.
+Using a reverse proxy you could just go to an IP (or hostname if you use dyndns or something similar) but use `/sickbeard`, `/sabnzbd`, `/couchpotato`, `/whatever` instead of a different port. Not only does this make accessing your multiple apps more user friendly, it allows flexibility of being a gatekeeper to all the sites (for access/security/data logging).
 
 Before:
 * `http://localhost:8081`

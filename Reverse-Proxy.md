@@ -25,8 +25,8 @@ After:
 
 ### SickBeard setup
 
-You need to define what the reverse proxy entry point, make sure it matches where ever used.
-So in our example above, we are using `/sickbeard`. So with sickbeard shutdown, go modify config.ini.
+You need to define what the reverse proxy entry point is, and make sure it matches when specified.
+So in our example above, we are using `/sickbeard`. So with SickBeard shutdown, modify config.ini. Now when starting up SickBeard you will notice that if you try to access your old SB ip:port it is just a blank page but SB is running fine in the background. This is because SB is expecting you to go to ip:port/sickbeard/ as you defined a web root.
 
 **config.ini**
 ```

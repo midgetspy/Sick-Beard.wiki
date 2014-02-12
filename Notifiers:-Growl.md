@@ -31,4 +31,4 @@ If Growl runs on a **different** PC than SickBeard:
 
 * Click `Register Growl` to test and verify, and click `Save Changes` when done.
 
-> Once you have **Registered* SickBeard with Growl you can customize each Notification Type by going to the `Application > SickBeard` panel in Growl.
+> Once you have **Registered** SickBeard with Growl you can customize each Notification Type by going to the `Application > SickBeard` panel in Growl.

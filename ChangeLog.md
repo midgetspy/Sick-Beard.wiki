@@ -10,7 +10,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Handle malformed `tvshow.nfo` files when using the **Add Existing Show** page and resolved the loading indicator to not finish\.
 
-* Fix Exception on adding initial rootdir (ROOT_DIRS not set)\.
+* Fix Exception on adding the initial rootdir\.
 
 * Add routines to check or clean GUI input\.
 

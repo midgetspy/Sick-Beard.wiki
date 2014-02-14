@@ -8,9 +8,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Quick pass over our `.js` to cleanup whitespace, add missing semicolons, url redirect fixes\. Pull [#795](https://github.com/midgetspy/Sick-Beard/pull/795)
 
-* Handle malformed `tvshow.nfo` files when using the Add Show routine, and endless spinner indicator\.
+* Handle malformed `tvshow.nfo` files when using the **Add Existing Show** page and resolved the loading indicator to not finish\.
 
-* Added routines to try and sanitize saving config values\.
+* Fix Exception on adding initial rootdir (ROOT_DIRS not set)\.
+
+* Add routines to check or clean GUI input\.
 
 ***
 

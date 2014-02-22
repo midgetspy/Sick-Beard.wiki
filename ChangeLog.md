@@ -4,7 +4,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Upgrade Jquery UI from 1.10.3 to 1.10.4\. Pull [#793](https://github.com/midgetspy/Sick-Beard/pull/793)
+* Upgrade **Jquery UI** from 1.10.3 to 1.10.4\. Pull [#793](https://github.com/midgetspy/Sick-Beard/pull/793)
 
 * Quick pass over our `.js` to cleanup whitespace, add missing semicolons, url redirect fixes\. Pull [#795](https://github.com/midgetspy/Sick-Beard/pull/795)
 
@@ -12,7 +12,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fix Exception on adding the initial rootdir\.
 
-* Add routines to check or clean GUI input\.
+* Add routines to check or clean config input from the GUI\.
 
 ***
 

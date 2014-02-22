@@ -16,7 +16,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 
-## build 503 (2014-02-??)
+## build 503 (2014-02-18)
 
 * Metadata: ALL -- Cleanup and standardize providers\. Pull [#786](https://github.com/midgetspy/Sick-Beard/pull/786) [#789](https://github.com/midgetspy/Sick-Beard/pull/789)
 

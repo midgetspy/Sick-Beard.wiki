@@ -14,6 +14,14 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Add routines to check or clean config input from the GUI\.
 
+* Change **usenet-crawler** to https
+
+* Several tweaks
+
+  * Use `with open`when opening/writing files so it will automatically close the file, even if there is an exception\.
+
+  * Applied whitespace PEP8 fixes to the files touched, also remove obsolete functions using open\.
+
 ***
 
 ## build 503 (2014-02-18)

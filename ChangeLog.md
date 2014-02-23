@@ -16,11 +16,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Change **usenet-crawler** to https
 
-* Several tweaks
-
-  * Use `with open`when opening/writing files so it will automatically close the file, even if there is an exception\.
-
-  * Applied whitespace PEP8 fixes to the files touched, also remove obsolete functions using open\.
+* Use `with open`when opening/writing files so it will automatically close the file, even if there is an exception\. Applied whitespace PEP8 fixes to the files touched, also remove obsolete functions using open\.
 
 ***
 

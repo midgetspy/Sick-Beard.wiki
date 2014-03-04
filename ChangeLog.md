@@ -18,6 +18,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Use `with open`when opening/writing files so it will automatically close the file, even if there is an exception\. Applied whitespace PEP8 fixes to the files touched, also remove obsolete functions using open\.
 
+* Fix AttributeError exception for metadata if stripping genre/actor name when None\. Pull [#801](https://github.com/midgetspy/Sick-Beard/pull/801)
+
 ***
 
 ## build 503 (2014-02-18)

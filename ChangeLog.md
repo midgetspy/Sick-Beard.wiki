@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Cleanup\. Pull [#804](https://github.com/midgetspy/Sick-Beard/pull/804)
+
+  * SB-API: PEP8 fixes, use unicode not string when returning show name for `show.refresh` / `show.pause` / `show.update`\.
+
+  * APIBuilder: Limit show list to **100** shows to ensure performance (since the show list is used multiple times for different linked list)
+
 * Upgrade **Jquery UI** from 1.10.3 to 1.10.4\. Pull [#793](https://github.com/midgetspy/Sick-Beard/pull/793)
 
 * Quick pass over our `.js` to cleanup whitespace, add missing semicolons, url redirect fixes\. Pull [#795](https://github.com/midgetspy/Sick-Beard/pull/795)

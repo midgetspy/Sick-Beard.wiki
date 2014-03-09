@@ -6,6 +6,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Cleanup\. Pull [#804](https://github.com/midgetspy/Sick-Beard/pull/804)
 
+  * Updated **NZBGet** to allow setting username (requires NZBGet v11+), adds priority and better exception handling\.
+
   * SB-API: PEP8 fixes, use unicode not string when returning show name for `show.refresh` / `show.pause` / `show.update`\.
 
   * APIBuilder: Limit show list to **100** shows to ensure performance (since the show list is used multiple times for different linked list)

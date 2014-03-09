@@ -4,13 +4,33 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Cleanup\. Pull [#804](https://github.com/midgetspy/Sick-Beard/pull/804)
+* Change PostProcessing checks and rules\. Pull [#803](https://github.com/midgetspy/Sick-Beard/pull/803)
 
-  * Updated **NZBGet** to allow setting username (requires NZBGet v11+), adds priority and better exception handling\.
+  * Ignore subfolders that start with `.` instead of a specific ignore list\.
+
+  * Pass (inherit) nzbName to subfolder
+
+  * Add postProcessor checks: status, quality/filesize, already processed\.
+
+  * Change use quality from snatch history instead of status quality
+
+  * Delete empty folder (scripts and automatic modes, not manual)\.
+
+  * Change search for airdate in database instead of thetvdb\.
+
+  * Includes PR-620-jayme-github Process files by size but reversed (biggest first)\.
+
+* API and NZBGet cleanup\. Pull [#804](https://github.com/midgetspy/Sick-Beard/pull/804)
+
+  * Updated **NZBGet** to allow setting username (requires NZBGet v11+)\.
+
+  * Updated **NZBGet** to have real priority for (requires NZBGet v9+) instead of just adding to the top of the queue\.
 
   * SB-API: PEP8 fixes, use unicode not string when returning show name for `show.refresh` / `show.pause` / `show.update`\.
 
   * APIBuilder: Limit show list to **100** shows to ensure performance (since the show list is used multiple times for different linked list)
+
+  * Lower default RSS search freq. from 60min to 40mins\.
 
 * Upgrade **Jquery UI** from 1.10.3 to 1.10.4\. Pull [#793](https://github.com/midgetspy/Sick-Beard/pull/793)
 

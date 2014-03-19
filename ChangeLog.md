@@ -20,6 +20,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Includes PR-620-jayme-github Process files by size but reversed (biggest first)\.
 
+  * Stop postprocessing when failing to create destination folder\.
+
+  * Update **autoProcessTV** to work in python 2 and 3 (note that sickbeard itself only works in 2.5+ and not 3)\.
+
 * API and NZBGet cleanup\. Pull [#804](https://github.com/midgetspy/Sick-Beard/pull/804)
 
   * Updated **NZBGet** to allow setting username (requires NZBGet v11+)\.
@@ -47,6 +51,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Use `with open`when opening/writing files so it will automatically close the file, even if there is an exception\. Applied whitespace PEP8 fixes to the files touched, also remove obsolete functions using open\.
 
 * Fix AttributeError exception for metadata if stripping genre/actor name when None\. Pull [#801](https://github.com/midgetspy/Sick-Beard/pull/801)
+
+* Provider **HDBits** now supports backlog and proper searches\.
+
+* Add **Mede8er** metadata support\.
 
 ***
 

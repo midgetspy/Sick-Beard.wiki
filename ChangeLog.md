@@ -52,9 +52,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fix AttributeError exception for metadata if stripping genre/actor name when None\. Pull [#801](https://github.com/midgetspy/Sick-Beard/pull/801)
 
-* Provider **HDBits** now supports backlog and proper searches\.
+* Torrent provider **HDbits** now supports backlog and proper searches\.
 
-* Add **Mede8er** metadata support\.
+* Metadata: **Mede8er** added\.
 
 ***
 

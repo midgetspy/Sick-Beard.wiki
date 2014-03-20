@@ -22,7 +22,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Stop postprocessing when failing to create destination folder\.
 
-  * Update **autoProcessTV** to work in python 2 and 3 (note that sickbeard itself only works in 2.5+ and not 3)\.
+* Update **autoProcessTV** to work in python 2 and 3 (note that sickbeard itself only works in 2.5+ and not 3)\. Pull [#802](https://github.com/midgetspy/Sick-Beard/pull/802)
 
 * API and NZBGet cleanup\. Pull [#804](https://github.com/midgetspy/Sick-Beard/pull/804)
 

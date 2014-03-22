@@ -36,7 +36,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * APIBuilder: Limit show list to **100** shows to ensure performance (since the show list is used multiple times for different linked list)
 
-  * Lower default RSS search freq. from 60min to 40mins\.
+  * Lower default RSS search freq. from 60 min to **40** mins\.
 
 * Upgrade **Jquery UI** from 1.10.3 to 1.10.4\. Pull [#793](https://github.com/midgetspy/Sick-Beard/pull/793)
 

@@ -4,7 +4,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Update scene_exception url to point new domain\. Pull [#810](https://github.com/midgetspy/Sick-Beard/pull/810)
+* Update **scene_exception** url to point new github domain\. Pull [#810](https://github.com/midgetspy/Sick-Beard/pull/810)
 
 * Change PostProcessing checks and rules\. Pull [#803](https://github.com/midgetspy/Sick-Beard/pull/803)
 

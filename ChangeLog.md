@@ -6,6 +6,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Add require/ignore words per show\. Pull [#799](https://github.com/midgetspy/Sick-Beard/pull/799)
 
+  > Some notable examples below of using ignore/require words, also the global ignore words in the webui under search settings.
+
   * Now you could block `webrip` while still getting `web-dl`, or block `XViD`.
 
   * Now you could seek a specific's groups release like `QRUS` or block `mSD`.
@@ -18,6 +20,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   > Do note that the ignore word logic comes **before** required words. So be careful on what you ignore. The words are not case sensitive, and if you use multiple words then a release will be rejected if ANY match.
 
+  * Fix bug on massEdit removing values not displayed (air-by-date, language, release ignore/require words).
+
+  * Remove superfluous logging message when editing show.
+
+  * Do not set a show to air-by-date if it contains `Documentary` -- fixes **Top Gear**
 
 * Update **scene_exception** url to point new github domain\. Pull [#810](https://github.com/midgetspy/Sick-Beard/pull/810)
 

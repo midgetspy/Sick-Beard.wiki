@@ -8,15 +8,15 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   > Some notable examples below of using ignore/require words, also the global ignore words in the webui under search settings.
 
-  * Now you could block `webrip` while still getting `web-dl`, or block `XViD`.
+  * Ignore `webrip` or 'xvid' while still getting `web-dl`.
 
-  * Now you could seek a specific's groups release like `QRUS` or block `mSD`.
+  * Require a specific's groups rip, like `QRUS` or ignore one like `mSD`.
 
-  * Now you could set it to grab HD but only if it has `DD5` audio.
+  * Grab HD rips but require it to have `DD5` audio.
 
-  * Now you could grab those Top Gear `VFR` (variable frame rate) releases specifically.
+  * Require `VFR` (variable frame rate) for the show Top Gear.
 
-  * Now you could grab the `Uncut` or `XL` versions of a show (since TVDB does not allow 'duplicate' shows).
+  * Require `Uncut` or `XL` versions of a show (since TVDB does not allow 'duplicate' shows).
 
   > Do note that the ignore word logic comes **before** required words. So be careful on what you ignore. The words are not case sensitive, and if you use multiple words then a release will be rejected if ANY match.
 

@@ -4,6 +4,21 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Add require/ignore words per show\. Pull [#799](https://github.com/midgetspy/Sick-Beard/pull/799)
+
+  * Now you could block `webrip` while still getting `web-dl`, or block `XViD`.
+
+  * Now you could seek a specific's groups release like `QRUS` or block `mSD`.
+
+  * Now you could set it to grab HD but only if it has `DD5` audio.
+
+  * Now you could grab those Top Gear `VFR` (variable frame rate) releases specifically.
+
+  * Now you could grab the `Uncut` or `XL` versions of a show (since TVDB does not allow 'duplicate' shows).
+
+  > Do note that the ignore word logic comes **before** required words. So be careful on what you ignore. The words are not case sensitive, and if you use multiple words then a release will be rejected if ANY match.
+
+
 * Update **scene_exception** url to point new github domain\. Pull [#810](https://github.com/midgetspy/Sick-Beard/pull/810)
 
 * Change PostProcessing checks and rules\. Pull [#803](https://github.com/midgetspy/Sick-Beard/pull/803)

@@ -40,7 +40,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Remove superfluous logging message when editing show.
 
-  * Do not set a show to air-by-date if it contains `Documentary` -- fixes **Top Gear**
+  * Do not set a show to air-by-date when adding if it contains `Documentary` -- fixes **Top Gear**
 
 * Update **scene_exception** url to point new github domain\. Pull [#810](https://github.com/midgetspy/Sick-Beard/pull/810)
 

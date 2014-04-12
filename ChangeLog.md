@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* stuff
+
+***
+
+## build 504 (2014-04-1#)
+
 * Add require/ignore words per show\. Pull [#799](https://github.com/midgetspy/Sick-Beard/pull/799)
 
   > Some notable examples below of using ignore/require words, also the global ignore words in the webui under search settings.

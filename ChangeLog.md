@@ -4,7 +4,17 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* stuff
+* Post-Processor tweaks
+
+  * Ignores folders that start with `_unpack` or `_UNPACK`
+
+  * If unable to figure out the quality from the filename, fallback to the episode (snatched) status
+
+* Change SB's git/source update routine to hopefully resolve the bug on updating if you were more than 100 commits behind.
+
+* Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814)
+
+  *  Add **Always On** option for XBMC to control if sb should suppress errors when XBMC is offline or not.
 
 ***
 

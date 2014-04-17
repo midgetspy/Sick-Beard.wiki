@@ -12,13 +12,25 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Change SB's git/source update routine to hopefully resolve the bug on updating if you were more than 100 commits behind.
 
-* Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814)
+* Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814) [#823](https://github.com/midgetspy/Sick-Beard/pull/823)
 
-  *  Add **Always On** option for XBMC to control if sb should suppress errors when XBMC is offline or not.
+  * Add **Always On** option for XBMC to control if sb should suppress errors when XBMC is offline or not.
+
+  * Add logic to notifiers js to catch empty required fields to prevent unneeded testing calls\. 
+
+  * Mention sending notices to Plex Home Theater (PHT), to use XBMC (since it mimics xbmc's json api) but with port 3005\.
+
+* Update **tvdb_api** to latest. Pull [#820](https://github.com/midgetspy/Sick-Beard/pull/820)
+
+* NZBGet update\. Pull [#821](https://github.com/midgetspy/Sick-Beard/pull/821)
+
+  * Ported Prinz23's NZBGet 9+ appendurl + dupecheck/dupescore code from mr-orange's branch\.
+
+  * Fix username:password containing special characters\.
 
 ***
 
-## build 504 (2014-04-1#)
+## build 504 (2014-04-14)
 
 * Add require/ignore words per show\. Pull [#799](https://github.com/midgetspy/Sick-Beard/pull/799)
 

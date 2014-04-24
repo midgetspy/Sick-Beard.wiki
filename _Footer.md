@@ -1,1 +1,1 @@
-test
+For help or questions visit us at [#sickbeard on irc.freenode.net](irc://irc.freenode.net/#sickbeard)#sickbeard on irc.freenode.net

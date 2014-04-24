@@ -1,3 +1,5 @@
+Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
+
 ***
 
 ## *development*

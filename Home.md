@@ -1,5 +1,3 @@
-Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
-
 ## Custom Naming
 Some additional information about the recent variable replacement naming system\.
 

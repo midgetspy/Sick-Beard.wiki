@@ -1,3 +1,0 @@
-* [[Home]]
-* [[ChangeLog]]
-* [[Custom-Naming]]

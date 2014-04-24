@@ -1,3 +1,3 @@
-[[Home]]
-[[ChangeLog]]
-[[Custom-Naming]]
+* [[Home]]
+* [[ChangeLog]]
+* [[Custom-Naming]]

@@ -10,6 +10,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * If unable to figure out the quality from the filename, fallback to the episode (snatched) status
 
+  * Fixes to recent changes with regards to logging / when checks are applied. Commit [96d64e](https://github.com/midgetspy/Sick-Beard/commit/96d64e65fbc724b0e79b42518f435e46be571e07)
+
 * Change SB's git/source update routine to hopefully resolve the bug on updating if you were more than 100 commits behind.
 
 * Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814) [#823](https://github.com/midgetspy/Sick-Beard/pull/823)
@@ -27,6 +29,14 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   * Ported Prinz23's NZBGet 9+ appendurl + dupecheck/dupescore code from mr-orange's branch\.
 
   * Fix username:password containing special characters\.
+
+* Added `webm` to supported media extensions\.
+
+* Update local js for jquery 1.9.x compatibility and tweak _browser.js_\. Pull [#824](https://github.com/midgetspy/Sick-Beard/pull/824)
+
+  * Added hack that allows users to specify `\\server\path` for a location and we load this as the initalDir browse path instead of previously saved value\.
+
+  * Set current path to what path we actually did load, in case the previous directory was not valid (we load parent folder instead) 
 
 ***
 

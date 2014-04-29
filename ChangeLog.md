@@ -10,7 +10,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * If unable to figure out the quality from the filename, fallback to the episode (snatched) status
 
-  * Fixes to recent changes with regards to logging / when checks are applied. Commit [96d64e](https://github.com/midgetspy/Sick-Beard/commit/96d64e65fbc724b0e79b42518f435e46be571e07)
+  * Other minor fixes fixes to logging / when checks are applied. Commit [96d64e](https://github.com/midgetspy/Sick-Beard/commit/96d64e65fbc724b0e79b42518f435e46be571e07)
 
 * Change SB's git/source update routine to hopefully resolve the bug on updating if you were more than 100 commits behind.
 

@@ -40,11 +40,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Set current path to what path we actually did load, in case the previous directory was not valid (we load parent folder instead) 
 
-* Upgrade jquery.form 3.35 -> 3.50 (fixes IE). Pull [#825](https://github.com/midgetspy/Sick-Beard/pull/825)
+* Upgrade _jquery.form_ 3.35 -> 3.50 (fixes IE). Pull [#825](https://github.com/midgetspy/Sick-Beard/pull/825)
 
-  * Fixed config > postProcessing page not using ajaxForm.
+  * Fixed Config > Post Processing page not using ajaxForm.
 
-* Updated `Config > Help & Info` to reflect binary builds are now on GitHub instead of GoogleCode along with update message.
+* Updated SB-Update message and the Config > Help & Info page to reflect binary builds are now on GitHub instead of GoogleCode.
 
 ***
 

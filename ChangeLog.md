@@ -548,7 +548,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Add fix duplicate shows and fix orphan episodes in _MainSanityCheck_\. Pull [#451](https://github.com/midgetspy/Sick-Beard/pull/451)
 * Fix helpers.make_dirs on creating **UNC** paths under windows\. Pull [#459](https://github.com/midgetspy/Sick-Beard/pull/459)
 * Change how _testRename_ handles files with invalid locations\. Pull [#460](https://github.com/midgetspy/Sick-Beard/pull/460)
+
   > prevents the exception: Cannot find 'location' while searching for 'location'
+
 * Change the _init\.ubuntu_ config part like _init\.fedora_\. Pull [#462](https://github.com/midgetspy/Sick-Beard/pull/462) & Pull [#472](https://github.com/midgetspy/Sick-Beard/pull/472)
   > Change default to **/opt/sickbeard** instead of ~/.sickbeard
 

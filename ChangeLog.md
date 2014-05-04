@@ -32,11 +32,19 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Added `webm` to supported media extensions\.
 
+* Update *rawHD* to support releases like `Veep.S03E02.1080p.HDTV.DD5.1.H.264-NorTV`\. Pull [#826](https://github.com/midgetspy/Sick-Beard/pull/826)
+
 * Update local js for jquery 1.9.x compatibility and tweak _browser.js_\. Pull [#824](https://github.com/midgetspy/Sick-Beard/pull/824)
 
   * Added hack that allows users to specify `\\server\path` for a location and we load this as the initalDir browse path instead of previously saved value\.
 
   * Set current path to what path we actually did load, in case the previous directory was not valid (we load parent folder instead) 
+
+* Upgrade jquery.form 3.35 -> 3.50 (fixes IE). Pull [#825](https://github.com/midgetspy/Sick-Beard/pull/825)
+
+  * Fixed config > postProcessing page not using ajaxForm.
+
+* Updated `Config > Help & Info` to reflect binary builds are now on GitHub instead of GoogleCode along with update message.
 
 ***
 

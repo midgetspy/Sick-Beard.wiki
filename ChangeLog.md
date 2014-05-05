@@ -40,9 +40,13 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Set current path to what path we actually did load, in case the previous directory was not valid (we load parent folder instead) 
 
-* Upgrade _jquery.form_ 3.35 -> 3.50 (fixes IE). Pull [#825](https://github.com/midgetspy/Sick-Beard/pull/825)
+* Upgrade several js libs to fix IE related issues or to prepare for upcoming jquery upgrade\.
 
-  * Fixed Config > Post Processing page not using ajaxForm.
+  * Upgrade _jquery.form_ 3.35 -> 3.50 (fixes IE). Pull [#825](https://github.com/midgetspy/Sick-Beard/pull/825)
+
+    * Fixed Config > Post Processing page not using ajaxForm.
+
+  * Upgrade _tablesorter_ 2.14 -> 2.16.3\. Pull [#827](https://github.com/midgetspy/Sick-Beard/pull/827)
 
 * Updated SB-Update message and the Config > Help & Info page to reflect binary builds are now on GitHub instead of GoogleCode.
 

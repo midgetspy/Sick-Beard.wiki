@@ -42,11 +42,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Upgrade several js libs to fix IE related issues or to prepare for upcoming jquery upgrade\.
 
-  * Upgrade _jquery.form_ 3.35 -> 3.50 (fixes IE). Pull [#825](https://github.com/midgetspy/Sick-Beard/pull/825)
+  * Upgrade _tablesorter_ 2.14 -> 2.16.3\. Pull [#827](https://github.com/midgetspy/Sick-Beard/pull/827)
+
+  * Upgrade _jquery.form_ 3.35 -> 3.50 Pull [#825](https://github.com/midgetspy/Sick-Beard/pull/825)
 
     * Fixed Config > Post Processing page not using ajaxForm.
-
-  * Upgrade _tablesorter_ 2.14 -> 2.16.3\. Pull [#827](https://github.com/midgetspy/Sick-Beard/pull/827)
 
 * Updated SB-Update message and the Config > Help & Info page to reflect binary builds are now on GitHub instead of GoogleCode.
 

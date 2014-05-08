@@ -30,6 +30,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Fix username:password containing special characters\.
 
+* Tweaked regex to filter out more subbed releases in case the indexer did not assign them to the foreign category. ex: `Bates.Motel.S02E07.REAL.PROPER.HDTV.XviD.HebSubs-DR`
+
 * Added `webm` to supported media extensions\.
 
 * Update *rawHD* to support releases like `Veep.S03E02.1080p.HDTV.DD5.1.H.264-NorTV`\. Pull [#826](https://github.com/midgetspy/Sick-Beard/pull/826)

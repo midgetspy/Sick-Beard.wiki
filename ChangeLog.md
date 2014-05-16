@@ -4,6 +4,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+***
+
+## build 505 (2014-05-??) - synced to master
+
 * Post-Processor tweaks
 
   * Ignores folders that start with `_unpack` or `_UNPACK`

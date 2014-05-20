@@ -4,7 +4,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814) [#823](https://github.com/midgetspy/Sick-Beard/pull/823) [#83](https://github.com/midgetspy/Sick-Beard/pull/832)
+* Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814) [#823](https://github.com/midgetspy/Sick-Beard/pull/823) [#832](https://github.com/midgetspy/Sick-Beard/pull/832)
 
   * Safeguard notifiers from affecting the post-processing routine, catch and log exceptions.
 

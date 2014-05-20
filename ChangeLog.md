@@ -15,6 +15,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   * Cleaned up logging entries, trying to standardize on what level we report
   and verbiage (not using contractions, prune out duplicate/excessive entries)
 
+* Cleanup release names and release group for releases, also fix the re-scan process from overwriting existing stored release_name so that we keep the original cleaned up release in tact.
+
+  * Remove non-release group from release group such as `RP` and `NZBGEEK`
+  * Remove known media extensions `.avi`, `.mkv`, `.mp4`, etc and download extensions like `.nzb`, `.torrent` from release name
+
 * Change Roman numerals conversion (PR-589)
 
   > Before we only had hard-coded tests up to number 29, this should be a bit more robust

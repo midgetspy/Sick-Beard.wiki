@@ -4,6 +4,14 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814) [#823](https://github.com/midgetspy/Sick-Beard/pull/823) [#83](https://github.com/midgetspy/Sick-Beard/pull/832)
+
+  * Safeguard notifiers from affecting the post-processing routine, catch and log exceptions.
+
+  * Added notification support for Synology (notifies Synology DSM) and migrate settings
+  
+    > If you are having problems getting this to work reference: http://forum.synology.com/enu/viewtopic.php?f=27&t=55627
+
 ***
 
 ## build 505 (2014-05-??) - synced to master

@@ -63,15 +63,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Update local js for jquery 1.9.x compatibility and tweak _browser.js_\. Pull [#824](https://github.com/midgetspy/Sick-Beard/pull/824)
 
   * Added hack that allows users to specify `\\server\path` for a location and we load this as the initalDir browse path instead of previously saved value\.
-
   * Set current path to what path we actually did load, in case the previous directory was not valid (we load parent folder instead) 
 
 * Upgrade several js libs to fix IE related issues or to prepare for upcoming jquery upgrade\.
 
   * Upgrade _tablesorter_ 2.14 -> 2.16.3\. Pull [#827](https://github.com/midgetspy/Sick-Beard/pull/827)
-
   * Upgrade _jquery.form_ 3.35 -> 3.50 Pull [#825](https://github.com/midgetspy/Sick-Beard/pull/825)
-
     * Fixed Config > Post Processing page not using ajaxForm.
 
 * Updated SB-Update message and the Config > Help & Info page to reflect binary builds are now on GitHub instead of GoogleCode.

@@ -19,7 +19,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   > Before we only had hard-coded tests up to number 29, this should be a bit more robust
 
-* Change our scheduled tasks to use delay start instead of just kicking off immediately to let SB finish it's start-up routines.
+* Change our scheduled tasks to use delay start instead of just kicking off immediately to let SB finish it's start-up routines. Also silent logging until the actual routine is ran, prevent erroneous logging when we were just checking to see if it was time to actually start the scheduled task.
 
   * We delay the currentSearch (rss) by 5 mins
   * We delay the autoPostProcesser by 5 mins

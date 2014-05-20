@@ -12,6 +12,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   
     > If you are having problems getting this to work reference: http://forum.synology.com/enu/viewtopic.php?f=27&t=55627
 
+  * Cleaned up logging entries, trying to standardize on what level we report
+  and verbiage (not using contractions, prune out duplicate/excessive entries)
+
 ***
 
 ## build 505 (2014-05-??) - synced to master

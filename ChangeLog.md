@@ -19,6 +19,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   > Before we only had hard-coded tests up to number 29, this should be a bit more robust
 
+* Change our scheduled tasks to use delay start instead of just kicking off immediately to let SB finish it's start-up routines.
+
+  * We delay the current search (rss) by 5 mins
+  * We delay the auto post-processor by 5mins
+  * We delay the limited backlog/full backlog by 17 mins
+
 ***
 
 ## build 505 (2014-05-??) - synced to master

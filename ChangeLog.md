@@ -16,16 +16,13 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   and verbiage (not using contractions, prune out duplicate/excessive entries)
 
 * Cleanup release names and release group for releases, also fix the re-scan process from overwriting existing stored release_name so that we keep the original cleaned up release in tact.
-
   * Remove non-release group from release group such as `RP` and `NZBGEEK`
   * Remove known media extensions `.avi`, `.mkv`, `.mp4`, etc and download extensions like `.nzb`, `.torrent` from release name
 
 * Change Roman numerals conversion (PR-589)
-
   > Before we only had hard-coded tests up to number 29, this should be a bit more robust
 
 * Change our scheduled tasks to use delay start instead of just kicking off immediately to let SB finish it's start-up routines. Also silent logging until the actual routine is ran, prevent erroneous logging when we were just checking to see if it was time to actually start the scheduled task.
-
   * We delay the currentSearch (rss) by 5 mins
   * We delay the autoPostProcesser by 5 mins
   * We delay the backlogSearch (limited/full) by 17 mins

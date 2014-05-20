@@ -7,7 +7,6 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814) [#823](https://github.com/midgetspy/Sick-Beard/pull/823) [#83](https://github.com/midgetspy/Sick-Beard/pull/832)
 
   * Safeguard notifiers from affecting the post-processing routine, catch and log exceptions.
-
   * Added notification support for Synology (notifies Synology DSM) and migrate settings
   
     > If you are having problems getting this to work reference: http://forum.synology.com/enu/viewtopic.php?f=27&t=55627
@@ -37,9 +36,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Post-Processor tweaks
 
   * Ignores folders that start with `_unpack` or `_UNPACK`
-
   * If unable to figure out the quality from the filename, fallback to the episode (snatched) status
-
   * Other minor fixes fixes to logging / when checks are applied. Commit [96d64e](https://github.com/midgetspy/Sick-Beard/commit/96d64e65fbc724b0e79b42518f435e46be571e07)
 
 * Change SB's git/source update routine to hopefully resolve the bug on updating if you were more than 100 commits behind.
@@ -47,9 +44,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814) [#823](https://github.com/midgetspy/Sick-Beard/pull/823)
 
   * Add **Always On** option for XBMC to control if sb should suppress errors when XBMC is offline or not.
-
   * Add logic to notifiers js to catch empty required fields to prevent unneeded testing calls\. 
-
   * Mention sending notices to Plex Home Theater (PHT), to use XBMC (since it mimics xbmc's json api) but with port 3005\.
 
 * Update **tvdb_api** to latest. Pull [#820](https://github.com/midgetspy/Sick-Beard/pull/820)
@@ -57,7 +52,6 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * NZBGet update\. Pull [#821](https://github.com/midgetspy/Sick-Beard/pull/821)
 
   * Ported Prinz23's NZBGet 9+ appendurl + dupecheck/dupescore code from mr-orange's branch\.
-
   * Fix username:password containing special characters\.
 
 * Tweaked regex to filter out more subbed releases in case the indexer did not assign them to the foreign category. ex: `Bates.Motel.S02E07.REAL.PROPER.HDTV.XviD.HebSubs-DR`

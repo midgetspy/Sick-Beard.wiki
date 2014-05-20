@@ -15,6 +15,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   * Cleaned up logging entries, trying to standardize on what level we report
   and verbiage (not using contractions, prune out duplicate/excessive entries)
 
+* Change Roman numerals conversion (PR-589)
+
+  > Before we only had hard-coded tests up to number 29, this should be a bit more robust
+
 ***
 
 ## build 505 (2014-05-??) - synced to master

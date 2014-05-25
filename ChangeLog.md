@@ -4,16 +4,17 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814) [#823](https://github.com/midgetspy/Sick-Beard/pull/823) [#832](https://github.com/midgetspy/Sick-Beard/pull/832)
+***
 
-  * Safeguard notifiers from affecting the post-processing routine, catch and log exceptions.
+## build 505 (2014-05-??) - synced to master
 
-  * Added notification support for Synology (notifies Synology DSM) and migrate settings
-  
-    > If you are having problems getting this to work reference: http://forum.synology.com/enu/viewtopic.php?f=27&t=55627
+* Post-Processor tweaks
 
-  * Cleaned up logging entries, trying to standardize on what level we report
-  and verbiage (not using contractions, prune out duplicate/excessive entries)
+  * Ignores folders that start with `_unpack` or `_UNPACK`
+
+  * If unable to figure out the quality from the filename, fallback to the episode (snatched) status
+
+  * Other minor fixes fixes to logging / when checks are applied. Commit [96d64e](https://github.com/midgetspy/Sick-Beard/commit/96d64e65fbc724b0e79b42518f435e46be571e07)
 
 * Cleanup release names and release group for releases, also fix the re-scan process from overwriting existing stored release_name so that we keep the original cleaned up release in tact.
 
@@ -37,21 +38,18 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   > This overall should help let slower NAS systems finish updating / spin up drives / establish network connectivity before SB starts its logic.
 
-***
-
-## build 505 (2014-05-??) - synced to master
-
-* Post-Processor tweaks
-
-  * Ignores folders that start with `_unpack` or `_UNPACK`
-
-  * If unable to figure out the quality from the filename, fallback to the episode (snatched) status
-
-  * Other minor fixes fixes to logging / when checks are applied. Commit [96d64e](https://github.com/midgetspy/Sick-Beard/commit/96d64e65fbc724b0e79b42518f435e46be571e07)
-
 * Change SB's git/source update routine to hopefully resolve the bug on updating if you were more than 100 commits behind.
 
-* Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814) [#823](https://github.com/midgetspy/Sick-Beard/pull/823)
+* Cleanup Notifiers code. Pull [#814](https://github.com/midgetspy/Sick-Beard/pull/814) [#823](https://github.com/midgetspy/Sick-Beard/pull/823) [#832](https://github.com/midgetspy/Sick-Beard/pull/832)
+
+  * Safeguard notifiers from affecting the post-processing routine, catch and log exceptions.
+
+  * Added notification support for Synology (notifies Synology DSM) and migrate settings
+  
+    > If you are having problems getting this to work reference: http://forum.synology.com/enu/viewtopic.php?f=27&t=55627
+
+  * Cleaned up logging entries, trying to standardize on what level we report
+  and verbiage (not using contractions, prune out duplicate/excessive entries)
 
   * Add **Always On** option for XBMC to control if sb should suppress errors when XBMC is offline or not.
 

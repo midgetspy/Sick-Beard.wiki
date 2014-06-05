@@ -6,7 +6,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ***
 
-## build 505 (2014-05-??) - synced to master
+## build 505 (2014-06-04)
 
 * Post-Processor tweaks
 

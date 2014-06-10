@@ -4,7 +4,15 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-***
+* Cleaned up season pack vs single episode logic
+
+  * Added check to only consider a full season pack if the last episode in the season airdate is older than 7 days.
+
+  * Fix **BTN** backlog search for single episode searches.
+
+* Fix **OMGWTFNZBS** proper/repack search
+
+* Revised Roman Numerals conversion routine to be stricter (ex: IIII not 4, IL is not 1) and raise error instead of defaulting to 0.
 
 ## build 505 (2014-06-04)
 
@@ -115,7 +123,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Update **scene_exception** url to point new github domain\. Pull [#810](https://github.com/midgetspy/Sick-Beard/pull/810)
 
-* Change PostProcessing checks and rules\. Pull [#803](https://github.com/midgetspy/Sick-Beard/pull/803)
+* Change Post-Processing checks and rules\. Pull [#803](https://github.com/midgetspy/Sick-Beard/pull/803)
 
   * Ignore subfolders that start with `.` instead of a specific ignore list\.
 

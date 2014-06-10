@@ -6,7 +6,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Re-arrange snatched+download SQL to be easier to read and compare (split snatched and download out).
 
-  * Show snatched+downloaded (split) on homepage
+  * Show **downloaded+snatched** on homepage rather than the combine number
 
   * Fix sorting shows with more than 100k episodes
 

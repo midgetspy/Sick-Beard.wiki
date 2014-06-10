@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Re-arrange snatched+download SQL to be easier to read and compare (split snatched and download out).
+
+  * Show snatched+downloaded (split) on homepage
+
+  * Fix sorting shows with more than 100k episodes
+
 * Cleaned up season pack vs single episode logic
 
   * Added check to only consider a full season pack if the last episode in the season airdate is older than 7 days.
@@ -11,6 +17,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   * Fix **BTN** backlog search for single episode searches.
 
 * Fix **OMGWTFNZBS** proper/repack search
+
+* Fix release name not set on air-by-date shows during post-processing
+
+* Change setting status to **UNAIRED** for future episodes (GC-2397)
 
 * Revised Roman Numerals conversion routine to be stricter (ex: IIII not 4, IL is not 1) and raise error instead of defaulting to 0.
 

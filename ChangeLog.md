@@ -22,7 +22,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Change setting status to **UNAIRED** for future episodes (GC-2397)
 
-* Revised Roman Numerals conversion routine to be stricter (ex: IIII not 4, IL is not 1) and raise error instead of defaulting to 0.
+* Revised Roman Numerals conversion routine to be stricter (ex: IIII is not 4, IL is not 1) and raise error instead of defaulting to 0.
 
 ## build 505 (2014-06-04)
 

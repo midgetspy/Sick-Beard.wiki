@@ -10,7 +10,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Fix sorting shows with more than 100k episodes
 
-* Cleaned up season pack vs single episode logic
+* Cleaned up season pack vs single episode searching logic
 
   * Added check to only consider a full season pack if the last episode in the season airdate is older than 7 days.
 
@@ -18,7 +18,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fix **OMGWTFNZBS** proper/repack search
 
-* Fix release name not set on air-by-date shows during post-processing
+* Post-Processing fixes
+
+  * Fix release name not set on air-by-date shows during post-processing
+
+  * Fix processing season 0
 
 * Change clean proper name to check against history
 
@@ -38,7 +42,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Exclude specials from being changed to wanted automatically because of the daily search.
 
-  * When excluding specials use `> 0` rather than `!= 0` just to be safe and faster.
+  * When excluding specials use `> 0` rather than `!= 0` just to be more efficient.
 
 
 ## build 505 (2014-06-04)

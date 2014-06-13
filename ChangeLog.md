@@ -6,7 +6,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Re-arrange snatched+download SQL to be easier to read and compare (split snatched and download out).
 
-  * Show **downloaded+snatched** on homepage rather than the combine number
+  * Show **downloaded+snatched** on homepage rather than the combine number, show tooltip that explains it [#842](https://github.com/midgetspy/Sick-Beard/pull/842)
 
   * Fix sorting shows with more than 100k episodes
 
@@ -20,9 +20,26 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Fix release name not set on air-by-date shows during post-processing
 
+* Change clean proper name to check against history
+
+  > Should prevent a proper from being re-downloaded (such as the reposted `-RP` releases)
+
 * Change setting status to **UNAIRED** for future episodes (GC-2397)
 
 * Revised Roman Numerals conversion routine to be stricter (ex: IIII is not 4, IL is not 1) and raise error instead of defaulting to 0.
+
+* Regex tweaks. Pull [#841](https://github.com/midgetspy/Sick-Beard/pull/841)
+
+  * Add 480p to our regex to reduce the chance of it being matched as the season/ep or multi-ep reference.
+
+  * Filter out releases like `Louie.S02E11.PROOFFiX.720p.BluRay.x264-DEiMOS` and `Rome.S02.DiRFiXES.720p.BluRay.x264-SiNNERS` as they are useless for our purposes.
+
+* Season 0 fix. Pull [#843](https://github.com/midgetspy/Sick-Beard/pull/843)
+
+  * Exclude specials from being changed to wanted automatically because of the daily search.
+
+  * When excluding specials use `> 0` rather than `!= 0` just to be safe and faster.
+
 
 ## build 505 (2014-06-04)
 
@@ -40,7 +57,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Remove known media extensions `.avi`, `.mkv`, `.mp4`, etc and download extensions like `.nzb`, `.torrent` from release name
 
-* Change Roman numerals conversion (PR-589)
+* Change Roman numerals conversion (taken from PR-589)
 
   > Before we only had hard-coded tests up to number 29, this should be a bit more robust
 

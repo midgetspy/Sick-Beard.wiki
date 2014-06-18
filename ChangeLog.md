@@ -4,6 +4,11 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Add extension filter to associated files for Post Processing [#845](https://github.com/midgetspy/Sick-Beard/pull/845)
+
+  > One case example is if you only want subs, you could create the filter `.idx, .sub, .srt`. We strip spaces and ignore case.
+  > This is useful for those that do not know how or have the ability to setup a cleanup script in their downloader.
+
 * Re-arrange snatched+download SQL to be easier to read and compare (split snatched and download out).
 
   * Show **downloaded+snatched** on homepage rather than the combine number, show tooltip that explains it [#842](https://github.com/midgetspy/Sick-Beard/pull/842)
@@ -12,9 +17,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Cleaned up season pack vs single episode searching logic
 
-  * Added check to only consider a full season pack if the last episode in the season airdate is older than 7 days.
+  * Added check to only consider a full season pack if the last episode in the season airdate is older than 7 days or if the last aired ep is older than 'today'.
 
-  * Fix **BTN** backlog search for single episode searches.
+  * Fix **BTN** backlog search for single episode searches, remove duplicate search parameters.
 
 * Fix **OMGWTFNZBS** proper/repack search
 

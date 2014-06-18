@@ -6,8 +6,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Add extension filter to associated files for Post Processing [#845](https://github.com/midgetspy/Sick-Beard/pull/845)
 
-  > One case example is if you only want subs, you could create the filter `.idx, .sub, .srt`. We strip spaces and ignore case.
-  > This is useful for those that do not know how or have the ability to setup a cleanup script in their downloader.
+  > One case example is if you only want subs, you could create the filter `.idx, .sub, .srt`. We strip spaces and ignore case when matching against the filter.
+
+  > This is useful for those that do not have the ability to setup a cleanup script in their downloader.
 
 * Re-arrange snatched+download SQL to be easier to read and compare (split snatched and download out).
 

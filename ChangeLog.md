@@ -6,6 +6,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Updated **Womble** provider to use `tv-sd` and `tv-hd` categories instead of the now defunct `TV-x264`.
 
+* Added notifier **Boxcar2**\. Pull [#847](https://github.com/midgetspy/Sick-Beard/pull/847)
+
 * Add extension filter to associated files for Post Processing [#845](https://github.com/midgetspy/Sick-Beard/pull/845)
 
   > One case example is if you only want subs, you could create the filter `.idx, .sub, .srt`. We strip spaces and ignore case when matching against the filter.

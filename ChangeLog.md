@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Change initial default naming pattern (from none to the first option), search provider (from womble to sbi)
+
+* Fix saving rootDirs (refresh list before save)
+
+* Added notifier **Pushalot**\. Pull [#848](https://github.com/midgetspy/Sick-Beard/pull/848)
+
 * Updated **Womble** provider to use `tv-sd` and `tv-hd` categories instead of the now defunct `TV-x264`.
 
 * Added notifier **Boxcar2**\. Pull [#847](https://github.com/midgetspy/Sick-Beard/pull/847)

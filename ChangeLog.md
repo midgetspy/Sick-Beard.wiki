@@ -4,6 +4,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* xxx
+
+## build 506 (2014-07-##)
+
 * Change initial default naming pattern (from none to the first option), search provider (from womble to sbi)
 
 * Fix saving rootDirs (refresh list before save)

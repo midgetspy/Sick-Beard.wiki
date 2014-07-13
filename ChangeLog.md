@@ -14,7 +14,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * We delay the backlogSearch (limited/full) by ~~17~~ 7 mins
 
- * ~~Change initial default naming pattern (from none to the first option), search provider (from womble to sbi)~~
+* Added support for the new append method from NZBGet 13+\. Pull [#851](https://github.com/midgetspy/Sick-Beard/pull/851)
+
+* ~~Change initial default naming pattern (from none to the first option), search provider (from womble to sbi)~~
 
 * Fix saving rootDirs (refresh list before save)
 

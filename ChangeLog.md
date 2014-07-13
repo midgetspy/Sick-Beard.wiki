@@ -24,6 +24,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Added notifier **Boxcar2**\. Pull [#847](https://github.com/midgetspy/Sick-Beard/pull/847)
 
+* Removed notifier **Boxcar**\. Pull [#852](https://github.com/midgetspy/Sick-Beard/pull/852)
+
 * Add extension filter to associated files for Post Processing [#845](https://github.com/midgetspy/Sick-Beard/pull/845)
 
   > One case example is if you only want subs, you could create the filter `.idx, .sub, .srt`. We strip spaces and ignore case when matching against the filter.
@@ -32,7 +34,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Re-arrange snatched+download SQL to be easier to read and compare (split snatched and download out).
 
-  * Show **downloaded+snatched** on homepage rather than the combine number, show tooltip that explains it [#842](https://github.com/midgetspy/Sick-Beard/pull/842)
+  * ~~Show **downloaded+snatched** on homepage rather than the combine number~~, show tooltip that explains progressbar values [#842](https://github.com/midgetspy/Sick-Beard/pull/842)
 
   * Fix sorting shows with more than 100k episodes
 

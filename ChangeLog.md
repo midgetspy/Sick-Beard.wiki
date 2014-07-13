@@ -8,7 +8,13 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## build 506 (2014-07-##)
 
-* Change initial default naming pattern (from none to the first option), search provider (from womble to sbi)
+* Change our scheduled tasks delay time slightly.
+
+  * We delay the currentSearch (rss) by ~~5~~ 1 mins
+
+  * We delay the backlogSearch (limited/full) by ~~17~ 7 mins
+
+~~ * Change initial default naming pattern (from none to the first option), search provider (from womble to sbi) ~~
 
 * Fix saving rootDirs (refresh list before save)
 

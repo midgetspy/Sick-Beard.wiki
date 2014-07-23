@@ -37,7 +37,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   > This is useful for those that do not have the ability to setup a cleanup script in their downloader.
 
-* Re-arrange snatched+download SQL to be easier to read and compare (split snatched and download out).
+* Re-arrange snatched+download SQL (now we count downloads without airdate).
 
   * ~~Show **downloaded+snatched** on homepage rather than the combine number~~, show tooltip that explains progressbar values [#842](https://github.com/midgetspy/Sick-Beard/pull/842)
 

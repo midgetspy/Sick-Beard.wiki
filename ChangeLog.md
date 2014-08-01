@@ -19,7 +19,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Added support for the new append method from NZBGet 13+\. Pull [#851](https://github.com/midgetspy/Sick-Beard/pull/851)
 
-* ~~Change initial default naming pattern (from none to the first option), search provider (from womble to sbi)~~
+* Change initial default naming pattern (from none to the first option)\.
 
 * Fix saving rootDirs (refresh list before save)
 

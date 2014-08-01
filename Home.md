@@ -11,5 +11,8 @@ Extra scripts can be found at: [[Extra Scripts]]\.
 
 ***
 
-## Bug Report and Binary Builds (Windows)
+## Bug Report and Legacy Binary Builds (Windows)
 Please visit **google code** at: http://code.google.com/p/sickbeard/
+
+## Releases
+https://github.com/midgetspy/Sick-Beard/releases

@@ -9,7 +9,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Add some popular newznab favicons, show name of provider in history next to image (so you can sort/filter) and restore showing defunct providers images\. Pull [#853](https://github.com/midgetspy/Sick-Beard/pull/853)
 
 
-## build 506 (2014-07-##)
+## build 506 (2014-08-03)
 
 * Change our scheduled tasks delay time slightly.
 

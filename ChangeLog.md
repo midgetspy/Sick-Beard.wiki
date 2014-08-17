@@ -4,9 +4,31 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Tweak displayShow and coming episode pages\. Pull [#860](https://github.com/midgetspy/Sick-Beard/pull/860)
+
+  * displayShow
+
+    * Only show the latest season by default, click button to load the remaining seasons.
+
+      > Should help with slow page loads (still not a true fix but works for now).
+
+    * Specify some widths to reduce how many calculations the browser needs to do (less repaint/re-flows)
+
+    * Enable manual search of specials once again.. 
+
+    * Added ability to filter **SNATCHED** episodes
+
+  * Comping Episodes
+
+    * Allow sorting of **Next Ep** data, minor cleanup
+
+* Update **Pushalot** notifier to include emergency or silent notices\. Pull [#859](https://github.com/midgetspy/Sick-Beard/pull/859)
+
 * Minor config javascript cleanup\. Pull [#854](https://github.com/midgetspy/Sick-Beard/pull/854)
 
 * Add some popular newznab favicons, show name of provider in history next to image (so you can sort/filter) and restore showing defunct providers images\. Pull [#853](https://github.com/midgetspy/Sick-Beard/pull/853)
+
+* Fix tests\. Pull [#863](https://github.com/midgetspy/Sick-Beard/pull/863)
 
 
 ## build 506 (2014-08-03)

@@ -4,22 +4,20 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Cleanup history and fix specials to cleanup and restore data due to previous bugs\. Pull [#865](https://github.com/midgetspy/Sick-Beard/pull/865) 
+  * Reset specials back to skipped (some were set to wanted automatically).
+  * Sanitize episode release_name off snatched history data (undo data thrown away by re-scan process).
+  * Sanitize all release group data in the history (cleanup RP/NZBGeek/Repost).
+
 * Tweak displayShow and coming episode pages\. Pull [#860](https://github.com/midgetspy/Sick-Beard/pull/860) [#864](https://github.com/midgetspy/Sick-Beard/pull/864)
 
   * displayShow
-
     * Only show the latest season by default, click button to load the remaining seasons.
-
       > Should help with slow page loads (still not a true fix but works for now).
-
     * Specify some widths to reduce how many calculations the browser needs to do (less repaint/re-flows)
-
     * Enable manual search of specials once again.. 
-
     * Added ability to filter **SNATCHED** episodes
-
   * Comping Episodes
-
     * Allow sorting of **Next Ep** data, minor cleanup
 
 * Update **Pushalot** notifier to include emergency or silent notices\. Pull [#859](https://github.com/midgetspy/Sick-Beard/pull/859)

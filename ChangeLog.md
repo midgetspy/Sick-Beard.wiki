@@ -4,7 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Cleanup history and fix specials to cleanup and restore data due to previous bugs\. Pull [#865](https://github.com/midgetspy/Sick-Beard/pull/865) 
+* Cleanup history and fix specials to cleanup and restore data due to previous bugs\. Pull [#865](https://github.com/midgetspy/Sick-Beard/pull/865)
+
   * Reset specials back to skipped (some were set to wanted automatically).
   * Sanitize episode release_name off snatched history data (undo data thrown away by re-scan process).
   * Sanitize all release group data in the history (cleanup RP/NZBGeek/Repost).
@@ -17,6 +18,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
     * Specify some widths to reduce how many calculations the browser needs to do (less repaint/re-flows)
     * Enable manual search of specials once again.. 
     * Added ability to filter **SNATCHED** episodes
+
   * Comping Episodes
     * Allow sorting of **Next Ep** data, minor cleanup
 

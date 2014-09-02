@@ -4,6 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Add Vacuum action to history trim/clear functions to reclaim space\. Pull [#870](https://github.com/midgetspy/Sick-Beard/pull/870)
+
 * Cleanup history and fix specials to cleanup and restore data due to previous bugs\. Pull [#865](https://github.com/midgetspy/Sick-Beard/pull/865)
 
   * Reset specials back to skipped (some were set to wanted automatically).
@@ -29,6 +31,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
   * Comping Episodes
 
     * Allow sorting of **Next Ep** data, minor cleanup
+
+* Tweaked `init.ubuntu` to return exit code 0 when stopping a non-running process\. Pull [#868](https://github.com/midgetspy/Sick-Beard/pull/868)
 
 * Update **Pushalot** notifier to include emergency or silent notices\. Pull [#859](https://github.com/midgetspy/Sick-Beard/pull/859)
 

@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Add ability to skip notices (snatched/download notifications) per show\. Pull [#867](https://github.com/midgetspy/Sick-Beard/pull/867) 
+
+  > Useful for those that fetch shows for their significant others that don't care to get the notification noise.
+
+  > Or if you want to disable briefly to backlog a show.
+
 * Tweak **Episode Status Management**\. Pull [#871](https://github.com/midgetspy/Sick-Beard/pull/871) 
 
   * Add 'expand all shows' button

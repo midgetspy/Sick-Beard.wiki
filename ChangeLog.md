@@ -4,6 +4,20 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Tweak **Episode Status Management**\. Pull [#871](https://github.com/midgetspy/Sick-Beard/pull/871) 
+
+  * Add 'expand all shows' button
+
+  * Add 'toggle all' button
+
+  * Add **Unknown** status to be queried (useful to find episodes that belong to a show with invalid location)
+
+  * Add options to filter the initial data set (by default the same data is returned as before if you don't touch the options)
+
+    * Include specials (season0) - before we always excluded
+
+    * Exclude episodes without an airdate (not unaired, but airdate of 'never') - before we always included
+
 * Add Vacuum action to history trim/clear functions to reclaim space\. Pull [#870](https://github.com/midgetspy/Sick-Beard/pull/870)
 
 * Cleanup history and fix specials to cleanup and restore data due to previous bugs\. Pull [#865](https://github.com/midgetspy/Sick-Beard/pull/865)
@@ -34,7 +48,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Tweaked `init.ubuntu` to return exit code 0 when stopping a non-running process\. Pull [#868](https://github.com/midgetspy/Sick-Beard/pull/868)
 
-* Update **Pushalot** notifier to include emergency or silent notices\. Pull [#859](https://github.com/midgetspy/Sick-Beard/pull/859)
+* Update **Pushalot** notifier to include emergency or silent notices\. Pull [#859](https://github.com/midgetspy/Sick-Beard/pull/859) [#872](https://github.com/midgetspy/Sick-Beard/pull/872)
 
 * Minor config javascript cleanup\. Pull [#854](https://github.com/midgetspy/Sick-Beard/pull/854)
 

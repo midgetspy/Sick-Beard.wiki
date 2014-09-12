@@ -4,6 +4,12 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Update history to store provider type as source\. Pull [#873](https://github.com/midgetspy/Sick-Beard/pull/873) 
+
+  * Add `source` to history (nzb/torrent) to store the provider type.
+
+  * Improve filter on history to handle accented characters, use extracted provider image title rather than relying on the text (keep column width down), and specify some column widths.
+
 * Add ability to skip notices (snatched/download notifications) per show\. Pull [#867](https://github.com/midgetspy/Sick-Beard/pull/867) 
 
   > Useful for those that fetch shows for their significant others that don't care to get the notification noise.
@@ -61,6 +67,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 * Add some popular newznab favicons, show name of provider in history next to image (so you can sort/filter) and restore showing defunct providers images\. Pull [#853](https://github.com/midgetspy/Sick-Beard/pull/853)
 
 * Fix tests\. Pull [#863](https://github.com/midgetspy/Sick-Beard/pull/863)
+
+* Upgrade **Jquery UI** from 1.10.4 to 1.11.1\. Pull [#874](https://github.com/midgetspy/Sick-Beard/pull/874)
+
+* SB-API minor PEP8 fixes\. Pull [#875](https://github.com/midgetspy/Sick-Beard/pull/875)
 
 
 ## build 506 (2014-08-03)

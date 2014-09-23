@@ -8,7 +8,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Put the **Episode** filter on history into regex mode for better matching
 
-    > Allows you to do things like `Show Name - #x` to see all the matching items for the season.
+    > Allows you to filter like `Show Name - #x` to see the specific season.
 
   * Changed ignore articles from `The|A` to `The|A|An`.
 

@@ -4,6 +4,16 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Upgrade tablesorter v2.16.3 -> 2.17.8\. Pull [#877](https://github.com/midgetspy/Sick-Beard/pull/877) 
+
+  * Put the **Episode** filter on history into regex mode for better matching
+
+    > Allows you to do things like `Show Name - #x` to see all the matching items for the season.
+
+  * Changed ignore articles from `The|A` to `The|A|An`.
+
+  * Add hack for the show 'A to Z' to not ignore the article when sorting.
+
 * Update history to store provider type as source\. Pull [#873](https://github.com/midgetspy/Sick-Beard/pull/873) 
 
   * Add `source` to history (nzb/torrent) to store the provider type.

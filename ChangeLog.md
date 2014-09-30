@@ -4,6 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Added notifier **Pushbullet**\. Pull [#879](https://github.com/midgetspy/Sick-Beard/pull/879)
+
 * Upgrade tablesorter v2.16.3 -> 2.17.8\. Pull [#877](https://github.com/midgetspy/Sick-Beard/pull/877) 
 
   * Put the **Episode** filter on history into regex mode for better matching

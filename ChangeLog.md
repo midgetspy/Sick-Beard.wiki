@@ -78,7 +78,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Minor config javascript cleanup\. Pull [#854](https://github.com/midgetspy/Sick-Beard/pull/854)
 
-* Add some popular newznab favicons, show name of provider in history next to image (so you can sort/filter) and restore showing defunct providers images\. Pull [#853](https://github.com/midgetspy/Sick-Beard/pull/853)
+* Add some popular newznab favicons, ~~show name of provider in history next to image (so you can sort/filter)~~ and restore showing defunct providers images\. Pull [#853](https://github.com/midgetspy/Sick-Beard/pull/853)
 
 * Fix tests\. Pull [#863](https://github.com/midgetspy/Sick-Beard/pull/863)
 

@@ -52,13 +52,15 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Sanitize all release group data in the history (cleanup RP/NZBGeek/Repost).
 
-* Tweak displayShow and coming episode pages\. Pull [#860](https://github.com/midgetspy/Sick-Beard/pull/860) [#864](https://github.com/midgetspy/Sick-Beard/pull/864)
+* Tweak displayShow and coming episode pages\. Pull [#860](https://github.com/midgetspy/Sick-Beard/pull/860) [#864](https://github.com/midgetspy/Sick-Beard/pull/864) [#876](https://github.com/midgetspy/Sick-Beard/pull/876) 
 
   * displayShow
 
     * Only show the latest season by default, click button to load the remaining seasons.
 
       > Should help with slow page loads (still not a true fix but works for now).
+
+      > You can revert this by setting the `display_all_seasons` variable in the config or via config/hidden
 
     * Specify some widths to reduce how many calculations the browser needs to do (less repaint/re-flows)
 

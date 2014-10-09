@@ -18,7 +18,7 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Add hack for the show 'A to Z' to not ignore the article when sorting.
 
-* Update history to store provider type as source\. Pull [#873](https://github.com/midgetspy/Sick-Beard/pull/873) 
+* Update history to store provider type as source\. Pull [#873](https://github.com/midgetspy/Sick-Beard/pull/873) [#884](https://github.com/midgetspy/Sick-Beard/pull/884) 
 
   * Add `source` to history (nzb/torrent) to store the provider type.
 

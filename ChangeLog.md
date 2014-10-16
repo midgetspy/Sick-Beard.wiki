@@ -8,6 +8,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Add 25 min delay to **OMGWTFNZB** rss updates to help deal with recent propagation issues\. Pull [#881](https://github.com/midgetspy/Sick-Beard/pull/881) [#885](https://github.com/midgetspy/Sick-Beard/pull/885)
 
+  * Cleanup how we build our show name list to filter out duplicates that only differ by case (help reduce erroneous api hits)
+
+  * Dont append `.` if search string is empty, would result in an extra period on show name searches (cosmetic)
+
 * Added notifier **Pushbullet**\. Pull [#879](https://github.com/midgetspy/Sick-Beard/pull/879)
 
 * Upgrade tablesorter v2.16.3 -> 2.17.8\. Pull [#877](https://github.com/midgetspy/Sick-Beard/pull/877) 

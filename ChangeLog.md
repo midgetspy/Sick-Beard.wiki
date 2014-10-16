@@ -4,7 +4,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-*  Add 20min delay to **OMGWTFNZB** rss updates to help deal with recent propagation issues\. Pull [#881](https://github.com/midgetspy/Sick-Beard/pull/881)
+* Updated notifier **Pushover** to support sound, device, and priority\. Pull [#886](https://github.com/midgetspy/Sick-Beard/pull/886)
+
+* Add 25 min delay to **OMGWTFNZB** rss updates to help deal with recent propagation issues\. Pull [#881](https://github.com/midgetspy/Sick-Beard/pull/881) [#885](https://github.com/midgetspy/Sick-Beard/pull/885)
 
 * Added notifier **Pushbullet**\. Pull [#879](https://github.com/midgetspy/Sick-Beard/pull/879)
 

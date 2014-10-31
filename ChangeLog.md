@@ -6,17 +6,19 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Updated **Pushover** notifier to support sound, device, and priority\. Pull [#886](https://github.com/midgetspy/Sick-Beard/pull/886)
 
-* Add 30 min delay to **OMGWTFNZB** rss updates to help deal with recent propagation issues\. Pull [#881](https://github.com/midgetspy/Sick-Beard/pull/881) [#885](https://github.com/midgetspy/Sick-Beard/pull/885)
+* Updated providers **OMGWTFNZB** and **Womble** with various fixes\. Pull [#881](https://github.com/midgetspy/Sick-Beard/pull/881) [#885](https://github.com/midgetspy/Sick-Beard/pull/885)
+
+  * **OMGWTFNZB**: Use delay param (item post age must be older than 30mins before it shows up on rss) to help deal with recent propagation issues\.
 
   * Cleanup how we build our show name list to filter out duplicates that only differ by case (help reduce erroneous api hits)
 
   * Do not append `.` if the search string is empty as it would result in an extra period on show name searches (purely cosmetic)
 
-  * Convert `_` to `.` in release names for OMG and Womble to fix releases getting rejected by invalid show name (ex: FoV releases).
+  * **OMGWTFNZB** & **Womble**: Convert `_` to `.` in release names to fix releases getting rejected by invalid show name (ex: FoV releases).
 
-  * OMGWTFNZBs: Skip nuked releases on backlog search.
+  * **OMGWTFNZB**: Skip nuked releases on backlog search.
 
-  * WOMBLE: Adjust the RSS sections used.
+  * **Womble**: Adjust the RSS sections used.
 
 * Added notifier **Pushbullet**\. Pull [#879](https://github.com/midgetspy/Sick-Beard/pull/879)
 

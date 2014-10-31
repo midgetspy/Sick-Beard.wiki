@@ -6,11 +6,17 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 * Updated **Pushover** notifier to support sound, device, and priority\. Pull [#886](https://github.com/midgetspy/Sick-Beard/pull/886)
 
-* Add 25 min delay to **OMGWTFNZB** rss updates to help deal with recent propagation issues\. Pull [#881](https://github.com/midgetspy/Sick-Beard/pull/881) [#885](https://github.com/midgetspy/Sick-Beard/pull/885)
+* Add 30 min delay to **OMGWTFNZB** rss updates to help deal with recent propagation issues\. Pull [#881](https://github.com/midgetspy/Sick-Beard/pull/881) [#885](https://github.com/midgetspy/Sick-Beard/pull/885)
 
   * Cleanup how we build our show name list to filter out duplicates that only differ by case (help reduce erroneous api hits)
 
-  * Dont append `.` if search string is empty, would result in an extra period on show name searches (cosmetic)
+  * Do not append `.` if the search string is empty as it would result in an extra period on show name searches (purely cosmetic)
+
+  * Convert `_` to `.` in release names for OMG and Womble to fix releases getting rejected by invalid show name (ex: FoV releases).
+
+  * OMGWTFNZBs: Skip nuked releases on backlog search.
+
+  * WOMBLE: Adjust the RSS sections used.
 
 * Added notifier **Pushbullet**\. Pull [#879](https://github.com/midgetspy/Sick-Beard/pull/879)
 
@@ -60,15 +66,15 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
   * Sanitize all release group data in the history (cleanup RP/NZBGeek/Repost).
 
-* Tweak displayShow and coming episode pages\. Pull [#860](https://github.com/midgetspy/Sick-Beard/pull/860) [#864](https://github.com/midgetspy/Sick-Beard/pull/864) [#876](https://github.com/midgetspy/Sick-Beard/pull/876) 
+* Tweak displayShow and coming episode pages\. Pull [#860](https://github.com/midgetspy/Sick-Beard/pull/860) [#864](https://github.com/midgetspy/Sick-Beard/pull/864) [#876](https://github.com/midgetspy/Sick-Beard/pull/876) [#891](https://github.com/midgetspy/Sick-Beard/pull/891) 
 
   * displayShow
 
-    * Only show the latest season by default, click button to load the remaining seasons.
+    * Added ability to only show the latest season by default and then click button to load the remaining seasons.
 
       > Should help with slow page loads (still not a true fix but works for now).
 
-      > You can revert this by setting the `display_all_seasons` variable in the config or via config/hidden
+      > You can change this by setting the `display_all_seasons` variable in the config or via the config/hidden page
 
     * Specify some widths to reduce how many calculations the browser needs to do (less repaint/re-flows)
 

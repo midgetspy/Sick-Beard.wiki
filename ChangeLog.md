@@ -4,6 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Add UI notification when forcing backlog of a show and fix ESM for 'unknown' status.\. Pull [#892](https://github.com/midgetspy/Sick-Beard/pull/892)
+
 * Updated **Pushover** notifier to support sound, device, and priority\. Pull [#886](https://github.com/midgetspy/Sick-Beard/pull/886)
 
 * Updated providers **OMGWTFNZB** and **Womble** with various fixes\. Pull [#881](https://github.com/midgetspy/Sick-Beard/pull/881) [#885](https://github.com/midgetspy/Sick-Beard/pull/885)

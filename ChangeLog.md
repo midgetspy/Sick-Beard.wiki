@@ -4,7 +4,9 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-* Add UI notification when forcing backlog of a show and fix ESM for 'unknown' status.\. Pull [#892](https://github.com/midgetspy/Sick-Beard/pull/892)
+* Fix progress bar on homepage from including `snatched` episodes in download count\. Pull [#894](https://github.com/midgetspy/Sick-Beard/pull/894)
+
+* Add UI notification when forcing backlog of a show and fix ESM for 'unknown' status\. Pull [#892](https://github.com/midgetspy/Sick-Beard/pull/892)
 
 * Updated **Pushover** notifier to support sound, device, and priority\. Pull [#886](https://github.com/midgetspy/Sick-Beard/pull/886)
 

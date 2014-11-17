@@ -4,6 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Misc logging tweaks, sort shows (same way as do in the gui) before starting backlog\. Pull [#896](https://github.com/midgetspy/Sick-Beard/pull/896)
+
 * Fix progress bar on homepage from including `snatched` episodes in download count\. Pull [#894](https://github.com/midgetspy/Sick-Beard/pull/894)
 
 * Add UI notification when forcing backlog of a show and fix ESM for 'unknown' status\. Pull [#892](https://github.com/midgetspy/Sick-Beard/pull/892)

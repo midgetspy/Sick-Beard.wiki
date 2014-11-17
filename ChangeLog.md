@@ -4,6 +4,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+*
+
+## build 507 (2014-11-16)
+
 * Misc logging tweaks, sort shows (same way as do in the gui) before starting backlog\. Pull [#896](https://github.com/midgetspy/Sick-Beard/pull/896)
 
 * Fix progress bar on homepage from including `snatched` episodes in download count\. Pull [#894](https://github.com/midgetspy/Sick-Beard/pull/894)

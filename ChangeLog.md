@@ -4,7 +4,21 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
-*
+* Metadata tweaks\. Pull [#897](https://github.com/midgetspy/Sick-Beard/pull/897)
+
+  * Add xml declare when writing .xml files (apparently mede8er requires it..)
+    > http://www.mede8erforum.com/index.php/topic,15386.0.html / www.sickbeard.com/forums/viewtopic.php?f=4&t=9634
+
+  * Add `zap2it` id to **mede8er**'s metadata and only show if populated.
+
+* Newznab search tweaks\. Pull [#895](https://github.com/midgetspy/Sick-Beard/pull/895)
+
+  * If there are more than 100 results for a query, fetch up to an additional 300 results (4 hits total).
+
+  * Handle when newznab sites take their API offline more gracefully.
+
+  * Add logic to fall back to query by string if searching by tvrage id returns 0 results
+
 
 ## build 507 (2014-11-16)
 

@@ -4,6 +4,8 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Only show format pattern debug info when testing users naming pattern\. Pull [#899](https://github.com/midgetspy/Sick-Beard/pull/899)
+
 * Metadata tweaks\. Pull [#897](https://github.com/midgetspy/Sick-Beard/pull/897)
 
   * Add xml declare when writing .xml files (apparently mede8er requires it..)

@@ -4,6 +4,10 @@ Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
 
 ## *development*
 
+* Upgrade **Jquery UI** from 1.11.1 to 1.11.2\. Pull [#904](https://github.com/midgetspy/Sick-Beard/pull/904)
+
+* Fix parsing filename from **EZRSS** feed\. Pull [#903](https://github.com/midgetspy/Sick-Beard/pull/903)
+
 * Only show format pattern debug info when testing users naming pattern\. Pull [#899](https://github.com/midgetspy/Sick-Beard/pull/899)
 
 * Metadata tweaks\. Pull [#897](https://github.com/midgetspy/Sick-Beard/pull/897)

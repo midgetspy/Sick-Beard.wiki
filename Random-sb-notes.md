@@ -24,7 +24,7 @@ maybe bold if its matched in the exception?
 ```
 
 ## update libs:
-
+```
 dateutil                http://labix.org/python-dateutil
     current:    1.5 (and latest for python 2.x and the last, they moved to python 3.x only now)
 
@@ -61,9 +61,11 @@ socks (SocksiPy)        http://socksipy.sourceforge.net/
 tvdb_api                https://github.com/dbr/tvdb_api
     why do we have tvrage_api / tvnamer / tvdb_api all in the same folder?
     tvdb_api latest:     (commited on 2011-10-22)
+```
 
 ## Metadata notes:
 
+```
 pyTivo - http://pytivo.sourceforge.net/wiki/index.php/Metadata
 
 MediaBrowser 1.x - specials go in 'Specials'
@@ -77,6 +79,7 @@ XBMC - http://wiki.xbmc.org/?title=Thumbnails
      - http://wiki.xbmc.org/index.php?title=NFO_files/TV_shows
      - http://wiki.xbmc.org/index.php?title=Add-on:VideoExtras
 XBMC 12+ - http://wiki.xbmc.org/index.php?title=XBMC_v12_%28Frodo%29_FAQ#Local_images
+```
 
 --
 
@@ -176,10 +179,10 @@ select count(*) from history where date >= (select strftime('%Y%m%d%H%M%S', 'now
 ```
 
 snatched:
-  ```select count(*) from history where action % 100 = 2 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))```
+  `select count(*) from history where action % 100 = 2 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))`
 
 downloaded:
-  ```select count(*) from history where action % 100 = 4 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))```
+  `select count(*) from history where action % 100 = 4 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))`
 
 
 ## plot history:
@@ -192,12 +195,12 @@ downloaded:
 --
 
 sql to show how many downloads per provider in user's history:
- ```sqlite> select provider, count(provider) from history where action % 100 == 2 group by provider order by -count(provider);```
+ `sqlite> select provider, count(provider) from history where action % 100 == 2 group by provider order by -count(provider);`
 
 --
 
 tvrage throttles?
-`User 'api_user' has exceeded the 'max_user_connections' resource (current value: 400)`
+ `User 'api_user' has exceeded the 'max_user_connections' resource (current value: 400)`
 
 --
 

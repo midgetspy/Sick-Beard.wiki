@@ -261,3 +261,84 @@ buttons for the < > on the displayShow page:
     background-position: 0 -40px !important;
 }
 ```
+
+--
+
+so much random css/html/notes..
+
+```
+.progress { border-radius: 0; height: 45px; }
+.progress-bar {min-width: 75px;}
+.progress-bar-unaired { background-color: #888; }
+.progress-bar-snatched { background-color: #6E6CFF; }
+
+<br>
+
+<div class="progress">
+  <div class="progress-bar progress-bar-snatched">
+  <div>###</div>
+    Snatched
+  </div>
+  <div class="progress-bar progress-bar-warning" style="width: 20%">
+    <div>###</div>
+    Ignored
+  </div>
+  <div class="progress-bar progress-bar-danger" style="width: 10%;">
+    <div>###</div>
+    Archived
+  </div>
+  <div class="progress-bar progress-bar-info" style="width: 0%;">
+    <div>###</div>
+    Skipped
+  </div>
+  <div class="progress-bar progress-bar-success" style="width: 35%">
+    <span class="sr-only">35% Complete (success)</span>
+    <div>###</div>
+    Downloaded
+  </div>
+  <div class="progress-bar progress-bar-unaired">
+    <div>###</div>
+    Unaired
+  </div>
+
+</div>
+```
+
+new notifiers:
+  SuperToasty -- https://github.com/midgetspy/Sick-Beard/pull/507
+    -- need to close the old one: https://github.com/midgetspy/Sick-Beard/pull/205
+  notnot -- https://github.com/midgetspy/Sick-Beard/pull/573
+  Dlesk -- https://github.com/midgetspy/Sick-Beard/pull/680
+  LiveNotifier -- https://github.com/midgetspy/Sick-Beard/pull/400
+  extra_scripts -- https://github.com/midgetspy/Sick-Beard/pull/604
+
+update notifiers:
+  Trakt basic auth -- https://github.com/midgetspy/Sick-Beard/pull/506
+  Trakt collection deletion -- https://github.com/midgetspy/Sick-Beard/pull/315
+  Pushover config sound and device -- https://github.com/midgetspy/Sick-Beard/pull/779
+  Twitter mention -- https://github.com/midgetspy/Sick-Beard/pull/781
+  Twitter direct message and mention -- https://github.com/midgetspy/Sick-Beard/pull/676
+  Plex expand test -- https://github.com/midgetspy/Sick-Beard/pull/612
+
+  Send notice when SB update available -- https://github.com/midgetspy/Sick-Beard/pull/253
+
+https://www.blossom.co/
+```
+ff-kievit-sc-web-pro-1
+.white-stripe { background: url("/static/img/global/whitesand-bg.png") repeat scroll 0 0 #fcfdfe; border-bottom: 1px solid #dbdcde; }
+#content-wrapper { background: url("/static/img/global/sand-bg.png") repeat scroll 0 0 #f9f9f7; width: 100%; }
+#footer #footer-content .footer-column h5.footer-column-title { color: #505050; font-size: 16px; font-weight: 400; margin-bottom: 10px; }
+```
+
+# soft light tan
+```
+background-color: #EFEAE1
+color: #66595C
+font: 16px/1.7 "Helvetica Neue",Helvetica,arial,freesans,clean,sans-serif
+```
+
+long filename test (126 chars):
+```
+CNN.Special.Report.The.500.Million.Dollar.Question.Who.Pulled.off.the.Greatest.Art.Heist.in.Bostons.History.720p.HDTV.x264-W4F
+```
+

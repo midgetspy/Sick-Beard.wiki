@@ -1,10 +1,10 @@
 Here is some random sb notes I have in various .txt files on my disk, putting them here so others can run with it if they want. some of these thoughts are from 4+ years ago that just never went anywhere.
 
 utility page / health check page
--- compare tvdb id in scene exception and whats on tvdb.. locate mismatches -- PhoneShop example
--- option to disable scene_exceptions
--- disable logging? maybe a 'nas' mode -- disable logging / optimized displayShow / default to 'list' view for coming ep / etc
--- create autoprocesstv.cfg automatically?
+ * compare tvdb id in scene exception and whats on tvdb.. locate mismatches -- PhoneShop example
+ * option to disable scene_exceptions
+ * disable logging? maybe a 'nas' mode -- disable logging / optimized displayShow / default to 'list' view for coming ep / etc
+ * create autoprocesstv.cfg automatically?
 
 history -
  * break up items by month, offer way to limit to X items.. by default limit to 50? 100?
@@ -158,7 +158,7 @@ downloader - add to navigation? (one option for them all)
 
 dashboard - show stacked progress bar for each status / show total bar under it for all ep / break down downloads using highwinds graph to show activity?
 
-supress issues with nn providers until we cant update the rss feed for 2 hours (warning -> error), gives providers a chance to do maint. if user only has one nn provider.. then always use error
+suppress issues with nn providers until we cant update the rss feed for 2 hours (warning -> error), gives providers a chance to do maint. if user only has one nn provider.. then always use error
 
 sidecard file: .showsettings
 store require/ignore words (tags), local exceptions?
@@ -176,37 +176,36 @@ select count(*) from history where date >= (select strftime('%Y%m%d%H%M%S', 'now
 ```
 
 snatched:
-```select count(*) from history where action % 100 = 2 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))```
+  ```select count(*) from history where action % 100 = 2 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))```
 
 downloaded:
-```select count(*) from history where action % 100 = 4 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))```
+  ```select count(*) from history where action % 100 = 4 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))```
 
 
-plot history:
-http://www.highcharts.com/stock/demo/basic-line
-
-proper all time vs this year
-most popular day/month for download/snatches
-most common release group
-'hits' by provider
+## plot history:
+  http://www.highcharts.com/stock/demo/basic-line
+ * proper all time vs this year
+ * most popular day/month for download/snatches
+ * most common release group
+ * 'hits' by provider
 
 --
 
 sql to show how many downloads per provider in user's history:
-```sqlite> select provider, count(provider) from history where action % 100 == 2 group by provider order by -count(provider);```
+ ```sqlite> select provider, count(provider) from history where action % 100 == 2 group by provider order by -count(provider);```
 
 --
 
 tvrage throttles?
-User 'api_user' has exceeded the 'max_user_connections' resource (current value: 400)
+`User 'api_user' has exceeded the 'max_user_connections' resource (current value: 400)`
 
 --
 
 http://www.notebookcheck.net/Review-HTC-Windows-Phone-8X-Smartphone.84286.0.html
-nice looking progress bar with text
+ > nice looking progress bar with text
 
 https://sprint.ly/
-nice bg texture, nice ui in the ss
+ > nice bg texture, nice ui in the ss
 
 https://developers.google.com/octane/benchmark#gameboyemulator
  > nice submenu / footer

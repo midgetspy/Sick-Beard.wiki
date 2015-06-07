@@ -342,3 +342,5 @@ font: 16px/1.7 "Helvetica Neue",Helvetica,arial,freesans,clean,sans-serif
 CNN.Special.Report.The.500.Million.Dollar.Question.Who.Pulled.off.the.Greatest.Art.Heist.in.Bostons.History.720p.HDTV.x264-W4F
 ```
 
+https://github.com/MediaBrowser/MediaBrowser/wiki/Locating-the-Server
+started: https://github.com/thezoggy/Sick-Beard/commit/5399bb6e27e2a2c4f31abcbedc999741df376fff

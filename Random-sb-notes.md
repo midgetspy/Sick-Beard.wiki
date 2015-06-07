@@ -209,20 +209,22 @@ https://sprint.ly/
 nice bg texture, nice ui in the ss
 
 https://developers.google.com/octane/benchmark#gameboyemulator
-nice submenu / footer
+ > nice submenu / footer
 
 http://windows.microsoft.com/en-us/windows/products
-decent submenu, changes on pages, nice font
+ > decent submenu, changes on pages, nice font
 
 http://www.jodymickey.com/post/49800930506/a-little-extra-for-twitter-bootstrap-badges
-text in badge, makes it look nice.. works well for quality tags....
+ > text in badge, makes it look nice.. works well for quality tags....
 
 https://coveralls.io/builds/411493
+```
 background color #FCF9EF
 text: #354A57
+```
 
 https://wrapbootstrap.com/themes
-buttons for the < > on the displayShow page:
+ > buttons for the < > on the displayShow page:
 ```
 .browse_tools .pages {
     float: right;
@@ -342,5 +344,6 @@ font: 16px/1.7 "Helvetica Neue",Helvetica,arial,freesans,clean,sans-serif
 CNN.Special.Report.The.500.Million.Dollar.Question.Who.Pulled.off.the.Greatest.Art.Heist.in.Bostons.History.720p.HDTV.x264-W4F
 ```
 
+## MB3 Notifier:
 https://github.com/MediaBrowser/MediaBrowser/wiki/Locating-the-Server
-started: https://github.com/thezoggy/Sick-Beard/commit/5399bb6e27e2a2c4f31abcbedc999741df376fff
+  started: https://github.com/thezoggy/Sick-Beard/commit/5399bb6e27e2a2c4f31abcbedc999741df376fff

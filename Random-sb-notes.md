@@ -179,9 +179,11 @@ select count(*) from history where date >= (select strftime('%Y%m%d%H%M%S', 'now
 ```
 
 snatched:
+
   `select count(*) from history where action % 100 = 2 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))`
 
 downloaded:
+
   `select count(*) from history where action % 100 = 4 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))`
 
 
@@ -195,12 +197,13 @@ downloaded:
 --
 
 sql to show how many downloads per provider in user's history:
- `sqlite> select provider, count(provider) from history where action % 100 == 2 group by provider order by -count(provider);`
+
+  `sqlite> select provider, count(provider) from history where action % 100 == 2 group by provider order by -count(provider);`
 
 --
 
 tvrage throttles?
- `User 'api_user' has exceeded the 'max_user_connections' resource (current value: 400)`
+  `User 'api_user' has exceeded the 'max_user_connections' resource (current value: 400)`
 
 --
 
@@ -308,6 +311,7 @@ so much random css/html/notes..
 </div>
 ```
 
+```
 new notifiers:
   SuperToasty -- https://github.com/midgetspy/Sick-Beard/pull/507
     -- need to close the old one: https://github.com/midgetspy/Sick-Beard/pull/205
@@ -325,6 +329,7 @@ update notifiers:
   Plex expand test -- https://github.com/midgetspy/Sick-Beard/pull/612
 
   Send notice when SB update available -- https://github.com/midgetspy/Sick-Beard/pull/253
+```
 
 https://www.blossom.co/
 ```
@@ -342,10 +347,8 @@ font: 16px/1.7 "Helvetica Neue",Helvetica,arial,freesans,clean,sans-serif
 ```
 
 ### long filename test (126 chars):
-```
-CNN.Special.Report.The.500.Million.Dollar.Question.Who.Pulled.off.the.Greatest.Art.Heist.in.Bostons.History.720p.HDTV.x264-W4F
-```
+  `CNN.Special.Report.The.500.Million.Dollar.Question.Who.Pulled.off.the.Greatest.Art.Heist.in.Bostons.History.720p.HDTV.x264-W4F`
 
 ## MB3 Notifier:
 https://github.com/MediaBrowser/MediaBrowser/wiki/Locating-the-Server
-  started: https://github.com/thezoggy/Sick-Beard/commit/5399bb6e27e2a2c4f31abcbedc999741df376fff
+  > https://github.com/thezoggy/Sick-Beard/commit/5399bb6e27e2a2c4f31abcbedc999741df376fff

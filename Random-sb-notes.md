@@ -7,21 +7,23 @@ utility page / health check page
 -- create autoprocesstv.cfg automatically?
 
 history -
-break up items by month, offer way to limit to X items.. by default limit to 50? 100?
-group snatched/downloaded? make each thing a dual line.. top line is downloaded, bottom is snatched?
-show file size / original name.. Snatched from ___provider__
+ * break up items by month, offer way to limit to X items.. by default limit to 50? 100?
+ * group snatched/downloaded? make each thing a dual line.. top line is downloaded, bottom is snatched?
+ * show file size / original name.. Snatched from ___provider__
 
 maybe bold if its matched in the exception?
-tvdb: 193501    |   XIII (2011)
-rage: 27727     |   XIII: The Series 
-exception(s):
+```
+  tvdb: 193501    |   XIII (2011)
+  rage: 27727     |   XIII: The Series 
+  exception(s):
     "XIII", 
     "XIII 2011", 
     "XIII (2011)",
     "XIII The Series 2011", 
     "XIII The Series (2011)"
+```
 
-update libs:
+## update libs:
 
 dateutil                http://labix.org/python-dateutil
     current:    1.5 (and latest for python 2.x and the last, they moved to python 3.x only now)
@@ -60,7 +62,7 @@ tvdb_api                https://github.com/dbr/tvdb_api
     why do we have tvrage_api / tvnamer / tvdb_api all in the same folder?
     tvdb_api latest:     (commited on 2011-10-22)
 
-Metadata notes:
+## Metadata notes:
 
 pyTivo - http://pytivo.sourceforge.net/wiki/index.php/Metadata
 
@@ -90,7 +92,9 @@ reduce inline js when possible...
 drop ie6/7.. move towards bs3
 
 redesign displayShow first. 
-use css transforms? show row info when selected.. full path ? use css for widths to reduce calculations when possible
+ * use css transforms?
+ * show row info when selected.. full path ?
+ * use css for widths to reduce calculations when possible
 
 use bs3 table of content feature to jump to season sections?
 allow setting quality temp for wanted episodes specifically? mark as wanted.. mark as wanted w/quality..

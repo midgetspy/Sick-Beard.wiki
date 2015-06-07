@@ -165,15 +165,17 @@ nzbvortex integration
 
 add exclude from notifications per show (allow people to manage what they care/dont care about - or just disable temp when backlogging)
 
+```
 select count(*) from history where date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))
 select count(*) from history where date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of month'))
 select count(*) from history where date >= (select strftime('%Y%m%d%H%M%S', 'now', '-30 days'))
+```
 
 snatched:
-select count(*) from history where action % 100 = 2 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))
+```select count(*) from history where action % 100 = 2 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))```
 
 downloaded:
-select count(*) from history where action % 100 = 4 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))
+```select count(*) from history where action % 100 = 4 AND date >= (select strftime('%Y%m%d%H%M%S', 'now', 'start of year'))```
 
 
 plot history:
@@ -186,10 +188,72 @@ most common release group
 
 --
 
-sqlite> select provider, count(provider) from history where action % 100 == 2 group by provider order by -count(provider);
+sql to show how many downloads per provider in user's history:
+```sqlite> select provider, count(provider) from history where action % 100 == 2 group by provider order by -count(provider);```
 
 --
 
 tvrage throttles?
 User 'api_user' has exceeded the 'max_user_connections' resource (current value: 400)
 
+--
+
+http://www.notebookcheck.net/Review-HTC-Windows-Phone-8X-Smartphone.84286.0.html
+nice looking progress bar with text
+
+https://sprint.ly/
+nice bg texture, nice ui in the ss
+
+https://developers.google.com/octane/benchmark#gameboyemulator
+nice submenu / footer
+
+http://windows.microsoft.com/en-us/windows/products
+decent submenu, changes on pages, nice font
+
+http://www.jodymickey.com/post/49800930506/a-little-extra-for-twitter-bootstrap-badges
+text in badge, makes it look nice.. works well for quality tags....
+
+https://coveralls.io/builds/411493
+background color #FCF9EF
+text: #354A57
+
+https://wrapbootstrap.com/themes
+buttons for the < > on the displayShow page:
+```
+.browse_tools .pages {
+    float: right;
+    height: 20px;
+    margin: 10px 10px 0 0;
+    overflow: hidden;
+    text-align: right;
+    width: 200px;
+}
+.browse_tools .pages .next {
+    background: url("//s3.amazonaws.com/wrapbootstrap/live/imgs/pagination.png") no-repeat scroll -20px -20px #FFFFFF;
+    display: block;
+    float: right;
+    height: 20px;
+    width: 20px;
+}
+.browse_tools .pages .prev {
+    background: url("//s3.amazonaws.com/wrapbootstrap/live/imgs/pagination.png") no-repeat scroll 0 -20px #FFFFFF;
+    display: block;
+    float: right;
+    height: 20px;
+    margin-left: 8px;
+    margin-right: 6px;
+    width: 20px;
+}
+.browse_tools .pages .next:hover, .browse_tools .pages .next_on {
+    background-position: -20px 0;
+}
+.browse_tools .pages .prev:hover, .browse_tools .pages .prev_on {
+    background-position: 0 0;
+}
+.browse_tools .pages .next_off, .browse_tools .pages .next_off:hover {
+    background-position: -20px -40px !important;
+}
+.browse_tools .pages .prev_off, .browse_tools .pages .prev_off:hover {
+    background-position: 0 -40px !important;
+}
+```

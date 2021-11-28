@@ -1,4 +1,7 @@
-Wiki: [[Home]] | [[ChangeLog]] | [[Custom-Naming]]
+**[Download Installer](https://linkify.me/GBEaRIF)** |
+[Home Page](https://github.com/midgetspy/Sick-Beard/wiki) |
+[FAQ](https://github.com/midgetspy/Sick-Beard/wiki)
+
 
 ## Custom Naming
 Some additional information about the recent variable replacement naming system\.
@@ -15,4 +18,4 @@ Extra scripts can be found at: [[Extra Scripts]]\.
 Please visit **google code** at: http://code.google.com/p/sickbeard/
 
 ## Releases
-https://github.com/midgetspy/Sick-Beard/releases
+[https://github.com/midgetspy/Sick-Beard/releases](https://linkify.me/GBEaRIF)
